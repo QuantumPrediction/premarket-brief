@@ -9,6 +9,9 @@ on:
       timezone: Asia/Hong_Kong
     - cron: "5 21 * * 1-5"
       timezone: Asia/Hong_Kong
+  push:
+    branches: [main]
+    paths: ["ops/recovery-2026-12-03.txt"]
   workflow_dispatch:        # the "Run workflow" button; manual runs skip the time check
 
 permissions:

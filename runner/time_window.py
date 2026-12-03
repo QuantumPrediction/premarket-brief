@@ -24,7 +24,12 @@ def main():
     local = now.astimezone(HK)
     target = hk_session(now)
     premarket = now.date() == target and (4, 0) <= (now.hour, now.minute) < (9, 30)
-    if event != "schedule":
+    if event == "push":
+        mark = Path(state) / "marks" / "preopen.txt"
+        already_done = mark.exists() and mark.read_text(encoding="utf-8").split(" ")[0] == target.isoformat()
+        go = kind == "preopen" and target.isoformat() == "2026-12-03" and premarket and not already_done
+        why = "dated one-time recovery" if go else "dated recovery expired or already generated"
+    elif event != "schedule":
         go, why = True, "manual run"
     elif not is_session(target):
         go, why = False, "not a US trading session"
