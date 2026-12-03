@@ -1,2 +1,0 @@
-One-time supervised recovery of the December 3 evening edition after all scheduled slots failed to trigger.
-The normal plan and quote freshness checks still apply. No new data sources or paid services.
