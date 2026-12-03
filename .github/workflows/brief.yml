@@ -1,13 +1,14 @@
 name: Daily pre-market brief
 
-# Cell 1 (v6.3) every US weekday morning, then the website is rebuilt and published.
-# GitHub cron uses UTC and ignores daylight saving, so there are two schedules an hour apart;
-# runner/time_window.py lets exactly one through at about 07:17 New York time
-# (winter: the 12:17 UTC run, summer: the 11:17 UTC run). Scheduled runs can start late when GitHub is busy.
+# New York wall-clock schedule plus retry slots; only a verified edition advances the state.
 on:
   schedule:
-    - cron: "17 11 * * 1-5"
-    - cron: "17 12 * * 1-5"
+    - cron: "17 7 * * 1-5"
+      timezone: America/New_York
+    - cron: "37 7 * * 1-5"
+      timezone: America/New_York
+    - cron: "7 8 * * 1-5"
+      timezone: America/New_York
   workflow_dispatch:        # the "Run workflow" button; manual runs skip the time check
 
 permissions:
@@ -46,6 +47,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+      PMB_PRODUCTION: '1'
       DEMO_ACCOUNT: ${{ vars.DEMO_ACCOUNT }}
       RISK_PCT: ${{ vars.RISK_PCT }}
       MAX_HEAT_PCT: ${{ vars.MAX_HEAT_PCT }}
@@ -77,11 +79,17 @@ jobs:
             pip install "openbb-core[pandas]" openbb-cboe openbb-finra || echo "OpenBB did not install; the brief runs without the extra data layer."
           fi
 
+      - name: Test publication safeguards
+        run: python -m unittest discover -s tests -v
+
       - name: Run the brief (cell 1)
         run: python runner/run_brief.py
 
       - name: Build the website
         run: python runner/build_site.py
+
+      - name: Check the website
+        run: python runner/check_site.py "$STATE_DIR"
 
       - name: Save history (data branch)
         run: bash runner/state.sh save "brief"

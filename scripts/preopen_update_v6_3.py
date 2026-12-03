@@ -312,6 +312,7 @@ def size_attrs(o):
         return ""
 
 PLAN_META = {"equity": 0, "base": 0}
+PUBLICATION_QUOTE = None
 
 def order_status(o, px, gate_ok, P):
     """一張單按盤前價的判斷：（代碼, 文字）。代碼：ok 可以落單、open 開市後再決定、wait 暫緩、no 不落單、dead 取消、off 閘門未開。"""
@@ -352,6 +353,7 @@ COLOR = {"ok": "g", "open": "a", "wait": "a", "no": "m", "dead": "r", "off": "m"
 LABEL = {"ok": "參數有效", "open": "開市後判定", "wait": "暫緩", "no": "不適用", "dead": "形態作廢", "off": "閘門未開"}
 
 def main():
+    global PUBLICATION_QUOTE
     t0 = time.time()
     hist_dir = LOCAL_DIR
     if SAVE_TO_DRIVE:
@@ -376,6 +378,12 @@ def main():
     mins = (open_ - now).total_seconds() / 60
     phase = ("盤前" if at_et(target, 4, 0) <= now < open_ else "盤中" if open_ <= now < close_of(target)
              else "未到盤前時段")
+    production = os.environ.get("PMB_PRODUCTION") == "1"
+    if production:
+        from publication import require_plan, session_quote
+        if phase != "盤前":
+            raise RuntimeError("Pre-open publication requires a live New York pre-market session")
+        require_plan(plan, target, is_session)
     stale = plan.get("brief_date") != f"{target:%Y-%m-%d}"
     asof = pd.Timestamp(plan["asof"]).date()
     cut = close_of(asof)
@@ -396,6 +404,16 @@ def main():
     syms = [o["Ticker"] for o in orders] + [w["Ticker"] for w in watch] + [p_["Ticker"] for p_ in pos] + ["QQQ", "SPY", "IWM", "^VIX"] + list(FUT)
     print(f"取 {len(set(syms))} 個代號的 5 分鐘線（包括盤前）…")
     C, Vb = fetch_bars(syms)
+    if production:
+        anchor = session_quote(C, "QQQ", now)
+        if anchor is None:
+            raise RuntimeError("No recent completed same-session QQQ pre-market bar; leaving the prior release unchanged")
+        PUBLICATION_QUOTE = {
+            "symbol": "QQQ", "price": anchor[0], "bar_start_et": anchor[1].isoformat(),
+            "stem": f"{target:%Y-%m-%d}_pre{now:%m%d-%H%M}ET", "interval_minutes": 5,
+        }
+    def stock_quote(symbol):
+        return session_quote(C, symbol, now) if production else last_after(C, symbol, cut)
 
     # ---- 大市 ----
     mkt = []
@@ -409,7 +427,7 @@ def main():
         mkt.append(("VIX", f"{vix[0]:.2f}" + ("" if np.isnan(vix_ref) else f"（{vix[0] - vix_ref:+.2f}）")))
     else:
         mkt.append(("VIX", "未有新報價" + ("" if np.isnan(vix_ref) else f"（上日 {vix_ref:.2f}）")))
-    qq, qc, qa = last_after(C, "QQQ", cut), plan["qqq"]["close"], plan["qqq"]["atr"]
+    qq, qc, qa = stock_quote("QQQ"), plan["qqq"]["close"], plan["qqq"]["atr"]
     gap_atr = (qq[0] - qc) / qa if (qq and qa) else np.nan
     if qq:
         mkt.append(("QQQ " + ("盤前" if phase == "盤前" else "最新"), f"{qq[0]:,.2f}（{(qq[0] / qc - 1) * 100:+.2f}%，{gap_atr:+.2f} 個 ATR；{qq[1]:%H:%M} ET）"))
@@ -444,7 +462,7 @@ def main():
     prow = []
     for p_ in pos:
         t = p_["Ticker"]
-        lp = last_after(C, t, cut)
+        lp = stock_quote(t)
         close = p_.get("Close") or last_before(C, t, cut)
         px = lp[0] if lp else close
         stop, atr = p_.get("Stop"), p_.get("ATR$")
@@ -467,7 +485,7 @@ def main():
     PLAN_META.update(equity=plan.get("account_equity") or 0, base=plan.get("base_risk_pct") or 0)
     for o in sorted(orders, key=lambda x: (x["Side"] != "買入", x["Rank"])):
         gate_ok = plan.get("long_ok") if o["Side"] == "買入" else plan.get("short_ok")
-        lp = last_after(C, o["Ticker"], cut)
+        lp = stock_quote(o["Ticker"])
         code, txt = order_status(o, lp[0] if lp else None, bool(gate_ok) and not stale, P)
         if stale and gate_ok:
             code, txt = "off", "計劃檔不是今日的：參數只作參考"
@@ -485,7 +503,7 @@ def main():
     # ---- B 級提示 ----
     walert = []
     for w in watch:
-        lp = last_after(C, w["Ticker"], cut)
+        lp = stock_quote(w["Ticker"])
         if not lp or not w.get("ATR"):
             continue
         sg = 1 if w["Side"] == "買入" else -1

@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (HK, LANGS, ROOT, clean_links, ensure_languages, env, env_bool, env_num, github_wording, now_et, redirect_page,
                     run_script, translate_doc, write)  # noqa: E402
 import ledger  # noqa: E402
+from publication import require_plan  # noqa: E402
 
 SCRIPT = "premarket_brief_v6_3.py"
 HIST = "premarket_out"
@@ -281,6 +282,17 @@ def main():
     os.environ["PMB_WEB"] = "1"                                                  # web edition: the text summary is a linked .txt file
     G = run_script(os.path.join(ROOT, "scripts", SCRIPT), values, state)
 
+    if env_bool("PMB_PRODUCTION"):
+        target = G["RUN_TS"].date()
+        plan_path = os.path.join(state, HIST, "latest_plan.json")
+        with open(plan_path, encoding="utf-8") as f:
+            plan = json.load(f)
+        require_plan(plan, target, G["is_session"])
+        if (G["SESS_D"], G["ASOF"].date(), G["RUN_ID"]) != (
+            target, dt.date.fromisoformat(plan["asof"]), plan["run_id"]
+        ):
+            raise RuntimeError("Brief and persisted plan do not describe the same session")
+
     run_id = G["RUN_ID"]
     out = os.path.join(state, "site", "briefs", run_id)
     dash = clean_links(github_wording(open(os.path.join(state, G["DASH_PATH"]), encoding="utf-8").read()))   # paths are relative to state/
@@ -305,7 +317,7 @@ def main():
         print(f"data.json skipped: {type(e).__name__}: {e}", flush=True)
     ensure_languages(out)                                                         # Simplified Chinese and English copies
     translate_charts(out)
-    write(os.path.join(state, "marks", "brief.txt"), f"{now_et():%Y-%m-%d} {run_id}\n")
+    write(os.path.join(state, "marks", "brief.txt"), f"{G['SESS_D']:%Y-%m-%d} {run_id}\n")
     prune(state, int(env_num("ARCHIVE_DAYS", 365)))
     retire_old_pages(state)
     print(f"Saved site files for {run_id} in {out}")
