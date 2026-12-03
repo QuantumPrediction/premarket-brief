@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "runner"))
-from publication import require_plan, session_quote
+from publication import check_local_plan, hk_session, require_plan, session_quote
 import run_preopen
 import time_window
 
@@ -83,23 +83,65 @@ class PublicationTests(unittest.TestCase):
                         self.assertEqual(mark.read_text(), "2026-12-02 prior\n")
                         self.assertFalse((state / "site").exists())
 
-    def test_time_gate_accepts_retries_and_skips_when_marked(self):
+    def test_hong_kong_slots_in_summer_winter_and_monday(self):
         import contextlib
         import io
+
+        hong_kong = ZoneInfo("Asia/Hong_Kong")
+        def hk(day, hour, minute):
+            return dt.datetime.combine(day, dt.time(hour, minute), tzinfo=hong_kong)
+
+        summer = dt.date(2026, 7, 20)
+        winter = dt.date(2026, 12, 7)
+        holiday = dt.date(2026, 11, 26)
+        cases = [
+            ("brief", hk(summer, 9, 30), False, True, 21),
+            ("brief", hk(winter, 9, 30), False, True, 20),
+            ("brief", hk(winter, 9, 29), False, False, 20),
+            ("brief", hk(winter, 10, 5), True, False, 21),
+            ("brief", hk(holiday, 9, 30), False, False, 20),
+            ("preopen", hk(summer, 20, 30), False, True, 8),
+            ("preopen", hk(winter, 20, 30), False, True, 7),
+            ("preopen", hk(winter, 20, 29), False, False, 7),
+            ("preopen", hk(winter, 21, 5), False, True, 8),
+            ("preopen", hk(summer, 21, 5), True, False, 9),
+            ("preopen", hk(summer, 21, 30), False, False, 9),
+            ("preopen", hk(holiday, 20, 30), False, False, 7),
+        ]
         with tempfile.TemporaryDirectory() as state:
-            mark = Path(state) / "marks/preopen.txt"
-            mark.parent.mkdir()
-            for clock, marked, expected in ((when(6, 59), False, "false"),
-                                             (when(9, 17), False, "true"),
-                                             (when(9, 17), True, "false"),
-                                             (when(9, 30), False, "false")):
-                with self.subTest(clock=clock, marked=marked):
-                    mark.write_text("2026-12-03 current\n" if marked else "2026-12-02 prior\n")
+            for kind, clock, marked, expected, ny_hour in cases:
+                with self.subTest(kind=kind, clock=clock, marked=marked):
+                    et_clock = clock.astimezone(ET)
+                    self.assertEqual(et_clock.hour, ny_hour)
+                    self.assertEqual(hk_session(et_clock), clock.date())
+                    mark = Path(state) / f"marks/{kind}.txt"
+                    mark.parent.mkdir(exist_ok=True)
+                    mark.write_text(f"{clock.date() if marked else dt.date(2026, 1, 1)} receipt\n")
                     out = io.StringIO()
-                    with patch.object(sys, "argv", ["time_window", "preopen", "schedule", state]), \
-                            patch.object(time_window, "now_et", return_value=clock), contextlib.redirect_stdout(out):
+                    with patch.object(sys, "argv", ["time_window", kind, "schedule", state]), \
+                            patch.object(time_window, "now_et", return_value=et_clock), contextlib.redirect_stdout(out):
                         time_window.main()
-                    self.assertEqual(out.getvalue().strip(), "go=" + expected)
+                    self.assertEqual(out.getvalue().strip(), "go=" + str(expected).lower())
+
+    def test_evening_fallback_only_when_current_completed_brief_missing(self):
+        now = when(7, 30)
+        with tempfile.TemporaryDirectory() as state:
+            root = Path(state)
+            plan_path = root / "premarket_out" / "latest_plan.json"
+            summary = root / "site/briefs/current/summary_tc.json"
+            plan_path.parent.mkdir()
+            with self.assertRaises(OSError):
+                check_local_plan(state, now)
+            plan = {"brief_date": "2026-12-03", "asof": "2026-12-02", "run_id": "current"}
+            plan_path.write_text(json.dumps(plan))
+            with self.assertRaises(OSError):
+                check_local_plan(state, now)
+            summary.parent.mkdir(parents=True)
+            summary.write_text(json.dumps({**plan, "asof": "2026-12-01"}))
+            with self.assertRaises(RuntimeError):
+                check_local_plan(state, now)
+            summary.write_text(json.dumps(plan))
+            check_local_plan(state, now)
 
 
 if __name__ == "__main__":

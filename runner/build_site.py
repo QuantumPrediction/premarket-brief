@@ -69,7 +69,7 @@ L = {
     "open_brief": ("Open today’s full brief", "打開今日完整簡報", "打开今日完整简报"),
     "open_pre": ("Automated pre-market refresh", "系統開市前更新", "系统开盘前更新"),
     "pre_time": ("checked at {t} ET", "美東 {t} 檢查", "美东 {t} 检查"),
-    "no_pre": ("The automated pre-market refresh runs about 45 minutes before the open", "開市前約 45 分鐘有系統開市前更新", "开盘前约 45 分钟有系统开盘前更新"),
+    "no_pre": ("Pre-market refresh scheduled for 20:30 Hong Kong time on US trading days", "美股交易日香港時間 20:30 排程更新盤前報價", "美股交易日香港时间 20:30 排程更新盘前报价"),
     "plan_h": ("Today’s rule output", "今日規則結果", "今日规则结果"),
     "picks_none": ("No setup matches the rules today.", "今日沒有符合規則的形態。", "今日没有符合规则的形态。"),
     "b_h": ("Near ready, watch only", "接近成熟，只作觀察", "接近成熟，只作观察"),

@@ -1,14 +1,14 @@
 name: Pre-open update
 
-# New York wall-clock schedule plus retry slots; only a verified edition advances the state.
+# Hong Kong wall-clock schedule plus retries, with at most one edition per session.
 on:
   schedule:
-    - cron: "47 8 * * 1-5"
-      timezone: America/New_York
-    - cron: "2 9 * * 1-5"
-      timezone: America/New_York
-    - cron: "17 9 * * 1-5"
-      timezone: America/New_York
+    - cron: "30 20 * * 1-5"
+      timezone: Asia/Hong_Kong
+    - cron: "45 20 * * 1-5"
+      timezone: Asia/Hong_Kong
+    - cron: "5 21 * * 1-5"
+      timezone: Asia/Hong_Kong
   workflow_dispatch:        # the "Run workflow" button; manual runs skip the time check
 
 permissions:
@@ -46,6 +46,12 @@ jobs:
       STATE_DIR: ${{ github.workspace }}/state
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       PMB_PRODUCTION: '1'
+      FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+      RISK_PCT: ${{ vars.RISK_PCT }}
+      MAX_HEAT_PCT: ${{ vars.MAX_HEAT_PCT }}
+      UNIVERSE: ${{ vars.UNIVERSE }}
+      EXTRA_TICKERS: ${{ vars.EXTRA_TICKERS }}
+      HTF_WIDE_SCAN: ${{ vars.HTF_WIDE_SCAN }}
       DEMO_ACCOUNT: ${{ vars.DEMO_ACCOUNT }}
       DEMO_POSITIONS: ${{ vars.DEMO_POSITIONS }}
       ARCHIVE_DAYS: ${{ vars.ARCHIVE_DAYS }}
@@ -68,6 +74,12 @@ jobs:
 
       - name: Test publication safeguards
         run: python -m unittest discover -s tests -v
+
+      - name: Rebuild today's plan only if the morning edition is missing or stale
+        run: |
+          if ! python runner/publication.py "$STATE_DIR"; then
+            USE_OPENBB=false AI_NEWS=false python runner/run_brief.py
+          fi
 
       - name: Run the pre-open update (cell 2)
         run: python runner/run_preopen.py

@@ -1,14 +1,14 @@
 name: Daily pre-market brief
 
-# New York wall-clock schedule plus retry slots; only a verified edition advances the state.
+# Hong Kong wall-clock schedule plus retries, with at most one edition per session.
 on:
   schedule:
-    - cron: "17 7 * * 1-5"
-      timezone: America/New_York
-    - cron: "37 7 * * 1-5"
-      timezone: America/New_York
-    - cron: "7 8 * * 1-5"
-      timezone: America/New_York
+    - cron: "30 9 * * 1-5"
+      timezone: Asia/Hong_Kong
+    - cron: "45 9 * * 1-5"
+      timezone: Asia/Hong_Kong
+    - cron: "5 10 * * 1-5"
+      timezone: Asia/Hong_Kong
   workflow_dispatch:        # the "Run workflow" button; manual runs skip the time check
 
 permissions:

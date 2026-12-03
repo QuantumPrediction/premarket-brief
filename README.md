@@ -2,14 +2,10 @@
 
 This repository runs the US pre-market brief v6.3 on GitHub Actions every US trading day and publishes rules-based market research as a website with GitHub Pages. The two scripts started as the Google Colab cells; the copies here are the web edition (impersonal research wording, position-size simulator, signal ledger), so they no longer match the Colab files line for line.
 
-- **Daily pre-market brief** (`.github/workflows/brief.yml`): about 07:17 New York time, Monday to Friday. Runs cell 1 over the S&P 500, Nasdaq 100 and S&P 400 and rebuilds the website.
-- **Automated pre-market refresh** (`.github/workflows/preopen.yml`): about 08:47 New York time. Runs cell 2 against that morning's plan and adds it to the website.
+- **09:30 Hong Kong time**: the morning brief for today's US trading session, based on the last completed US session. No same-day US pre-market prices are claimed in this edition.
+- **20:30 Hong Kong time**: the pre-market refresh uses this morning's plan and fresh pre-market bars. If the morning run did not complete, the evening run rebuilds today's plan once before generating the refresh.
 
-Both production workflows use the `America/New_York` scheduler, including daylight saving time. Daily brief retries at 07:37 and 08:07 ET; pre-market retries at 09:02 and 09:17 ET. A skipped check is not a publication. The daily brief must match today's trading session and the latest completed session. The pre-market update also requires a recent, completed five-minute QQQ bar from today's 04:00–09:30 ET pre-market session. Failures leave the previous edition in place and do not mark a new edition complete. Check the publish job and the live page separately from the generation status.
-
-- **Test run** (`.github/workflows/test-run.yml`): runs on every push to a `feat/**` branch (or by hand). Runs both scripts with the branch's code, builds and checks the website, and keeps it as a downloadable artifact. Nothing is published and the `data` branch is not changed.
-- Website: `https://<your-user-name>.github.io/<repository-name>/` in Traditional Chinese, with `zh-hans/` (Simplified Chinese) and `en/` (English); a switch at the top of every page changes language. `latest/<tc|sc|en>.html` always opens the newest full brief.
-- v6.3 writes Traditional Chinese. `runner/i18n.py` makes the Simplified Chinese copy by character conversion and the English copy from a phrase table (`runner/i18n_table.json`, `runner/i18n_v63.json`). If an English page shows a Chinese phrase, add it to `i18n_v63.json`.
+Both schedules follow `Asia/Hong_Kong` year-round, Monday to Friday, and skip US market holidays. Retry slots at 09:45 / 10:05 and 20:45 / 21:05 only run if the edition is missing. These are job start targets, not guaranteed publication times. The evening update must contain a recent completed five-minute QQQ bar from the 04:00–09:30 New York pre-market session. Failed or stale runs do not advance that edition's marker. Check the publish job and public page separately from generation.
 
 ## Setup in short
 

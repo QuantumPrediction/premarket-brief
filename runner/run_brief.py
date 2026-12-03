@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (HK, LANGS, ROOT, clean_links, ensure_languages, env, env_bool, env_num, github_wording, now_et, redirect_page,
                     run_script, translate_doc, write)  # noqa: E402
 import ledger  # noqa: E402
-from publication import require_plan  # noqa: E402
+from publication import hk_session, require_plan  # noqa: E402
 
 SCRIPT = "premarket_brief_v6_3.py"
 HIST = "premarket_out"
@@ -274,7 +274,7 @@ def main():
         ACCOUNT_EQUITY=int(acct) if acct == int(acct) else acct, BASE_RISK_PCT=env_num("RISK_PCT", 0.75),
         MAX_HEAT_PCT=env_num("MAX_HEAT_PCT", 0), POSITIONS_TEXT=env("DEMO_POSITIONS", ""),
         UNIVERSE=env("UNIVERSE", "sp500+ndx100+sp400"), EXTRA_TICKERS_TEXT=env("EXTRA_TICKERS", ""), SAVE_TO_DRIVE=False,
-        FETCH_EVENTS=True, SCAN_PREMARKET=True, HTF_WIDE_SCAN=env_bool("HTF_WIDE_SCAN", False), USE_OPENBB=env_bool("USE_OPENBB", True),
+        FETCH_EVENTS=True, SCAN_PREMARKET=not env_bool("PMB_PRODUCTION"), HTF_WIDE_SCAN=env_bool("HTF_WIDE_SCAN", False), USE_OPENBB=env_bool("USE_OPENBB", True),
         PRINT_NEWS_TEXT=False, AI_NEWS=env_bool("AI_NEWS", False) and bool(os.environ.get("ANTHROPIC_API_KEY")),
         AI_MODEL=env("AI_MODEL", "claude-sonnet-5-5"), SHOW_DEBUG_PANEL=env_bool("SHOW_DEBUG_PANEL", False))
     print(f"Running cell 1 (v6.3) · universe {values['UNIVERSE']} · account {values['ACCOUNT_EQUITY']:,} · risk {values['BASE_RISK_PCT']}% "
@@ -283,7 +283,7 @@ def main():
     G = run_script(os.path.join(ROOT, "scripts", SCRIPT), values, state)
 
     if env_bool("PMB_PRODUCTION"):
-        target = G["RUN_TS"].date()
+        target = hk_session(G["RUN_TS"])
         plan_path = os.path.join(state, HIST, "latest_plan.json")
         with open(plan_path, encoding="utf-8") as f:
             plan = json.load(f)
