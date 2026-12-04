@@ -4116,7 +4116,8 @@ def t6_timeline_build():
     at = lambda h, m: pd.Timestamp(_dt.datetime(d.year, d.month, d.day, h, m)).tz_localize(ET)
     open_ = at(9, 30)
     close_ = at(13, 0) if d in EARLY_CLOSES else at(16, 0)
-    tl = [(open_ - pd.Timedelta(minutes=43), "系統開市前更新（盤前價格重算）", "系統"),
+    refresh = (open_.tz_convert(HKT).normalize() + pd.Timedelta(hours=20, minutes=30)).tz_convert(ET) if os.environ.get("PMB_PRODUCTION") == "1" else open_ - pd.Timedelta(minutes=43)
+    tl = [(refresh, "系統開市前更新（盤前價格重算）", "系統"),
           (open_, "美股開市", "市場"), (open_ + pd.Timedelta(minutes=30), "開市首 30 分鐘完結（開市情景判定）", "市場"),
           (close_, "美股收市" + ("（提早收市）" if d in EARLY_CLOSES else ""), "市場")]
     if len(ECON) and {"_d", "When", "Event", "Tier"} <= set(ECON.columns):
