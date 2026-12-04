@@ -1,3 +1,4 @@
+import ast
 import datetime as dt
 import json
 import os
@@ -24,6 +25,29 @@ def when(hour, minute, day=D):
 
 
 class PublicationTests(unittest.TestCase):
+    def test_preopen_event_cutoff_is_schedule_not_release_confirmation(self):
+        path = Path(__file__).resolve().parents[1] / "scripts" / "preopen_update_v6_3.py"
+        node = next(n for n in ast.parse(path.read_text(encoding="utf-8")).body
+                    if isinstance(n, ast.FunctionDef) and n.name == "preopen_event_note")
+        env = {"pd": pd, "ET": ET, "HKT": ZoneInfo("Asia/Hong_Kong")}
+        exec(compile(ast.Module(body=[node], type_ignores=[]), path, "exec"), env)
+        note = env["preopen_event_note"]
+        payload = lambda stamp, kind: {"event_day": True, "timeline": [
+            {"et": stamp, "what": "★★★ Payrolls", "kind": kind}]}
+        cases = [
+            (when(8, 24), when(8, 30).isoformat(), "數據", "預定時間未到"),
+            (when(8, 30), when(8, 30).isoformat(), "數據", "未核實"),
+            (when(8, 45), when(10, 0).isoformat(), "數據", "規則數量減半"),
+            (when(8, 45), when(10, 0, D - dt.timedelta(days=1)).isoformat(), "數據", "未核實"),
+            (when(8, 24), when(8, 30).isoformat(), "系統", "未核實"),
+            (when(8, 24), "08:30", "數據", "未核實"),
+        ]
+        for now, stamp, kind, expected in cases:
+            with self.subTest(now=now, stamp=stamp, kind=kind):
+                message = note(payload(stamp, kind), now, when(9, 30), when(16, 0))
+                self.assertIn(expected, message)
+                self.assertNotIn("已公佈", message)
+
     def test_previous_trading_session_not_calendar_day(self):
         holiday = dt.date(2026, 11, 26)
         require_plan({"brief_date": "2026-11-27", "asof": "2026-11-25"}, dt.date(2026, 11, 27),

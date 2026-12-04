@@ -1880,7 +1880,10 @@ if FETCH_EVENTS and USE_OPENBB:
     except Exception as e:
         OBB_ERR.append(f"Nasdaq 財報日曆處理出錯（{type(e).__name__}: {' '.join(str(e).split())[:160]}），已沿用 Yahoo 的結果。")
     try:
-        _oc = obb_econ()
+        # Nasdaq rows have a clock but no event date; the response's asOf is the
+        # retrieval date, not the date of the listed release. Do not let this
+        # supplemental calendar override a production session or its risk flag.
+        _oc = None if os.environ.get("PMB_PRODUCTION") == "1" else obb_econ()
         if _oc:
             OBB_ECON, OBB_TZ_NOTE = _oc
             _ecols = ["Tier", "When", "Event", "For", "Expected", "Last", "_d"]

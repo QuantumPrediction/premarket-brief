@@ -72,6 +72,32 @@ def nyse_holidays(y):
     hol[_observed(_dt.date(y, 12, 25))] = "聖誕節"
     return hol
 
+def preopen_event_note(plan, now, market_open, market_close):
+    """Describe the scheduled time, not an unverified macro release."""
+    if not plan.get("event_day"):
+        return None
+    before_open, during_session = [], []
+    for row in plan.get("timeline", []):
+        label = str(row.get("what", ""))
+        if row.get("kind") != "數據" or "★★★" not in label:
+            continue
+        try:
+            scheduled = pd.Timestamp(row["et"]).tz_convert(ET)
+        except (KeyError, TypeError, ValueError):
+            continue
+        if pd.isna(scheduled) or scheduled.date() != market_open.date():
+            continue
+        if market_open <= scheduled < market_close:
+            during_session.append(f"{label.replace('★★★', '').strip()}（香港 {scheduled.tz_convert(HKT):%H:%M}）")
+        elif now < scheduled < market_open:
+            before_open.append(f"{label.replace('★★★', '').strip()}（香港 {scheduled.tz_convert(HKT):%H:%M}）")
+    if during_session:
+        return "今日是事件日：" + "、".join(during_session) + " 目前列為盤中公布；公布前觸發的參數，規則數量減半。"
+    if before_open:
+        return "今日是事件日：" + "、".join(before_open) + " 原定開市前公布；本版生成時，預定時間未到。"
+    return "今日是事件日；本簡報未核實重點數據是否已公布，請以官方發布為準。"
+
+
 def nyse_early_closes(y, hol):
     out = {}
     for d, name in [(_nth_wd(y, 11, 3, 4) + _dt.timedelta(days=1), "感恩節翌日"), (_dt.date(y, 12, 24), "聖誕前夕"),
@@ -445,18 +471,9 @@ def main():
         banner.append("大市大幅低開：規則把新形態的判定延至開市 30 分鐘、區間形成之後。")
     elif not np.isnan(gap_atr) and gap_atr >= 1:
         banner.append("大市大幅高開：突破股多數會開在觸發位之上；規則不追開市第一口價。")
-    big = []                                        # 開市後才公佈的 ★★★ 數據：之前觸發的單注碼減半
-    for x in plan.get("timeline", []):
-        try:
-            et_ = pd.Timestamp(x["et"]).tz_convert(ET)
-        except Exception:
-            continue
-        if "★★★" in x["what"] and open_ <= et_ < close_of(target):
-            big.append(f"{x['what'].replace('★★★', '').strip()}（香港 {et_.tz_convert(HKT):%H:%M}）")
-    if big:
-        banner.append("今日是事件日：" + "、".join(big) + " 公佈之前觸發的參數，規則數量減半。")
-    elif plan.get("event_day"):
-        banner.append("今日是事件日，但重點數據在開市前已公佈：開市後按原有的規則數量。")
+    event_note = preopen_event_note(plan, now, open_, close_of(target))
+    if event_note:
+        banner.append(event_note)
 
     # ---- 持倉 ----
     prow = []
@@ -523,7 +540,9 @@ def main():
             continue
         h = et.tz_convert(HKT)
         m_ = (et - now).total_seconds() / 60
-        st = "已過" if m_ < 0 else (f"{m_:.0f} 分鐘後" if m_ < 180 else "")
+        if x["kind"] == "系統":  # The edition heading already records the actual time.
+            continue
+        st = ("預定時間已過" if x["kind"] == "數據" else "已過") if m_ < 0 else (f"{m_:.0f} 分鐘後" if m_ < 180 else "")
         tl.append((h, et, x["what"], x["kind"], st, h.normalize() > o_h))
 
     # ---- 輸出：文字 ----
