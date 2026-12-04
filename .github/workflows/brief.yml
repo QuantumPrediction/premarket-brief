@@ -3,12 +3,12 @@ name: Daily pre-market brief
 # Hong Kong wall-clock schedule plus retries, with at most one edition per session.
 on:
   schedule:
-    - cron: "30 9 * * 1-5"
-      timezone: Asia/Hong_Kong
-    - cron: "45 9 * * 1-5"
-      timezone: Asia/Hong_Kong
-    - cron: "5 10 * * 1-5"
-      timezone: Asia/Hong_Kong
+    - cron: "30 1 * * 1-5"
+    - cron: "45 1 * * 1-5"
+    - cron: "5 2 * * 1-5"
+  push:
+    branches: [main]
+    paths: ["ops/recovery-morning-2026-12-04.txt"]
   workflow_dispatch:        # the "Run workflow" button; manual runs skip the time check
 
 permissions:
@@ -35,7 +35,17 @@ jobs:
         run: bash runner/state.sh restore
       - name: Check the time window
         id: win
-        run: python3 runner/time_window.py brief "${{ github.event_name }}" "$STATE_DIR" >> "$GITHUB_OUTPUT"
+        env:
+          PMB_EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$PMB_EVENT" = push ]; then
+            if [ "$(TZ=Asia/Hong_Kong date +%F)" != 2026-12-04 ]; then
+              echo "go=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            PMB_EVENT=schedule
+          fi
+          python3 runner/time_window.py brief "$PMB_EVENT" "$STATE_DIR" >> "$GITHUB_OUTPUT"
 
   brief:
     needs: check
@@ -83,7 +93,11 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Run the brief (cell 1)
-        run: python runner/run_brief.py
+        env:
+          PMB_EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$PMB_EVENT" = push ]; then export AI_NEWS=false; fi
+          python runner/run_brief.py
 
       - name: Build the website
         run: python runner/build_site.py

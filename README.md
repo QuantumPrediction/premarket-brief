@@ -5,7 +5,7 @@ This repository runs the US pre-market brief v6.3 on GitHub Actions every US tra
 - **09:30 Hong Kong time**: the morning brief for today's US trading session, based on the last completed US session. No same-day US pre-market prices are claimed in this edition.
 - **20:30 Hong Kong time**: the pre-market refresh uses this morning's plan and fresh pre-market bars. If the morning run did not complete, the evening run rebuilds today's plan once before generating the refresh.
 
-Both schedules follow `Asia/Hong_Kong` year-round, Monday to Friday, and skip US market holidays. Retry slots at 09:45 / 10:05 and 20:45 / 21:05 only run if the edition is missing. These are job start targets, not guaranteed publication times. The evening update must contain a recent completed five-minute QQQ bar from the 04:00–09:30 New York pre-market session. Failed or stale runs do not advance that edition's marker. Check the publish job and public page separately from generation.
+Both schedules use equivalent UTC cron times (Hong Kong is UTC+8 year-round), Monday to Friday, and skip US market holidays. Retry slots at 09:45 / 10:05 and 20:45 / 21:05 only run if the edition is missing. These are job start targets, not guaranteed publication times. The evening update must contain a recent completed five-minute QQQ bar from the 04:00–09:30 New York pre-market session. Failed or stale runs do not advance that edition's marker. Check the publish job and public page separately from generation.
 
 ## Setup in short
 
