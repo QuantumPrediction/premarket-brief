@@ -6,9 +6,6 @@ on:
     - cron: "30 12 * * 1-5"
     - cron: "45 12 * * 1-5"
     - cron: "5 13 * * 1-5"
-  push:
-    branches: [main]
-    paths: ["ops/recovery-2026-12-04-evening.txt"]
   workflow_dispatch:        # the "Run workflow" button; manual runs skip the time check
 
 permissions:
@@ -35,28 +32,7 @@ jobs:
         run: bash runner/state.sh restore
       - name: Check the time window
         id: win
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-        run: |
-          if [ "$EVENT_NAME" = push ]; then
-            python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import datetime as dt
-          import os
-          from pathlib import Path
-          import sys
-          sys.path.insert(0, 'runner')
-          from common import now_et, HK
-          from publication import is_session
-          day = dt.date(2026, 12, 4)
-          now = now_et()
-          mark = Path(os.environ['STATE_DIR']) / 'marks/preopen.txt'
-          duplicate = mark.exists() and mark.read_text(encoding='utf-8').split()[0:1] == [day.isoformat()]
-          go = now.date() == day and now.astimezone(HK).date() == day and is_session(day) and (4, 0) <= (now.hour, now.minute) < (9, 30) and not duplicate
-          print('go=' + str(go).lower())
-          PY
-          else
-            python3 runner/time_window.py preopen "$EVENT_NAME" "$STATE_DIR" >> "$GITHUB_OUTPUT"
-          fi
+        run: python3 runner/time_window.py preopen "${{ github.event_name }}" "$STATE_DIR" >> "$GITHUB_OUTPUT"
 
   preopen:
     needs: check
