@@ -28,6 +28,10 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v7
+      - name: Record trigger details
+        env:
+          CRON_EXPRESSION: ${{ github.event.schedule }}
+        run: printf 'event=%s cron=%s source=%s\n' "$GITHUB_EVENT_NAME" "$CRON_EXPRESSION" "$GITHUB_SHA"
       - name: Restore history (data branch)
         run: bash runner/state.sh restore
       - name: Check the time window
