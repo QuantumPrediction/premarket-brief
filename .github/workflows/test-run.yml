@@ -31,6 +31,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+      SEC_EMAIL: ${{ secrets.SEC_EMAIL }}             # optional: contact address for the SEC's data service (request header only)
       DEMO_ACCOUNT: ${{ vars.DEMO_ACCOUNT }}
       RISK_PCT: ${{ vars.RISK_PCT }}
       MAX_HEAT_PCT: ${{ vars.MAX_HEAT_PCT }}
@@ -61,6 +62,9 @@ jobs:
           if [ "$(python3 runner/common.py USE_OPENBB true)" != "false" ]; then
             pip install "openbb-core[pandas]" openbb-cboe openbb-finra || echo "OpenBB did not install; the brief runs without the extra data layer."
           fi
+
+      - name: Check the fundamentals source (a few well-known companies, printed to the log)
+        run: python runner/fundamentals.py AAPL MSFT NVDA JPM COST LLY CRWD ASML
 
       - name: Run the brief (cell 1)
         if: (inputs.what || 'both') != 'preopen'

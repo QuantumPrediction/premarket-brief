@@ -14,6 +14,7 @@ US stocks trade 23 hours a day since 2026-12-06 (night session 21:00–04:00 ET)
 1. Upload everything in this folder to a new **public** repository (GitHub Pages is free for public repositories).
 2. Optional. Change settings in `settings.txt` (edit it on GitHub and commit); every line has a default, so you can skip this.
    API keys never go in that file: add `ANTHROPIC_API_KEY` (paid, for AI news) or `FRED_API_KEY` (free) under Settings → Secrets and variables → Actions → Secrets, only if you use them.
+   `SEC_EMAIL` (optional, free): a contact address for the SEC's data service, which supplies the fundamentals summary. It is sent in the request header only and never written to a file; without it the project page is given as the contact.
    A repository variable with the same name as a `settings.txt` line overrides the file.
 3. Settings → Pages → Build and deployment → Source: **GitHub Actions**.
 4. Actions → Daily pre-market brief → Run workflow. When it finishes, open the site address shown on the run page.

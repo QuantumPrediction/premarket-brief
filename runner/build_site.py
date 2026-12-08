@@ -92,7 +92,7 @@ L = {
     "play_h": ("Rule summary", "規則摘要", "规则摘要"),
     "c_ticker": ("Stock", "股票", "股票"), "c_setup": ("Setup", "形態", "形态"), "c_trigger": ("Pivot", "技術觸發位", "技术触发位"),
     "c_stop": ("Invalidation", "形態失效位", "形态失效位"), "c_risk": ("Risk", "風險", "风险"), "c_dist": ("Price vs pivot", "現價距觸發位", "现价距触发位"),
-    "c_cat": ("Earnings", "財報", "财报"), "c_why": ("Why", "理由", "理由"), "c_missing": ("Still missing", "尚欠", "尚欠"), "c_side": ("Side", "方向", "方向"),
+    "c_cat": ("Earnings", "財報", "财报"), "c_why": ("Why", "理由", "理由"), "c_fund": ("Fundamentals", "基本面", "基本面"), "c_missing": ("Still missing", "尚欠", "尚欠"), "c_side": ("Side", "方向", "方向"),
     "c_date": ("Date", "日期", "日期"),
     "hist_h": ("Market health score, last {n} sessions", "市場健康分數（最近 {n} 個交易日）", "市场健康分数（最近 {n} 个交易日）"),
     "hist_note": ("Dashed lines mark the Regime bands. Hover or use the arrow keys for each day’s value.",
@@ -329,6 +329,7 @@ def picks_table(picks, lang, watch=False):
         f'<td class="wrap">{e(p["setup"])}<small>{e(p["sector"])}</small></td><td class="n">{fmt(p["trigger"])}</td><td class="n">{fmt(p["stop"])}</td>'
         f'<td class="n">{fmt(p["risk"], 1)}%</td><td class="n">{fmt(p["dist"], 1, True)}%</td><td class="n">{e(p["earn"]) or "–"}</td></tr>'
         + (f'<tr class="why"><td colspan="8"><div class="whyt"><span class="quiet">{e(t("c_why", lang))}{PUN[lang]["k"]}</span>{e(p["why"])}</div></td></tr>' if p.get("why") else "")
+        + (f'<tr class="why"><td colspan="8"><div class="whyt"><span class="quiet">{e(t("c_fund", lang))}{PUN[lang]["k"]}</span>{e(p["fund"])}</div></td></tr>' if p.get("fund") else "")
         for p in picks)
     return (f'<div class="scroll"><table class="picks{" watch" if watch else ""}"><thead><tr><th>{e(t("c_ticker", lang))}</th><th>{e(t("c_side", lang))}</th>'
             f'<th>{e(t("c_setup", lang))}</th><th class="n">{e(t("c_alert" if watch else "c_trigger", lang))}</th><th class="n">{e(t("c_stop", lang))}</th>'
