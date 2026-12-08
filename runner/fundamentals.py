@@ -359,6 +359,12 @@ def ticker_map():
     return {str(x["ticker"]).upper(): int(x["cik_str"]) for x in _json(TICKERS_URL).values()}
 
 
+def _why(e):
+    """A short reason for the data-status list: the HTTP status when there is one, else the kind of error."""
+    code = getattr(getattr(e, "response", None), "status_code", None)
+    return f"HTTP {code}" if code else type(e).__name__
+
+
 def _load(path):
     try:
         with open(path, encoding="utf-8") as f:
@@ -379,21 +385,17 @@ def collect(tickers, cache_path=None, financial=(), today=None):
         try:
             ciks = ticker_map()
         except (requests.RequestException, ValueError, KeyError) as e:
-            notes.append(f"基本面：取不到證交會的公司名冊（{type(e).__name__}）。")
+            notes.append(f"基本面：取不到證交會的公司名冊（{_why(e)}）。")
 
     def one(t):
         if t not in ciks:
             return t, ({"status": "none", "note": "證交會名冊內沒有這個代號"} if ciks else None)
         try:
             return t, parse(_json(FACTS_URL.format(ciks[t])), today, t in financial)
-        except requests.HTTPError as e:
-            code = e.response.status_code if e.response is not None else 0
-            if code == 404:
-                return t, {"status": "none", "note": "沒有呈交可讀取的財報數據"}
-            why[t] = f"HTTP {code}"
-            return t, None
         except (requests.RequestException, ValueError, KeyError, TypeError, AttributeError) as e:
-            why[t] = type(e).__name__
+            if _why(e) == "HTTP 404":
+                return t, {"status": "none", "note": "沒有呈交可讀取的財報數據"}
+            why[t] = _why(e)
             return t, None
 
     if need and ciks:
