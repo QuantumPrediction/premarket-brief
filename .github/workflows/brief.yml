@@ -1,13 +1,18 @@
 name: Daily pre-market brief
 
-# GitHub starts scheduled runs late, sometimes by many hours, so a fixed slot can miss the publication window.
-# A slot every 20 minutes, every day: the clock check below lets through only the one that lands inside the
-# Hong Kong window on a US trading day, and at most one edition per session is published.
+# Independent publication clock dispatches this workflow with an explicit HKT session date.
+# Native cron remains as a backup; do not enqueue slots outside the guard window.
 on:
   schedule:
     - cron: "30 1 * * 1-5" # primary Hong Kong start (UTC+8)
-    - cron: "7,27,47 * * * *" # late-delivery fallback
-  workflow_dispatch:        # the "Run workflow" button; manual runs skip the time check
+    - cron: "47 1 * * 1-5" # native fallback
+    - cron: "7,27,47 2 * * 1-5" # native fallback
+  workflow_dispatch:
+    inputs:
+      session_date:
+        description: "Hong Kong session date (YYYY-MM-DD) for timed runs; leave blank for a manual run"
+        type: string
+        required: false
 
 permissions:
   contents: write           # save history to the data branch
@@ -27,6 +32,7 @@ jobs:
     env:
       STATE_DIR: ${{ github.workspace }}/state
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      PMB_SCHEDULED_DATE: ${{ inputs.session_date }}
     steps:
       - uses: actions/checkout@v7
       - name: Record trigger details
