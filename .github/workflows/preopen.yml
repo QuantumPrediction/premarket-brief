@@ -1,11 +1,11 @@
 name: Pre-open update
 
-# Hong Kong wall-clock schedule plus retries, with at most one edition per session.
+# GitHub starts scheduled runs late, sometimes by many hours, so a fixed slot can miss the publication window.
+# A slot every 20 minutes, every day: the clock check below lets through only the one that lands inside the
+# Hong Kong window on a US trading day, and at most one edition per session is published.
 on:
   schedule:
-    - cron: "30 12 * * 1-5"
-    - cron: "45 12 * * 1-5"
-    - cron: "5 13 * * 1-5"
+    - cron: "17,37,57 * * * *"
   workflow_dispatch:        # the "Run workflow" button; manual runs skip the time check
 
 permissions:
@@ -32,10 +32,15 @@ jobs:
         env:
           CRON_EXPRESSION: ${{ github.event.schedule }}
         run: printf 'event=%s cron=%s source=%s\n' "$GITHUB_EVENT_NAME" "$CRON_EXPRESSION" "$GITHUB_SHA"
+      - name: Check the clock (no downloads; most slots stop here)
+        id: clock
+        run: python3 runner/time_window.py preopen "${{ github.event_name }}" >> "$GITHUB_OUTPUT"
       - name: Restore history (data branch)
+        if: steps.clock.outputs.go == 'true'
         run: bash runner/state.sh restore
-      - name: Check the time window
+      - name: Check that today's edition is not published yet
         id: win
+        if: steps.clock.outputs.go == 'true'
         run: python3 runner/time_window.py preopen "${{ github.event_name }}" "$STATE_DIR" >> "$GITHUB_OUTPUT"
 
   preopen:

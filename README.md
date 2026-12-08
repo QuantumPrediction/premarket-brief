@@ -5,7 +5,9 @@ This repository runs the US pre-market brief v6.3 on GitHub Actions every US tra
 - **09:30 Hong Kong time**: the morning brief for today's US trading session, based on the last completed US session. No same-day US pre-market prices are claimed in this edition.
 - **20:30 Hong Kong time**: the pre-market refresh uses this morning's plan and fresh pre-market bars. If the morning run did not complete, the evening run rebuilds today's plan once before generating the refresh.
 
-Both schedules use equivalent UTC cron times (Hong Kong is UTC+8 year-round), Monday to Friday, and skip US market holidays. Retry slots at 09:45 / 10:05 and 20:45 / 21:05 only run if the edition is missing. These are job start targets, not guaranteed publication times. The evening update must contain a recent completed five-minute QQQ bar from the 04:00–09:30 New York pre-market session. Failed or stale runs do not advance that edition's marker. Check the publish job and public page separately from generation.
+GitHub starts scheduled workflows late, sometimes by many hours, so each workflow asks every 20 minutes, every day. `runner/time_window.py` lets through only the slot that lands inside the Hong Kong window (09:30–11:00 for the brief, 20:30–21:20 for the refresh) on a US trading day, and only if that edition is not published yet; all other slots stop after a clock check that downloads nothing.
+
+US stocks trade 23 hours a day since 2026-12-06 (night session 21:00–04:00 ET). `runner/sessions.py` is the one definition of the sessions. The evening refresh adds a night-session table when the data source returns night bars, and leaves it out otherwise.
 
 ## Setup in short
 
@@ -32,7 +34,8 @@ The website and `settings.txt` are public. Do not put your real account size or 
 | `runner/ledger.py` | Signal ledger (`signal_ledger.json`) and regime history (`regime_history.json`): grades every top setup and, as a control group, the other candidates by fixed rules (see the file's header) |
 | `runner/check_site.py` | Checks the built website: local links, leftover notebook wording, sizer data, JSON, script syntax, page sizes |
 | `runner/i18n.py` | Traditional Chinese to Simplified Chinese and English |
-| `runner/time_window.py` | Lets one of the two daily schedules through (US daylight saving) |
+| `runner/time_window.py` | Lets through the one scheduled slot that lands inside the publication window |
+| `runner/sessions.py` | US trading sessions in New York time (night, pre-market, regular, after-hours) |
 | `runner/state.sh` | Saves and restores history on the `data` branch (one commit, replaced each run) |
 
 History (daily log, tier history, plan file, score history, signal ledger, regime history, website archive) lives on the `data` branch. Each brief run also writes `briefs/<run id>/data.json` with the numbers, tables and chart series of that run, for other front ends. The website keeps the newest run of each brief date for `ARCHIVE_DAYS` (365 by default); archived pages made with the old template (data-vendor links or notebook wording) are removed, with the redirects that pointed to them. Delete that branch to start fresh.
