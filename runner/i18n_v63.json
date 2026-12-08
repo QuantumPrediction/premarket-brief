@@ -401,7 +401,6 @@
   "個 ATR：可考慮按時間離場": "ATR: consider a time-based exit",
   "（格式：代號:股數:失效位:入場價:入場日）": "(format: ticker:shares:invalidation:entry price:entry date)",
   "已低於失效位": "is below the invalidation level",
-  "現在未到盤前時段（美東 4:00 起），報價是上日盤後或夜盤的。": "Pre-market trading has not started (from 4:00 ET); quotes are from the prior after-hours or the night session.",
   "夜盤價": "Night session",
   "夜盤走勢（美東 21:00–04:00）": "Night session (21:00–04:00 ET)",
   "夜盤最後價": "Night last",

@@ -482,7 +482,7 @@ def main():
     if stale:
         banner.append(f"計劃檔是為 {plan.get('brief_date')} 準備的，不是 {target:%Y-%m-%d}：以下價位只作參考。")
     if phase == "未到盤前時段":
-        banner.append("現在未到盤前時段（美東 4:00 起），報價是上日盤後或夜盤的。")
+        banner.append("現在未到盤前時段（美東 4:00 起），報價是上日盤後的。")
     elif phase == "盤中":
         banner.append("已經開市：以下用的是開市後的報價（可能有延誤），預設單的判斷只供參考。")
     if not np.isnan(gap_atr) and gap_atr <= -1:
