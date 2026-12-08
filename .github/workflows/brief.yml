@@ -54,6 +54,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+      SEC_EMAIL: ${{ secrets.SEC_EMAIL }}             # contact address the SEC requires for its data service (request header only)
       PMB_PRODUCTION: '1'
       DEMO_ACCOUNT: ${{ vars.DEMO_ACCOUNT }}
       RISK_PCT: ${{ vars.RISK_PCT }}

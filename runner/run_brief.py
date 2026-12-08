@@ -17,6 +17,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (HK, LANGS, ROOT, clean_links, ensure_languages, env, env_bool, env_num, github_wording, now_et, redirect_page,
                     run_script, translate_doc, write)  # noqa: E402
+import fundamentals  # noqa: E402
 import ledger  # noqa: E402
 from publication import hk_session, require_plan  # noqa: E402
 
@@ -48,7 +49,7 @@ def summary(G):
                 "tier": tier, "setup": str(c.get("Setup", "")), "sector": sec(t), "close": close, "trigger": trig, "stop": stop,
                 "dist": num(dist, 1), "risk": num(risk, 1), "earn": str(c.get("Earn", "") or ""),
                 "missing": str(c.get("Reason", "") or "") or "；".join(str(m[1]) for m in c.get("Miss", []) or []),   # what the brief shows as 尚欠
-                "why": str(c.get("Why", "") or ""), "live": bool(live)}   # live = its gate is open today, so it can become an order
+                "why": str(c.get("Why", "") or ""), "fund": fundamentals.one_line(G.get("T6_FA", {}).get(t)), "live": bool(live)}   # live = its gate is open today, so it can become an order
 
     long_ok, short_ok = bool(G.get("long_ok")), bool(G.get("T6_SGATE"))
     picks = ([pick(c, G.get("T6_TOP_L", "A 級"), long_ok) for c in G.get("T6_LA", [])]
@@ -131,7 +132,7 @@ def data_json(G, s, recs):
                    "gates": s.get("gates"), "budget": G.get("T6_BUD"), "breakout_success_rate": G.get("BO_FOLLOW"),
                    "pct_above_50": G.get("pct50_now"), "vix": G.get("vix_now")},
         "demo_account": {"equity": G.get("ACCOUNT_EQUITY"), "base_risk_pct": G.get("BASE_RISK_PCT")},
-        "candidates": cands, "orders": G.get("T6_ORD", []), "playbook": list(G.get("PLAY", [])), "quality": list(G.get("quality", [])),
+        "candidates": cands, "fundamentals": G.get("T6_FA", {}), "orders": G.get("T6_ORD", []), "playbook": list(G.get("PLAY", [])), "quality": list(G.get("quality", [])),
         "series": {"score": series(G.get("SCORE")) if G.get("SCORE") is not None else [], "qqq": qqq},
         "ledger": {"summary": ledger.summary(recs), "recent": [r for r in recs if r["group"] == "top"][-60:]},
     })

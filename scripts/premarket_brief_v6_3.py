@@ -103,6 +103,7 @@ if os.environ.get("PMB_SKIP_INSTALL") != "1":
 
 import numpy as np
 import sessions as US                             # runner/sessions.py：美股交易時段的唯一定義（夜盤、盤前、正式、盤後）
+import fundamentals as FA                         # runner/fundamentals.py：名單股票的基本面（公司向美國證交會呈交的報表數據）
 import pandas as pd
 import requests
 import yfinance as yf
@@ -3951,6 +3952,52 @@ if V6_OK:
         t6_fail("風險預算與分散檢查", e)
 
 
+# ---------- v6.4：基本面摘要。首選、B 級和自選名單每隻一張卡，數字取自公司呈交的報表，只列事實，不評級 ----------
+T6_FA = {}                                                       # 代號 → 基本面卡（格式見 runner/fundamentals.py 的 parse）
+FA_NOTE = ("數字取自公司向美國證券交易委員會呈交的季度和年度報表（EDGAR），每一季和上年同一季比較，最新一季排在最前。"
+           "這裡只列事實，不是評級，也不是買賣建議。「—」代表報表內沒有這個項目，或者無法按季計算；外國公司不呈交季度報表，所以沒有數據。")
+FA_METHOD = ("基本面摘要的數字全部來自公司呈交的報表，簡報不作估算：營收取報表內的總營收；第四季沒有獨立呈交，由全年數字減去首九個月得出；"
+             "盈利用歸屬股東的淨利比較，不受拆股影響，每股盈利的變化大約等於淨利的變化減去股數的變化；自由現金流是近四季的經營現金流減資本開支；"
+             "現金只計現金及等同現金的項目，不包括證券投資；借款不包括租賃負債，個別公司另行列示的借款項目可能沒有計入；銀行和保險公司不列現金流與借款。"
+             "報表在業績公佈後數日至數星期才呈交，所以剛公佈的一季可能未出現。數字由程式讀取，未經人手核對，以公司的原始報表為準。")
+
+def t6_fundamentals():
+    """取名單內每隻股票的基本面卡；取不到的在「數據狀態」列出，簡報其餘部分照常。"""
+    global T6_FA
+    cands = T6_LA + T6_SA + T6_LB + T6_SB + T6_WATCH
+    T6_FA, notes = FA.collect([c["Ticker"] for c in cands], os.path.join(HIST_DIR, "fundamentals.json"),
+                              {c["Ticker"] for c in cands if c.get("SecETF") == "XLF"})
+    quality.extend(notes)
+    lines = [f"  {c['Ticker']}｜{FA.one_line(T6_FA.get(c['Ticker']))}" for c in T6_LA + T6_SA if FA.one_line(T6_FA.get(c["Ticker"]))]
+    if lines:
+        T6_TXT.extend(["【基本面（公司報表數據，只列事實）】"] + lines)
+    print(f"基本面摘要：{sum(1 for d in T6_FA.values() if FA.ok(d))}/{len(T6_FA)} 隻有數據。")
+
+def t6_fa_card(t):
+    """計劃卡內的基本面一欄。"""
+    if t not in T6_FA:
+        return ""
+    return ("<b>基本面（公司報表數據）</b><table><tbody>"
+            + "".join(f"<tr><td>{esc(k)}</td><td>{esc(v)}</td></tr>" for k, v in FA.card_rows(T6_FA[t])) + "</tbody></table>")
+
+def t6_fa_table(cands):
+    """名單下面的基本面摘要表：每隻一行。"""
+    ticks = [t for t in dict.fromkeys(c["Ticker"] for c in cands) if t in T6_FA]
+    if not ticks:
+        return ""
+    last = len(FA.TABLE_HEAD) - 1
+    body = "".join("<tr>" + "".join(f"<td><b>{esc(x)}</b></td>" if i == 0 else f'<td class="wrap">{esc(x)}</td>' if i == last else f"<td>{esc(x)}</td>"
+                                    for i, x in enumerate(FA.table_cells(t, T6_FA[t]))) + "</tr>" for t in ticks)
+    return (f"<h3>基本面摘要（{len(ticks)} 隻）</h3>" + f'<div class="note">{esc(FA_NOTE)}</div>'
+            + '<div class="tw"><table><thead><tr>' + "".join(f"<th>{esc(h)}</th>" for h in FA.TABLE_HEAD) + f"</tr></thead><tbody>{body}</tbody></table></div>")
+
+if V6_OK:
+    try:
+        t6_fundamentals()
+    except Exception as e:
+        t6_warn("基本面摘要", e)
+
+
 # ---------- v6.2：近 10 日回顧（讀 daily_log.csv；同一個簡報日跑了幾次，只列最後一次）----------
 RUN_ID = f"{SESS_D:%Y-%m-%d}_run{RUN_TS:%m%d-%H%M}ET"       # 這次執行的編號：簡報日＋執行時間（美東）
 T6_HIST = []
@@ -4745,6 +4792,7 @@ def t6_card(c):
     for o_t, v in c["Corr"][:2]:
         rows.append(("分散", f"與 {o_t} 的相關係數 {v:.2f}：規則視兩者為同一風險單位"))
     H_.append("<table><tbody>" + "".join(f"<tr><td>{esc(k)}</td><td>{v if isinstance(v, Raw) else esc(v)}</td></tr>" for k, v in rows) + "</tbody></table>")
+    H_.append(t6_fa_card(t))
     if is_long and c["Through"]:
         sc = [f"開市價高於 {chase:,.2f}：高於規則追價上限；回到買入區並企穩前不符合條件。",
               f"開在 {pivot:,.2f} 至 {chase:,.2f} 之間：仍在買入區；規則要求首 30 分鐘不跌回 {pivot:,.2f} 之下。",
@@ -4956,6 +5004,7 @@ def method_html():
             + f"<h4>市況分數與級別</h4><p>{esc(REGIME_NOTE)}</p><p>{esc(REG_RULE)}</p>"
             + ("<h4>八項清單與分級</h4>" + "".join(f"<p>{esc(x)}</p>" for x in METHOD_CK) if METHOD_CK else "")
             + "<h4>跟進紀錄</h4><p>判定方法見上面「之前名單的跟進」：每個列出的形態按之後的日線自動判定，逐日累積成績。</p>"
+            + (f"<h4>基本面摘要</h4><p>{esc(FA_METHOD)}</p>" if T6_FA else "")
             + "<h4>數據與試算的局限</h4><ul>" + "".join(f"<li>{esc(x)}</li>" for x in DATA_NOTE) + "</ul></details>")
 
 def t6_page_head():
@@ -5052,6 +5101,7 @@ def t6_page_head():
         P.append(f"<h3>{esc(T6_LAB_S)}（回抽阻力名單，最多 {PLAN['s_a_max']} 隻；{esc(SHORT_TIMING.split('：')[0])}）</h3>" + t6_table(T6_SA, T6_CK_S))
         if T6_SB:
             P.append("<h3>做空 B 級</h3>" + t6_table(T6_SB, T6_CK_S, reason=True))
+    P.append(t6_fa_table(T6_LA + T6_LB + T6_SA + T6_SB + T6_WATCH))
     if T6_DIV:
         P.append("<h3>分散檢查</h3><ul>" + "".join(f"<li>{esc(x)}</li>" for x in T6_DIV) + "</ul>")
     METHOD_CK.append('A 級條件：形態完成、現價在觸發價之下 ' + f"{PLAN['near_trigger']:g}% 以內（或已升穿但仍在買入區）、{PLAN['earn_days']} 個交易日內沒有財報、"
