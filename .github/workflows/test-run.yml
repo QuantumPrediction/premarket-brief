@@ -31,7 +31,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
-      SEC_EMAIL: ${{ secrets.SEC_EMAIL }}             # optional: contact address for the SEC's data service (request header only)
+      SEC_EMAIL: ${{ secrets.SEC_EMAIL }}             # contact address the SEC requires for its data service (request header only)
       DEMO_ACCOUNT: ${{ vars.DEMO_ACCOUNT }}
       RISK_PCT: ${{ vars.RISK_PCT }}
       MAX_HEAT_PCT: ${{ vars.MAX_HEAT_PCT }}
@@ -62,18 +62,6 @@ jobs:
           if [ "$(python3 runner/common.py USE_OPENBB true)" != "false" ]; then
             pip install "openbb-core[pandas]" openbb-cboe openbb-finra || echo "OpenBB did not install; the brief runs without the extra data layer."
           fi
-
-      - name: TEMP diagnose SEC access (to be removed)
-        run: |
-          for ua in "premarket-brief https://github.com/QuantumPrediction/premarket-brief" "QuantumPrediction premarket-brief (https://github.com/QuantumPrediction/premarket-brief/issues)"; do
-            for url in "https://www.sec.gov/files/company_tickers.json" "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/Revenues.json" "https://data.sec.gov/submissions/CIK0000320193.json"; do
-              code=$(curl -s -o /tmp/body -w "%{http_code}" --compressed --max-time 30 -H "User-Agent: $ua" "$url" || true)
-              echo "DIAG ua=[$ua] url=$url code=$code bytes=$(wc -c < /tmp/body)"
-              head -c 400 /tmp/body | tr '\n' ' ' | sed 's/<[^>]*>/ /g' | tr -s ' ' | cut -c1-300 | sed 's/^/DIAG body: /'
-              echo
-              sleep 1
-            done
-          done
 
       - name: Check the fundamentals source (a few well-known companies, printed to the log)
         run: python runner/fundamentals.py AAPL MSFT NVDA JPM COST LLY CRWD ASML

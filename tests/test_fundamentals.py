@@ -200,9 +200,10 @@ class CollectTests(unittest.TestCase):
             self.assertEqual(FA.card_rows(cards["NEW"]), [("基本面", "暫時取不到")])
             self.assertEqual(FA.one_line(cards["NEW"]), "")
 
-    def test_without_address_the_project_page_is_the_contact(self):
+    def test_without_a_contact_address_nothing_is_requested(self):
         os.environ.pop("SEC_EMAIL", None)
-        self.assertIn("github.com/QuantumPrediction/premarket-brief", FA._headers()["User-Agent"])
+        cards, notes = FA.collect(["ABC"], today=TODAY)
+        self.assertEqual((cards, len(notes), self.calls), ({}, 1, []))
 
 
 if __name__ == "__main__":

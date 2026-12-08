@@ -7,8 +7,9 @@ Rules of this module
   - Only figures the company itself filed are shown, with the quarter they belong to and the date they were filed.
   - A figure that cannot be worked out is left empty ("—"). Nothing is estimated and nothing is scored.
   - The fourth quarter is not filed on its own: it is the full year minus the first nine months (marked q4 in the card).
-  - SEC_EMAIL (the contact address the SEC asks automated readers to give) goes into the request header only.
-    It is never written to a file, a log line or the page.
+  - SEC_EMAIL (the contact address the SEC requires from automated readers) goes into the request header only.
+    It is never written to a file, a log line or the page. Without it the SEC answers 403 ("undeclared automated tool"),
+    so nothing is requested and the brief simply has no fundamentals section.
 """
 import datetime as dt
 import json
@@ -334,10 +335,12 @@ def one_line(d):
 _gate, _last = threading.Lock(), [0.0]
 
 
+def contact():
+    return os.environ.get("SEC_EMAIL", "").strip()
+
+
 def _headers():
-    who = os.environ.get("SEC_EMAIL", "").strip()
-    contact = who or "https://github.com/QuantumPrediction/premarket-brief"
-    return {"User-Agent": f"premarket-brief {contact}", "Accept-Encoding": "gzip, deflate"}
+    return {"User-Agent": f"premarket-brief {contact()}", "Accept-Encoding": "gzip, deflate"}
 
 
 def _json(url, tries=3):
@@ -376,6 +379,8 @@ def _load(path):
 def collect(tickers, cache_path=None, financial=(), today=None):
     """Cards for the tickers. A ticker fetched earlier today comes from the cache; when the SEC cannot be reached the last
     saved card is used and a note says so. Returns ({ticker: card}, notes) — the notes go to the page's data-status list."""
+    if not contact():
+        return {}, ["基本面摘要：數據來源未設定聯絡電郵，今次略過。"]
     today = today or dt.date.today()
     tickers = list(dict.fromkeys(t for t in tickers if t))
     cache = _load(cache_path) if cache_path else {}

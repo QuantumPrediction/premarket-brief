@@ -5004,7 +5004,7 @@ def method_html():
             + f"<h4>市況分數與級別</h4><p>{esc(REGIME_NOTE)}</p><p>{esc(REG_RULE)}</p>"
             + ("<h4>八項清單與分級</h4>" + "".join(f"<p>{esc(x)}</p>" for x in METHOD_CK) if METHOD_CK else "")
             + "<h4>跟進紀錄</h4><p>判定方法見上面「之前名單的跟進」：每個列出的形態按之後的日線自動判定，逐日累積成績。</p>"
-            + f"<h4>基本面摘要</h4><p>{esc(FA_METHOD)}</p>"
+            + (f"<h4>基本面摘要</h4><p>{esc(FA_METHOD)}</p>" if T6_FA else "")
             + "<h4>數據與試算的局限</h4><ul>" + "".join(f"<li>{esc(x)}</li>" for x in DATA_NOTE) + "</ul></details>")
 
 def t6_page_head():

@@ -457,6 +457,7 @@
   "暫時取不到": "Temporarily unavailable",
   "基本面：取不到證交會的公司名冊（": "Fundamentals: the SEC's company list could not be fetched (",
   "基本面：今次取不到，沿用上次取得的數據：": "Fundamentals: not available this run; showing the last saved figures: ",
-  "基本面：暫時取不到 ": "Fundamentals: temporarily unavailable for "
+  "基本面：暫時取不到 ": "Fundamentals: temporarily unavailable for ",
+  "基本面摘要：數據來源未設定聯絡電郵，今次略過。": "Fundamentals summary: no contact address is set for the data source, so it was skipped this run."
  }
 }
