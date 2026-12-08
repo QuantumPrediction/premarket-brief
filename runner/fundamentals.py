@@ -7,6 +7,9 @@ Rules of this module
   - Only figures the company itself filed are shown, with the quarter they belong to and the date they were filed.
   - A figure that cannot be worked out is left empty ("—"). Nothing is estimated and nothing is scored.
   - The fourth quarter is not filed on its own: it is the full year minus the first nine months (marked q4 in the card).
+  - Earnings growth is on net income, not per share: net income can be added and subtracted across quarters and is not
+    moved by a share split (a per-share figure worked out as year minus nine months is wrong when a split falls in between;
+    seen on real filings). The change in the share count is shown next to it.
   - SEC_EMAIL (the contact address the SEC requires from automated readers) goes into the request header only.
     It is never written to a file, a log line or the page. Without it the SEC answers 403 ("undeclared automated tool"),
     so nothing is requested and the brief simply has no fundamentals section.
@@ -28,14 +31,12 @@ SPAN = {"q": (75, 120), "h": (160, 200), "n": (245, 295), "y": (340, 385)}   # d
 #        (a quarter is 12 to 17 weeks: some companies run three 12-week quarters and a 16-week fourth)
 YEAR = (350, 380)                    # the same quarter a year earlier ends this many days before
 STALE_DAYS = 200                     # a latest quarter older than this is shown as out of date
-SPLIT_PCT = 25                       # share count moved more than this in a year: compare net income, not per-share earnings
 SOURCE = "美國證券交易委員會 EDGAR"
 
 TAGS = dict(                         # one idea, the several names companies file it under
     rev=["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "RevenueFromContractWithCustomerIncludingAssessedTax",
          "SalesRevenueNet", "SalesRevenueGoodsNet", "RevenuesNetOfInterestExpense"],
     ni=["NetIncomeLoss", "ProfitLoss"],
-    eps=["EarningsPerShareDiluted", "EarningsPerShareBasicAndDiluted", "EarningsPerShareBasic"],
     gp=["GrossProfit"],
     cost=["CostOfRevenue", "CostOfGoodsAndServicesSold", "CostOfGoodsSold"],
     op=["OperatingIncomeLoss"],
@@ -44,11 +45,10 @@ TAGS = dict(                         # one idea, the several names companies fil
     shares=["WeightedAverageNumberOfDilutedSharesOutstanding", "WeightedAverageNumberOfSharesOutstandingBasic"],
 )
 CASH = ["CashAndCashEquivalentsAtCarryingValue", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]
-CASH_ST = ["ShortTermInvestments", "MarketableSecuritiesCurrent", "AvailableForSaleSecuritiesDebtSecuritiesCurrent"]
-CASH_ALL = "CashCashEquivalentsAndShortTermInvestments"
 DEBT_SHORT = ["ShortTermBorrowings", "CommercialPaper"]
-DEBT_SETS = [                        # ways a company states its borrowings; the largest total found is used (no double counting)
-    ["DebtLongtermAndShorttermCombinedAmount"],
+DEBT_WHOLE = [["DebtLongtermAndShorttermCombinedAmount"],               # totals that already hold the short-term borrowings
+              ["LongTermDebtNoncurrent", "DebtCurrent"]]
+DEBT_SETS = DEBT_WHOLE + [           # ways a company states its borrowings; the largest total found is used (no double counting)
     ["LongTermDebt"],                                                    # includes the part due within a year
     ["LongTermDebtNoncurrent", "LongTermDebtCurrent"],
     ["LongTermDebtAndCapitalLeaseObligations", "LongTermDebtAndCapitalLeaseObligationsCurrent"],
@@ -184,21 +184,17 @@ def borrowings(facts, e):
     """Total borrowings on the date e: the largest of the ways the company states them; None when none is filed."""
     short = max((at(facts, t, e) or 0) for t in DEBT_SHORT)
     totals = []
-    for i, tags in enumerate(DEBT_SETS):
+    for tags in DEBT_SETS:
         vals = [at(facts, t, e) for t in tags]
-        if vals[0] is None and not any(vals):
+        if all(v is None for v in vals):
             continue
-        totals.append(sum(v or 0 for v in vals) + (0 if i == 0 else short))
+        totals.append(sum(v or 0 for v in vals) + (0 if tags in DEBT_WHOLE else short))
     return max(totals) if totals else (short or None)
 
 
-def cash_and_investments(facts, e):
-    cash = next((v for v in (at(facts, t, e) for t in CASH) if v is not None), None)
-    st = next((v for v in (at(facts, t, e) for t in CASH_ST) if v is not None), 0)
-    both = at(facts, CASH_ALL, e)
-    if cash is None and both is None:
-        return None
-    return max((cash or 0) + st, both or 0)
+def cash(facts, e):
+    """Cash and cash equivalents on the date e (securities held as investments are filed under too many names to add up)."""
+    return next((v for v in (at(facts, t, e) for t in CASH) if v is not None), None)
 
 
 # ---------- one company ----------
@@ -214,15 +210,13 @@ def val(q, e):
 def parse(facts, today, financial=False):
     """The card of one company from its EDGAR company facts. financial=True: banks and insurers, where cash flow and
     borrowings do not mean what they mean elsewhere, so those lines are left out."""
-    T = {k: tag_quarters(facts, tags, "USD/shares" if k == "eps" else "USD") for k, tags in TAGS.items() if k != "shares"}
+    T = {k: tag_quarters(facts, tags) for k, tags in TAGS.items() if k != "shares"}
     if not T["rev"]:
         return {"status": "none", "note": "沒有按季的營收數據"}
     last = max(max(q) for _, q in T["rev"])
     rev = best(T["rev"], last, largest=True)
     ends = sorted(rev)[-3:][::-1]
     sh = same_span_change(series(facts, TAGS["shares"], "shares"), last)
-    per_share = bool(best(T["eps"], last)) and not (sh is not None and abs(sh) > SPLIT_PCT)
-    earn = T["eps"] if per_share else T["ni"]
     r_now, r_prev = pair(T["rev"], last, largest=True)
 
     def margins(key):
@@ -235,9 +229,9 @@ def parse(facts, today, financial=False):
 
     d = {
         "status": "stale" if (today - last).days > STALE_DAYS else "ok", "asof": last.isoformat(), "filed": rev[last][1],
-        "q4": bool(rev[last][2]), "financial": bool(financial), "per_share": per_share,
+        "q4": bool(rev[last][2]), "financial": bool(financial),
         "rev": [dict(zip(("end", "val", "prev"), (e.isoformat(),) + pair(T["rev"], e, largest=True))) for e in ends],
-        "earn": [dict(zip(("end", "val", "prev"), (e.isoformat(),) + pair(earn, e))) for e in ends],
+        "earn": [dict(zip(("end", "val", "prev"), (e.isoformat(),) + pair(T["ni"], e))) for e in ends],
         "gm": margins("gp"), "om": margins("op"), "fcf": None, "cash": None, "debt": None, "shares_yoy": sh,
     }
     for r in d["rev"]:
@@ -245,8 +239,8 @@ def parse(facts, today, financial=False):
     if not financial:
         cfo, capex = ttm(best(T["cfo"], last), last), ttm(best(T["capex"], last), last)
         d["fcf"] = None if cfo is None or capex is None else cfo - capex
-        d["cash"], d["debt"] = cash_and_investments(facts, last), borrowings(facts, last)
-    d["flags"] = flags(d, val(best(T["ni"], last), last))
+        d["cash"], d["debt"] = cash(facts, last), borrowings(facts, last)
+    d["flags"] = flags(d, d["earn"][0]["val"])
     return d
 
 
@@ -260,11 +254,11 @@ def why(facts, today):
     for k, tags in TAGS.items():
         if k == "shares":
             continue
-        for t, q in tag_quarters(facts, tags, "USD/shares" if k == "eps" else "USD"):
+        for t, q in tag_quarters(facts, tags):
             ends = sorted(q)[-6:]
             out.append(f"{k:5} {t}: " + "  ".join(f"{e:%y-%m-%d}={q[e][0]:,.6g}{'*' if q[e][2] else ''}" for e in ends))
-    out.append("at " + d["asof"] + ": " + "  ".join(f"{t}={at(facts, t, last):,.0f}" for t in CASH + CASH_ST + [CASH_ALL] + DEBT_SHORT
-                                                     + [x for s in DEBT_SETS for x in s] if at(facts, t, last) is not None))
+    out.append("at " + d["asof"] + ": " + "  ".join(f"{t}={at(facts, t, last):,.0f}" for t in CASH + DEBT_SHORT
+                                                     + list(dict.fromkeys(x for s in DEBT_SETS for x in s)) if at(facts, t, last) is not None))
     return out
 
 
@@ -332,10 +326,6 @@ def earn_txt(d):
     return "、".join(swing_txt(r["val"], r["prev"]) for r in d["earn"])
 
 
-def earn_label(d):
-    return "每股盈利按年" if d["per_share"] else "淨利按年"
-
-
 def flags_txt(d):
     return "；".join(d["flags"]) if d["flags"] else "沒有"
 
@@ -346,16 +336,16 @@ def card_rows(d):
         return [("基本面", (d or {}).get("note") or "暫時取不到")]
     rows = [("財報期間", period_txt(d)),
             ("營收按年", f"{rev_txt(d)}（最新季在前；最新季營收 {usd(d['rev'][0]['val'])}）"),
-            (earn_label(d), f"{earn_txt(d)}（最新季在前）"),
+            ("淨利按年", f"{earn_txt(d)}（最新季在前）"),
             ("利潤率", f"毛利率 {margin_txt(d['gm'])}；經營利潤率 {margin_txt(d['om'])}")]
     if not d["financial"]:
-        rows.append(("現金流與借款", f"自由現金流（近四季）{usd(d['fcf'])}；現金及短期投資 {usd(d['cash'])}；借款 {usd(d['debt'])}"))
+        rows.append(("現金流與借款", f"自由現金流（近四季）{usd(d['fcf'])}；現金 {usd(d['cash'])}；借款 {usd(d['debt'])}"))
     rows.append(("股數按年", pct_txt(d["shares_yoy"])))
     rows.append(("留意", flags_txt(d)))
     return rows
 
 
-TABLE_HEAD = ["代號", "財報季度", "營收按年（近三季）", "盈利按年（近三季）", "毛利率", "經營利潤率", "自由現金流（近四季）", "股數按年", "留意"]
+TABLE_HEAD = ["代號", "財報季度", "營收按年（近三季）", "淨利按年（近三季）", "毛利率", "經營利潤率", "自由現金流（近四季）", "股數按年", "留意"]
 
 
 def table_cells(ticker, d):
@@ -363,7 +353,7 @@ def table_cells(ticker, d):
     if not ok(d):
         return [ticker, "—", (d or {}).get("note") or "暫時取不到"] + ["—"] * 5 + ["—"]
     return [ticker, d["asof"] + ("（已過期）" if d["status"] == "stale" else ""), rev_txt(d),
-            earn_txt(d) + ("" if d["per_share"] else "（淨利）"), margin_txt(d["gm"]), margin_txt(d["om"]),
+            earn_txt(d), margin_txt(d["gm"]), margin_txt(d["om"]),
             "不適用" if d["financial"] else usd(d["fcf"]), pct_txt(d["shares_yoy"]), flags_txt(d)]
 
 
@@ -371,7 +361,7 @@ def one_line(d):
     """One line for the home page and the text summary; empty when there is nothing to show."""
     if not ok(d):
         return ""
-    return f"營收按年 {rev_txt(d)}｜{earn_label(d)} {earn_txt(d)}｜留意：{flags_txt(d)}（季度截至 {d['asof']}）"
+    return f"營收按年 {rev_txt(d)}｜淨利按年 {earn_txt(d)}｜留意：{flags_txt(d)}（季度截至 {d['asof']}）"
 
 
 # ---------- fetching ----------

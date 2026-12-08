@@ -49,14 +49,12 @@ def company(last=(2026, 3), **extra):
     gaap = {
         "Revenues": {"units": {"USD": income({2025: [100, 110, 120, 130], 2026: [125, 143, 162, 0]}, y, n)}},
         "NetIncomeLoss": {"units": {"USD": income({2025: [10, 11, 12, 13], 2026: [15, 17, 18, 0]}, y, n)}},
-        "EarningsPerShareDiluted": {"units": {"USD/shares": income({2025: [1.0, 1.1, 1.2, 1.3], 2026: [1.5, 1.7, 1.8, 0]}, y, n)}},
         "GrossProfit": {"units": {"USD": income({2025: [40, 44, 48, 52], 2026: [55, 63, 81, 0]}, y, n)}},
         "OperatingIncomeLoss": {"units": {"USD": income({2025: [15, 16, 18, 20], 2026: [20, 23, 27, 0]}, y, n)}},
         "NetCashProvidedByUsedInOperatingActivities": {"units": {"USD": cash_flow({2025: [20, 25, 30, 35], 2026: [30, 35, 40, 0]}, y, n)}},
         "PaymentsToAcquirePropertyPlantAndEquipment": {"units": {"USD": cash_flow({2025: [5, 5, 5, 5], 2026: [6, 6, 6, 0]}, y, n)}},
         "WeightedAverageNumberOfDilutedSharesOutstanding": {"units": {"shares": income({2025: [10, 10, 10, 10], 2026: [10, 10, 10.2, 0]}, y, n)}},
         "CashAndCashEquivalentsAtCarryingValue": {"units": {"USD": [{"end": "2026-09-30", "val": 50, "form": "10-Q", "filed": "2026-10-30"}]}},
-        "ShortTermInvestments": {"units": {"USD": [{"end": "2026-09-30", "val": 25, "form": "10-Q", "filed": "2026-10-30"}]}},
         "LongTermDebtNoncurrent": {"units": {"USD": [{"end": "2026-09-30", "val": 90, "form": "10-Q", "filed": "2026-10-30"}]}},
         "LongTermDebtCurrent": {"units": {"USD": [{"end": "2026-09-30", "val": 10, "form": "10-Q", "filed": "2026-10-30"}]}},
         "LongTermDebt": {"units": {"USD": [{"end": "2026-09-30", "val": 100, "form": "10-Q", "filed": "2026-10-30"}]}},
@@ -74,8 +72,7 @@ class PeriodTests(unittest.TestCase):
         self.assertEqual((d["status"], d["asof"], d["filed"], d["q4"]), ("ok", "2026-09-30", "2026-10-30", False))
         self.assertEqual([round(r["yoy"]) for r in d["rev"]], [35, 30, 25])
         self.assertEqual(FA.rev_txt(d), "+35%、+30%、+25%")
-        self.assertEqual(FA.earn_txt(d), "+50%、+55%、+50%")
-        self.assertTrue(d["per_share"])
+        self.assertEqual(FA.earn_txt(d), "+50%、+55%、+50%")          # net income 18/12, 17/11, 15/10
 
     def test_fourth_quarter_is_year_minus_nine_months(self):
         q = FA.quarters(FA.series(company((2025, 4)), FA.TAGS["rev"]))
@@ -99,13 +96,18 @@ class PeriodTests(unittest.TestCase):
         self.assertIsNone(FA.ttm(q, D(2026, 9, 30)))
 
     def test_restated_comparative_wins(self):
-        """After a 2-for-1 split the new 10-Q restates last year's quarter; growth must use the restated figure."""
-        eps = income({2025: [2.0, 2.2, 2.4, 2.6], 2026: [1.5, 1.7, 1.8, 0]}, 2026, 3)
-        for end, v in (("2025-09-30", 1.2), ("2025-06-30", 1.1), ("2025-03-31", 1.0)):
-            eps.append({"start": end[:5] + {"09": "07-01", "06": "04-01", "03": "01-01"}[end[5:7]], "end": end, "val": v,
-                        "form": "10-Q", "filed": "2026-10-30"})
-        d = FA.parse(company(EarningsPerShareDiluted={"units": {"USD/shares": eps}}), TODAY)
-        self.assertEqual(FA.earn_txt(d), "+50%、+55%、+50%")
+        """A later filing restates last year's quarter (here: net income 12 -> 9); growth must use the restated figure."""
+        ni = income({2025: [10, 11, 12, 13], 2026: [15, 17, 18, 0]}, 2026, 3)
+        ni.append({"start": "2025-07-01", "end": "2025-09-30", "val": 9, "form": "10-Q", "filed": "2026-10-30"})
+        d = FA.parse(company(NetIncomeLoss={"units": {"USD": ni}}), TODAY)
+        self.assertEqual(FA.earn_txt(d), "+100%、+55%、+50%")
+
+    def test_share_split_does_not_move_the_share_change(self):
+        """2-for-1 split: the old 10-Q said 10 shares, the new one restates that quarter as 20 against 20.4 now."""
+        sh = income({2025: [10, 10, 10, 10], 2026: [20, 20, 20.4, 0]}, 2026, 3)
+        sh.append({"start": "2025-07-01", "end": "2025-09-30", "val": 20, "form": "10-Q", "filed": "2026-10-30"})
+        d = FA.parse(company(WeightedAverageNumberOfDilutedSharesOutstanding={"units": {"shares": sh}}), TODAY)
+        self.assertAlmostEqual(d["shares_yoy"], 2.0)
 
     def test_52_week_year(self):
         q = {D(2026, 9, 26): (1, "", False), D(2025, 9, 27): (1, "", False), D(2026, 6, 27): (1, "", False)}
@@ -134,19 +136,19 @@ class PeriodTests(unittest.TestCase):
         self.assertEqual([q[e][0] for e in sorted(q)], [10, 20, 30, 40])
         self.assertEqual(FA.ttm(q, D(2026, 8, 30)), 100)
 
-    def test_big_share_change_switches_to_net_income(self):
-        sh = income({2025: [10, 10, 10, 10], 2026: [20, 20, 20, 0]}, 2026, 3)
+    def test_new_shares_are_flagged(self):
+        sh = income({2025: [10, 10, 10, 10], 2026: [11, 11, 11, 0]}, 2026, 3)
         d = FA.parse(company(WeightedAverageNumberOfDilutedSharesOutstanding={"units": {"shares": sh}}), TODAY)
-        self.assertFalse(d["per_share"])
-        self.assertEqual(FA.earn_label(d), "淨利按年")
-        self.assertEqual(FA.earn_txt(d), "+50%、+55%、+50%")          # net income 18/12, 17/11, 15/10
-        self.assertIn("股數按年 +100%", d["flags"])
+        self.assertIn("股數按年 +10%", d["flags"])
 
     def test_margins_cash_and_borrowings(self):
         d = FA.parse(company(), TODAY)
         self.assertEqual([round(x, 1) for x in d["gm"]], [50.0, 40.0])
         self.assertEqual([round(x, 1) for x in d["om"]], [16.7, 15.0])
-        self.assertEqual((d["cash"], d["debt"]), (75, 100))           # 100 once: the two ways of stating it are not added up
+        self.assertEqual((d["cash"], d["debt"]), (50, 100))           # 100 once: the two ways of stating it are not added up
+        cur = {"units": {"USD": [{"end": "2026-09-30", "val": 30, "form": "10-Q", "filed": "2026-10-30"}]}}
+        f = company(DebtCurrent=cur, ShortTermBorrowings=cur)        # all debt due within a year: 90 + 30, short-term not added again
+        self.assertEqual(FA.parse(f, TODAY)["debt"], 130)            # LongTermDebt 100 + short-term 30 gives the same total
         self.assertAlmostEqual(d["shares_yoy"], 2.0)
 
     def test_bank_has_no_cash_flow_line(self):

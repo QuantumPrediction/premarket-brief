@@ -411,8 +411,6 @@
   "夜盤：": "Night session: ",
   "夜盤成交集中在少數大型 ETF 和大型股，其他股票成交稀疏、買賣差價闊，價位只供參考；沒有夜盤成交的代號不列出。盤前成交量仍然只計美東 4:00 之後。": "Night-session trading is concentrated in a few large ETFs and large caps; other names trade thinly with wide spreads, so prices are indicative only. Names with no night trades are left out. Pre-market volume still counts from 4:00 ET.",
   "數字取自公司向美國證券交易委員會呈交的季度和年度報表（EDGAR），每一季和上年同一季比較，最新一季排在最前。這裡只列事實，不是評級，也不是買賣建議。「—」代表報表內沒有這個項目，或者無法按季計算；外國公司不呈交季度報表，所以沒有數據。": "Figures come from the quarterly and annual reports each company files with the U.S. Securities and Exchange Commission (EDGAR). Each quarter is compared with the same quarter a year earlier, latest quarter first. These are facts only: not a rating and not a recommendation to buy or sell. “—” means the item is not in the filing or cannot be worked out by quarter. Foreign companies do not file quarterly reports, so they have no data.",
-  "基本面摘要的數字全部來自公司呈交的報表，簡報不作估算：營收取報表內的總營收；第四季沒有獨立呈交，由全年數字減去首九個月得出；股數一年內變動超過 ": "Every figure in the fundamentals summary comes from the company's own filings; the brief estimates nothing. Revenue is total revenue as filed. The fourth quarter is not filed on its own, so it is the full year minus the first nine months. When the share count moves more than ",
-  "%（例如拆股）時，盈利改用淨利比較；自由現金流是近四季的經營現金流減資本開支；借款不包括租賃負債，可換股債券如果在報表內另行列示，可能沒有計入；銀行和保險公司不列現金流與借款。報表在業績公佈後數日至數星期才呈交，所以剛公佈的一季可能未出現。數字由程式讀取，未經人手核對，以公司的原始報表為準。": "% in a year (a stock split, for example), earnings are compared on net income instead of per share. Free cash flow is operating cash flow minus capital spending over the last four quarters. Borrowings exclude lease liabilities, and convertible notes listed separately in the filing may be left out. Banks and insurers get no cash-flow or borrowings line. Filings arrive days to weeks after results are announced, so the quarter just reported may not show yet. The figures are read by a program and not checked by hand; the company's original filing is the reference.",
   "基本面摘要": "Fundamentals summary",
   "基本面（公司報表數據）": "Fundamentals (from company filings)",
   "【基本面（公司報表數據，只列事實）】": "[Fundamentals (from company filings; facts only)]",
@@ -420,11 +418,8 @@
   "財報季度": "Fiscal quarter",
   "財報期間": "Reporting period",
   "營收按年（近三季）": "Revenue YoY (last 3 quarters)",
-  "盈利按年（近三季）": "Earnings YoY (last 3 quarters)",
   "營收按年": "Revenue YoY",
-  "每股盈利按年": "EPS YoY",
   "淨利按年": "Net income YoY",
-  "（淨利）": " (net income)",
   "毛利率": "Gross margin",
   "經營利潤率": "Operating margin",
   "利潤率": "Margins",
@@ -439,7 +434,6 @@
   "（最新季在前）": " (latest quarter first)",
   "（一年前 ": " (a year ago ",
   "現金流與借款": "Cash flow and borrowings",
-  "現金及短期投資": "Cash and short-term investments",
   "借款": "Borrowings",
   "營收按年倒退": "Revenue down YoY",
   "營收增長連續兩季放緩": "Revenue growth slowed two quarters in a row",
@@ -458,6 +452,10 @@
   "基本面：取不到證交會的公司名冊（": "Fundamentals: the SEC's company list could not be fetched (",
   "基本面：今次取不到，沿用上次取得的數據：": "Fundamentals: not available this run; showing the last saved figures: ",
   "基本面：暫時取不到 ": "Fundamentals: temporarily unavailable for ",
-  "基本面摘要：數據來源未設定聯絡電郵，今次略過。": "Fundamentals summary: no contact address is set for the data source, so it was skipped this run."
+  "基本面摘要：數據來源未設定聯絡電郵，今次略過。": "Fundamentals summary: no contact address is set for the data source, so it was skipped this run.",
+  "基本面摘要的數字全部來自公司呈交的報表，簡報不作估算：營收取報表內的總營收；第四季沒有獨立呈交，由全年數字減去首九個月得出；盈利用歸屬股東的淨利比較，不受拆股影響，每股盈利的變化大約等於淨利的變化減去股數的變化；自由現金流是近四季的經營現金流減資本開支；現金只計現金及等同現金的項目，不包括證券投資；借款不包括租賃負債，個別公司另行列示的借款項目可能沒有計入；銀行和保險公司不列現金流與借款。報表在業績公佈後數日至數星期才呈交，所以剛公佈的一季可能未出現。數字由程式讀取，未經人手核對，以公司的原始報表為準。": "Every figure in the fundamentals summary comes from the company's own filings; the brief estimates nothing. Revenue is total revenue as filed. The fourth quarter is not filed on its own, so it is the full year minus the first nine months. Earnings are compared on net income attributable to shareholders, which a stock split does not move; the change in earnings per share is roughly the change in net income minus the change in the share count. Free cash flow is operating cash flow minus capital spending over the last four quarters. Cash counts cash and cash equivalents only, not securities held as investments. Borrowings exclude lease liabilities, and borrowings a company lists under a separate heading may be left out. Banks and insurers get no cash-flow or borrowings line. Filings arrive days to weeks after results are announced, so the quarter just reported may not show yet. The figures are read by a program and not checked by hand; the company's original filing is the reference.",
+  "淨利按年（近三季）": "Net income YoY (last 3 quarters)",
+  "現金 $": "Cash $",
+  "現金 —": "Cash —"
  }
 }
