@@ -6,6 +6,8 @@ import math
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from sessions import OPEN, PRE_OPEN
+
 
 def require_plan(plan, session, is_session):
     if not is_session(session):
@@ -21,11 +23,11 @@ def require_plan(plan, session, is_session):
 
 
 def session_quote(close, symbol, now, max_age_minutes=30):
-    """Use only completed five-minute bars in the current 04:00–09:30 ET session."""
+    """Use only completed five-minute bars in the current pre-market session (04:00–09:30 ET)."""
     if symbol not in close.columns:
         return None
-    start = now.replace(hour=4, minute=0, second=0, microsecond=0)
-    end = now.replace(hour=9, minute=30, second=0, microsecond=0)
+    start = now.replace(hour=PRE_OPEN[0], minute=PRE_OPEN[1], second=0, microsecond=0)
+    end = now.replace(hour=OPEN[0], minute=OPEN[1], second=0, microsecond=0)
     if not start <= now < end:
         return None
     oldest = max(start, now - dt.timedelta(minutes=max_age_minutes))

@@ -400,6 +400,15 @@
   "週，除非跌穿失效位": "weeks unless the invalidation level is broken",
   "個 ATR：可考慮按時間離場": "ATR: consider a time-based exit",
   "（格式：代號:股數:失效位:入場價:入場日）": "(format: ticker:shares:invalidation:entry price:entry date)",
-  "已低於失效位": "is below the invalidation level"
+  "已低於失效位": "is below the invalidation level",
+  "夜盤價": "Night session",
+  "夜盤走勢（美東 21:00–04:00）": "Night session (21:00–04:00 ET)",
+  "夜盤最後價": "Night last",
+  "較上日收市": "vs prior close",
+  "夜盤高低": "Night low / high",
+  "夜盤成交股數": "Night volume (shares)",
+  "最後一筆（美東）": "Last trade (ET)",
+  "夜盤：": "Night session: ",
+  "夜盤成交集中在少數大型 ETF 和大型股，其他股票成交稀疏、買賣差價闊，價位只供參考；沒有夜盤成交的代號不列出。盤前成交量仍然只計美東 4:00 之後。": "Night-session trading is concentrated in a few large ETFs and large caps; other names trade thinly with wide spreads, so prices are indicative only. Names with no night trades are left out. Pre-market volume still counts from 4:00 ET."
  }
 }

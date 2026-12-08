@@ -102,6 +102,7 @@ if os.environ.get("PMB_SKIP_INSTALL") != "1":
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "openbb-core[pandas]", "openbb-cboe", "openbb-finra"], check=False)
 
 import numpy as np
+import sessions as US                             # runner/sessions.py：美股交易時段的唯一定義（夜盤、盤前、正式、盤後）
 import pandas as pd
 import requests
 import yfinance as yf
@@ -1934,7 +1935,7 @@ if len(EARN_REACT):
 # 盤前異動（只在美東 4:00–9:35 的交易日執行才有數據）
 PMG = pd.DataFrame()
 t_ = now_et()
-IN_PREMARKET = is_session(t_.date()) and (4, 0) <= (t_.hour, t_.minute) < (9, 35)
+IN_PREMARKET = is_session(t_.date()) and US.PRE_OPEN <= (t_.hour, t_.minute) < (9, 35)
 if SCAN_PREMARKET and IN_PREMARKET:
     print("掃描盤前異動…")
     top_liq = liqF.sort_values("DV50", ascending=False).head(TH["premarket_top_n"]).index.tolist()
@@ -2214,8 +2215,7 @@ qqq_pm = PM.get("QQQ")
 if qqq_pm and not np.isnan(NQ_CHG) and (RUN_TS - qqq_pm[1]) > pd.Timedelta(minutes=45):
     qqq_pm = None                                   # QQQ 的報價已舊（例如盤後時段已完），改用期貨推算
 if qqq_pm:
-    _hm = (qqq_pm[1].hour, qqq_pm[1].minute)
-    _lab = "盤前價" if (4, 0) <= _hm < (9, 30) else "現價" if (9, 30) <= _hm < (16, 0) else "盤後價"
+    _lab = US.QUOTE_LABEL[US.phase(qqq_pm[1])]      # 夏令時間的早上版在美東 21:30 執行，取到的是夜盤價
     GAP_PX, GAP_SRC = qqq_pm[0], f"QQQ {_lab}（{qqq_pm[1]:%m-%d %H:%M} ET）"
 elif not np.isnan(NQ_CHG):
     GAP_PX, GAP_SRC = q.c * (1 + NQ_CHG / 100), "按 Nasdaq 100 期貨自收市以來的變動推算"
@@ -3394,8 +3394,8 @@ def obb_extras():
             out["key"].append("財報引伸波幅：" + "、".join(f"{r['Ticker']} ±{r['Move%']:.1f}%（{r['Why']}，期權 {r['Exp']} 到期）" for r in erows) + "。")
 
     def _movers():
-        sess_key, lab = ((("premarket", "盤前") if (4, 0) <= hm < (9, 30) else ("currentMarket", "盤中") if (9, 30) <= hm < (16, 0)
-                          else ("afterHours", "盤後")) if is_session(now.date()) else ("afterHours", "盤後"))
+        sess_key, lab = {"pre": ("premarket", "盤前"), "regular": ("currentMarket", "盤中")}.get(
+            US.phase(now) if is_session(now.date()) else "after", ("afterHours", "盤後"))      # 夜盤時段沿用盤後榜
         mv, _, _ = _direct(f"{lab}異動榜（Nasdaq 直連）", lambda: nq_movers(sess_key))
         out["mov_label"] = lab
         if mv is None or not len(mv):

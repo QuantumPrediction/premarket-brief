@@ -23,6 +23,7 @@ if os.environ.get("PMB_SKIP_INSTALL") != "1":
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "yfinance"], check=False)
 
 import numpy as np
+import sessions as US                             # runner/sessions.py：美股交易時段的唯一定義（夜盤、盤前、正式、盤後）
 import pandas as pd
 import yfinance as yf
 
@@ -313,7 +314,7 @@ def pm_volume(Vb, sym, day, now):
     if sym not in Vb.columns:
         return np.nan
     x = Vb[sym].dropna()
-    a, b = at_et(day, 4, 0), min(now, at_et(day, 9, 30))
+    a, b = at_et(day, *US.PRE_OPEN), min(now, at_et(day, *US.OPEN))
     x = x[(x.index >= a) & (x.index < b)]
     return float(x.sum()) if len(x) else np.nan
 
@@ -400,9 +401,9 @@ def main():
     now = now_et()
     today = now.date()
     target = today if (is_session(today) and now < close_of(today)) else next_session(today)
-    open_ = at_et(target, 9, 30)
+    open_ = at_et(target, *US.OPEN)
     mins = (open_ - now).total_seconds() / 60
-    phase = ("盤前" if at_et(target, 4, 0) <= now < open_ else "盤中" if open_ <= now < close_of(target)
+    phase = ("盤前" if at_et(target, *US.PRE_OPEN) <= now < open_ else "盤中" if open_ <= now < close_of(target)
              else "未到盤前時段")
     production = os.environ.get("PMB_PRODUCTION") == "1"
     if production:
@@ -447,6 +448,23 @@ def main():
         last, ref = (C[s_].dropna().iloc[-1] if s_ in C.columns and C[s_].notna().any() else np.nan), last_before(C, s_, cut)
         if not (np.isnan(last) or np.isnan(ref)):
             mkt.append((name, f"{(last / ref - 1) * 100:+.2f}%"))
+    # ---- 夜盤（美東 21:00–04:00，屬於目標交易日）：只列有成交的代號；數據商沒有夜盤 K 線時整段不顯示 ----
+    n0, n1 = US.night_window(at_et(target, *US.PRE_OPEN))
+    night = []
+    for s_ in dict.fromkeys(["QQQ", "SPY", "IWM"] + [o["Ticker"] for o in orders] + [w["Ticker"] for w in watch] + [p_["Ticker"] for p_ in pos]):
+        if s_ not in C.columns:
+            continue
+        x = C[s_].dropna()
+        ref, x = x[x.index < cut], x[(x.index >= n0) & (x.index < min(n1, now))]
+        if not len(x) or not len(ref):
+            continue
+        r0 = float(ref.iloc[-1])
+        vol = float(Vb[s_].reindex(x.index).sum()) if s_ in Vb.columns else np.nan
+        night.append({"t": s_, "px": float(x.iloc[-1]), "chg": (x.iloc[-1] / r0 - 1) * 100, "lo": (x.min() / r0 - 1) * 100,
+                      "hi": (x.max() / r0 - 1) * 100, "vol": vol, "ts": x.index[-1]})
+    _q = C["QQQ"].dropna() if "QQQ" in C.columns else []
+    print(f"夜盤（{n0:%m-%d %H:%M}–{n1:%H:%M} ET）：{len(night)} 個代號有 K 線" + ("" if night else "；夜盤段落不顯示")
+          + (f"；QQQ 最新一條 K 線 {_q.index[-1]:%m-%d %H:%M} ET" if len(_q) else ""))
     vix = last_after(C, "^VIX", cut)
     vix_ref = last_before(C, "^VIX", cut)
     if vix and vix[1] > cut + pd.Timedelta(minutes=45):
@@ -552,6 +570,8 @@ def main():
     T = [head, f"完整簡報：{plan.get('run_et')} ET 產生；Regime {plan.get('regime')}，分數 {plan.get('score')}，{plan.get('gates')}；{plan.get('verdict')}"]
     T += [f"⚠ {b}" for b in banner]
     T.append("大市：" + "；".join(f"{a} {b}" for a, b in mkt))
+    if night:
+        T.append("夜盤：" + "；".join(f"{r['t']} {r['chg']:+.2f}%" for r in night[:3]))
     T.append("開市情景：" + scen)
     if prow:
         T.append("【持倉】")
@@ -590,6 +610,15 @@ def main():
             if banner else '<div class="dq ok">數據狀態：正常</div>')
          + '<div class="kv">' + "".join(f"<div><small>{esc(a)}</small><b>{esc(b)}</b></div>" for a, b in mkt) + "</div>"
          + f'<div class="ans"><b>開市情景：</b>{esc(scen)}</div></div>']
+    if night:
+        rows_ = [f'<tr><td><b>{esc(r["t"])}</b></td><td class="num">{r["px"]:,.2f}</td><td class="num">{r["chg"]:+.2f}%</td>'
+                 f'<td class="num">{r["lo"]:+.2f}% / {r["hi"]:+.2f}%</td>'
+                 f'<td class="num">{"—" if np.isnan(r["vol"]) else format(r["vol"], ",.0f")}</td><td class="m">{r["ts"]:%H:%M}</td></tr>'
+                 for r in night]
+        H.append('<h3>夜盤走勢（美東 21:00–04:00）</h3>'
+                 + tb(["代號", "夜盤最後價", "較上日收市", "夜盤高低", "夜盤成交股數", "最後一筆（美東）"], rows_)
+                 + '<div class="note">夜盤成交集中在少數大型 ETF 和大型股，其他股票成交稀疏、買賣差價闊，價位只供參考；沒有夜盤成交的代號不列出。'
+                   '盤前成交量仍然只計美東 4:00 之後。</div>')
     if prow:
         rows_ = []
         for r in prow:
