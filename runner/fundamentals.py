@@ -24,7 +24,8 @@ import requests
 TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
 FACTS_URL = "https://data.sec.gov/api/xbrl/companyfacts/CIK{:010d}.json"
 FORMS = ("10-Q", "10-K", "10-Q/A", "10-K/A", "10-QT", "10-KT")
-SPAN = {"q": (75, 105), "h": (165, 200), "n": (255, 295), "y": (340, 385)}   # days in a quarter, half year, nine months, year
+SPAN = {"q": (75, 120), "h": (160, 200), "n": (245, 295), "y": (340, 385)}   # days in a quarter, half year, nine months, year
+#        (a quarter is 12 to 17 weeks: some companies run three 12-week quarters and a 16-week fourth)
 YEAR = (350, 380)                    # the same quarter a year earlier ends this many days before
 STALE_DAYS = 200                     # a latest quarter older than this is shown as out of date
 SPLIT_PCT = 25                       # share count moved more than this in a year: compare net income, not per-share earnings
@@ -67,11 +68,10 @@ def _span(s, e):
     return next((k for k, (lo, hi) in SPAN.items() if lo <= days <= hi), None)
 
 
-def series(facts, tags, unit="USD", pick="first"):
-    """{(start, end): (value, date first filed)} for one idea filed under several tags (start is None for a balance-sheet date).
-    For each period the figure of the most recent filing is used: later filings restate earlier quarters for share splits and
-    reclassifications, so a quarter and the same quarter a year before stay comparable.
-    pick="first": the first tag that has the period. pick="max": the largest (total revenue is filed next to its parts)."""
+def series(facts, tags, unit="USD"):
+    """{(start, end): (value, date first filed)} from the first of the tags that has the period (start is None for a
+    balance-sheet date). For each period the figure of the most recent filing is used: later filings restate earlier quarters
+    for share splits and reclassifications, so a quarter and the same quarter a year before stay comparable."""
     gaap = (facts.get("facts") or {}).get("us-gaap") or {}
     out = {}
     for tag in tags:
@@ -88,8 +88,7 @@ def series(facts, tags, unit="USD", pick="first"):
                 b[0], b[1] = x["val"], f
             b[2] = min(b[2], f)
         for k, (v, _, first) in best.items():
-            if k not in out or (pick == "max" and v > out[k][0]):
-                out[k] = (v, first)
+            out.setdefault(k, (v, first))
     return {(_d(s) if s else None, _d(e)): v for (s, e), v in out.items()}
 
 
@@ -121,6 +120,29 @@ def quarters(periods, diff=True):
         if len(inside) == 3:
             q[e] = (v - sum(q[x][0] for x in inside), f, True)
     return q
+
+
+def tag_quarters(facts, tags, unit="USD"):
+    """[(tag, its quarters)] for the tags the company files, in the order of the list."""
+    out = [(t, quarters(series(facts, [t], unit))) for t in tags]
+    return [(t, q) for t, q in out if q]
+
+
+def best(tq, e, largest=False):
+    """The quarters of the one tag to read the quarter ending e from. A figure and the figure it is compared with always come
+    from the same tag (two tags can mean different things, and mixing them invents growth). Tags that also have the same
+    quarter a year before come first; then the largest figure (revenue: the total is filed next to its parts) or list order."""
+    have = [(t, q) for t, q in tq if e in q]
+    have = [x for x in have if year_before(x[1], e)] or have
+    if not have:
+        return {}
+    return (max(have, key=lambda x: x[1][e][0]) if largest else have[0])[1]
+
+
+def pair(tq, e, largest=False):
+    """(the quarter ending e, the same quarter a year before), both from one tag; None where not filed."""
+    q = best(tq, e, largest)
+    return val(q, e), val(q, year_before(q, e))
 
 
 def year_before(q, e):
@@ -192,37 +214,58 @@ def val(q, e):
 def parse(facts, today, financial=False):
     """The card of one company from its EDGAR company facts. financial=True: banks and insurers, where cash flow and
     borrowings do not mean what they mean elsewhere, so those lines are left out."""
-    rev = quarters(series(facts, TAGS["rev"], pick="max"))
-    if not rev:
+    T = {k: tag_quarters(facts, tags, "USD/shares" if k == "eps" else "USD") for k, tags in TAGS.items() if k != "shares"}
+    if not T["rev"]:
         return {"status": "none", "note": "沒有按季的營收數據"}
-    last = max(rev)
+    last = max(max(q) for _, q in T["rev"])
+    rev = best(T["rev"], last, largest=True)
     ends = sorted(rev)[-3:][::-1]
-    ni = quarters(series(facts, TAGS["ni"]))
-    eps = quarters(series(facts, TAGS["eps"], "USD/shares"))
     sh = same_span_change(series(facts, TAGS["shares"], "shares"), last)
-    per_share = bool(eps) and last in eps and not (sh is not None and abs(sh) > SPLIT_PCT)
-    earn = eps if per_share else ni
-    gp = quarters(series(facts, TAGS["gp"]))
-    if last not in gp:
-        cost = quarters(series(facts, TAGS["cost"]))
-        gp = {e: (rev[e][0] - cost[e][0], "", False) for e in rev if e in cost}
-    op = quarters(series(facts, TAGS["op"]))
-    y0 = year_before(rev, last)
-    margin = lambda num, e: (num[e][0] / rev[e][0] * 100) if (e in num and e in rev and rev[e][0] > 0) else None   # noqa: E731
+    per_share = bool(best(T["eps"], last)) and not (sh is not None and abs(sh) > SPLIT_PCT)
+    earn = T["eps"] if per_share else T["ni"]
+    r_now, r_prev = pair(T["rev"], last, largest=True)
+
+    def margins(key):
+        """The margin in the latest quarter and a year before, in %."""
+        now, prev = pair(T[key], last)
+        if key == "gp" and now is None:                          # no gross-profit line: revenue minus cost of revenue
+            c_now, c_prev = pair(T["cost"], last)
+            now, prev = (None if c_now is None else r_now - c_now), (None if c_prev is None or r_prev is None else r_prev - c_prev)
+        return [None if x is None or not r or r <= 0 else x / r * 100 for x, r in ((now, r_now), (prev, r_prev))]
+
     d = {
         "status": "stale" if (today - last).days > STALE_DAYS else "ok", "asof": last.isoformat(), "filed": rev[last][1],
         "q4": bool(rev[last][2]), "financial": bool(financial), "per_share": per_share,
-        "rev": [{"end": e.isoformat(), "val": rev[e][0], "yoy": pct(rev[e][0], val(rev, year_before(rev, e)))} for e in ends],
-        "earn": [{"end": e.isoformat(), "val": val(earn, e), "prev": val(earn, year_before(earn, e))} for e in ends],
-        "gm": [margin(gp, last), margin(gp, y0)], "om": [margin(op, last), margin(op, y0)],
-        "fcf": None, "cash": None, "debt": None, "shares_yoy": sh,
+        "rev": [dict(zip(("end", "val", "prev"), (e.isoformat(),) + pair(T["rev"], e, largest=True))) for e in ends],
+        "earn": [dict(zip(("end", "val", "prev"), (e.isoformat(),) + pair(earn, e))) for e in ends],
+        "gm": margins("gp"), "om": margins("op"), "fcf": None, "cash": None, "debt": None, "shares_yoy": sh,
     }
+    for r in d["rev"]:
+        r["yoy"] = pct(r["val"], r["prev"])
     if not financial:
-        cfo, capex = ttm(quarters(series(facts, TAGS["cfo"])), last), ttm(quarters(series(facts, TAGS["capex"])), last)
+        cfo, capex = ttm(best(T["cfo"], last), last), ttm(best(T["capex"], last), last)
         d["fcf"] = None if cfo is None or capex is None else cfo - capex
         d["cash"], d["debt"] = cash_and_investments(facts, last), borrowings(facts, last)
-    d["flags"] = flags(d, val(ni, last))
+    d["flags"] = flags(d, val(best(T["ni"], last), last))
     return d
+
+
+def why(facts, today):
+    """The filed figures behind a card, tag by tag, to check a number against the filing by hand (python fundamentals.py --why T)."""
+    d = parse(facts, today)
+    if not ok(d):
+        return [d.get("note", "")]
+    last = dt.date.fromisoformat(d["asof"])
+    out = []
+    for k, tags in TAGS.items():
+        if k == "shares":
+            continue
+        for t, q in tag_quarters(facts, tags, "USD/shares" if k == "eps" else "USD"):
+            ends = sorted(q)[-6:]
+            out.append(f"{k:5} {t}: " + "  ".join(f"{e:%y-%m-%d}={q[e][0]:,.6g}{'*' if q[e][2] else ''}" for e in ends))
+    out.append("at " + d["asof"] + ": " + "  ".join(f"{t}={at(facts, t, last):,.0f}" for t in CASH + CASH_ST + [CASH_ALL] + DEBT_SHORT
+                                                     + [x for s in DEBT_SETS for x in s] if at(facts, t, last) is not None))
+    return out
 
 
 def flags(d, net_income):
@@ -268,7 +311,7 @@ def usd(x):
 
 
 def margin_txt(pair):
-    now, prev = pair
+    now, prev = (None if x is None else round(x, 1) + 0.0 for x in pair)       # + 0.0: no "-0.0%"
     return "—" if now is None else f"{now:.1f}%" + ("" if prev is None else f"（一年前 {prev:.1f}%）")
 
 
@@ -434,11 +477,16 @@ def collect(tickers, cache_path=None, financial=(), today=None):
 
 
 def main(argv):
-    cards, notes = collect([a.upper() for a in argv] or ["AAPL", "MSFT", "NVDA"])
+    tickers = [a.upper() for a in argv if not a.startswith("--")] or ["AAPL", "MSFT", "NVDA"]
+    cards, notes = collect(tickers)
+    ciks = ticker_map() if "--why" in argv and cards else {}
     for t, d in cards.items():
         print(f"\n{t}")
         for k, v in card_rows(d):
             print(f"  {k}：{v}")
+        if t in ciks:
+            for line in why(_json(FACTS_URL.format(ciks[t])), dt.date.today()):
+                print("    " + line)
     for n in notes:
         print("note:", n)
 

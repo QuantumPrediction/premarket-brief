@@ -78,7 +78,7 @@ class PeriodTests(unittest.TestCase):
         self.assertTrue(d["per_share"])
 
     def test_fourth_quarter_is_year_minus_nine_months(self):
-        q = FA.quarters(FA.series(company((2025, 4)), FA.TAGS["rev"], pick="max"))
+        q = FA.quarters(FA.series(company((2025, 4)), FA.TAGS["rev"]))
         self.assertEqual(q[D(2025, 12, 31)][0], 130)
         self.assertTrue(q[D(2025, 12, 31)][2])                        # worked out, not filed on its own
         self.assertFalse(q[D(2025, 9, 30)][2])
@@ -115,6 +115,24 @@ class PeriodTests(unittest.TestCase):
         part = income({2025: [90, 99, 108, 117], 2026: [110, 126, 150, 0]}, 2026, 3)
         d = FA.parse(company(RevenueFromContractWithCustomerExcludingAssessedTax={"units": {"USD": part}}), TODAY)
         self.assertEqual(d["rev"][0]["val"], 162)
+
+    def test_growth_never_mixes_two_tags(self):
+        """Last year only under an old, wider tag; this year under the new tag, which restates last year's quarter.
+        Growth must compare new with new (162 against 120), not new with the old tag's 300."""
+        old = income({2025: [250, 280, 300, 320]}, 2025, 4)
+        f = company(SalesRevenueNet={"units": {"USD": old}})
+        d = FA.parse(f, TODAY)
+        self.assertEqual([round(r["yoy"]) for r in d["rev"]], [35, 30, 25])
+
+    def test_twelve_and_sixteen_week_quarters(self):
+        """A year of three 12-week quarters and a 16-week fourth (ends 2026-08-30): cash flow is filed year to date."""
+        def ytd(y0, y1, vals):
+            start, ends = f"{y0}-09-01", [f"{y0}-11-23", f"{y1}-02-15", f"{y1}-05-10", f"{y1}-08-30"]
+            return [{"start": start, "end": e, "val": sum(vals[:i + 1]), "form": "10-K" if i == 3 else "10-Q", "filed": e} for i, e in enumerate(ends)]
+        f = {"facts": {"us-gaap": {"NetCashProvidedByUsedInOperatingActivities": {"units": {"USD": ytd(2025, 2026, [10, 20, 30, 40])}}}}}
+        q = FA.quarters(FA.series(f, FA.TAGS["cfo"]))
+        self.assertEqual([q[e][0] for e in sorted(q)], [10, 20, 30, 40])
+        self.assertEqual(FA.ttm(q, D(2026, 8, 30)), 100)
 
     def test_big_share_change_switches_to_net_income(self):
         sh = income({2025: [10, 10, 10, 10], 2026: [20, 20, 20, 0]}, 2026, 3)
@@ -160,6 +178,8 @@ class PeriodTests(unittest.TestCase):
         bare = {"facts": {"us-gaap": {"Revenues": company()["facts"]["us-gaap"]["Revenues"]}}}
         d = FA.parse(bare, TODAY)
         self.assertEqual((FA.earn_txt(d), FA.margin_txt(d["gm"]), FA.usd(d["fcf"]), FA.pct_txt(d["shares_yoy"])), ("—、—、—", "—", "—", "—"))
+        self.assertEqual(FA.margin_txt([-0.04, -5.0]), "0.0%（一年前 -5.0%）")
+        self.assertTrue(FA.why(company(), TODAY))
 
     def test_money(self):
         self.assertEqual([FA.usd(x) for x in (1.23e10, 3.4e8, -2.5e9, 950.0, None)], ["$12.3B", "$340M", "−$2.5B", "$950", "—"])
