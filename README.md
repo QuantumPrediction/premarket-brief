@@ -5,7 +5,7 @@ This repository runs the US pre-market brief v6.3 on GitHub Actions every US tra
 - **09:30 Hong Kong time**: the morning brief for today's US trading session, based on the last completed US session. No same-day US pre-market prices are claimed in this edition.
 - **20:30 Hong Kong time**: the pre-market refresh uses this morning's plan and fresh pre-market bars. If the morning run did not complete, the evening run rebuilds today's plan once before generating the refresh.
 
-GitHub starts scheduled workflows late, sometimes by many hours, so each workflow asks every 20 minutes, every day. `runner/time_window.py` lets through only the slot that lands inside the Hong Kong window (09:30–11:00 for the brief, 20:30–21:20 for the refresh) on a US trading day, and only if that edition is not published yet; all other slots stop after a clock check that downloads nothing.
+The primary start targets are 01:30 and 12:30 UTC (09:30 and 20:30 Hong Kong), on weekdays. GitHub can start scheduled workflows late, sometimes by many hours, so the 20-minute cadence also runs every day as a fallback. These are start targets, not publication guarantees. `runner/time_window.py` lets through only the slot that lands inside the Hong Kong window (09:30–11:00 for the brief, 20:30–21:20 for the refresh) on a US trading day, and only if the generation marker for that edition is absent; all other slots stop at the guard. Confirm Pages and the live edition separately from generation.
 
 US stocks trade 23 hours a day since 2026-12-06 (night session 21:00–04:00 ET). `runner/sessions.py` is the one definition of the sessions. The evening refresh adds a night-session table when the data source returns night bars, and leaves it out otherwise.
 

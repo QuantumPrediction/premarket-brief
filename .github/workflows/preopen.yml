@@ -5,7 +5,8 @@ name: Pre-open update
 # Hong Kong window on a US trading day, and at most one edition per session is published.
 on:
   schedule:
-    - cron: "17,37,57 * * * *"
+    - cron: "30 12 * * 1-5" # primary Hong Kong start (UTC+8)
+    - cron: "17,37,57 * * * *" # late-delivery fallback
   workflow_dispatch:        # the "Run workflow" button; manual runs skip the time check
 
 permissions:
