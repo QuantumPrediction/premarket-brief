@@ -174,6 +174,10 @@ class PeriodTests(unittest.TestCase):
     def test_missing_and_old_data(self):
         self.assertEqual(FA.parse({"facts": {"us-gaap": {}}}, TODAY)["status"], "none")
         self.assertEqual(FA.parse({"facts": {"ifrs-full": {}}}, TODAY)["status"], "none")       # annual-only foreign filer
+        d = FA.parse(company(), D(2027, 2, 15))                    # 138 days after the quarter: the next report is overdue
+        self.assertEqual((d["status"], d["late"], FA.table_cells("X", d)[1]), ("ok", True, "2026-09-30（待更新）"))
+        self.assertIn("較新一季的報表尚未呈交或未見於數據", FA.period_txt(d))
+        self.assertFalse(FA.parse(company(), TODAY)["late"])
         d = FA.parse(company(), D(2027, 6, 1))
         self.assertEqual(d["status"], "stale")
         self.assertIn("資料已過期", FA.period_txt(d))

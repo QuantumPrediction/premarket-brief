@@ -31,6 +31,7 @@ SPAN = {"q": (75, 120), "h": (160, 200), "n": (245, 295), "y": (340, 385)}   # d
 #        (a quarter is 12 to 17 weeks: some companies run three 12-week quarters and a 16-week fourth)
 YEAR = (350, 380)                    # the same quarter a year earlier ends this many days before
 STALE_DAYS = 200                     # a latest quarter older than this is shown as out of date
+LATE_DAYS = 135                      # a quarter (91 days) plus the 40-day filing deadline, and a few days: a newer report is due
 SOURCE = "美國證券交易委員會 EDGAR"
 
 TAGS = dict(                         # one idea, the several names companies file it under
@@ -229,7 +230,7 @@ def parse(facts, today, financial=False):
 
     d = {
         "status": "stale" if (today - last).days > STALE_DAYS else "ok", "asof": last.isoformat(), "filed": rev[last][1],
-        "q4": bool(rev[last][2]), "financial": bool(financial),
+        "q4": bool(rev[last][2]), "financial": bool(financial), "late": LATE_DAYS <= (today - last).days <= STALE_DAYS,
         "rev": [dict(zip(("end", "val", "prev"), (e.isoformat(),) + pair(T["rev"], e, largest=True))) for e in ends],
         "earn": [dict(zip(("end", "val", "prev"), (e.isoformat(),) + pair(T["ni"], e))) for e in ends],
         "gm": margins("gp"), "om": margins("op"), "fcf": None, "cash": None, "debt": None, "shares_yoy": sh,
@@ -315,7 +316,7 @@ def ok(d):
 
 def period_txt(d):
     return (f"季度截至 {d['asof']}，提交日 {d['filed']}" + ("；第四季由全年減首九個月得出" if d["q4"] else "")
-            + ("；資料已過期" if d["status"] == "stale" else ""))
+            + ("；較新一季的報表尚未呈交或未見於數據" if d.get("late") else "") + ("；資料已過期" if d["status"] == "stale" else ""))
 
 
 def rev_txt(d):
@@ -352,7 +353,7 @@ def table_cells(ticker, d):
     """One row of the summary table, in the order of TABLE_HEAD."""
     if not ok(d):
         return [ticker, "—", (d or {}).get("note") or "暫時取不到"] + ["—"] * 5 + ["—"]
-    return [ticker, d["asof"] + ("（已過期）" if d["status"] == "stale" else ""), rev_txt(d),
+    return [ticker, d["asof"] + ("（已過期）" if d["status"] == "stale" else "（待更新）" if d.get("late") else ""), rev_txt(d),
             earn_txt(d), margin_txt(d["gm"]), margin_txt(d["om"]),
             "不適用" if d["financial"] else usd(d["fcf"]), pct_txt(d["shares_yoy"]), flags_txt(d)]
 

@@ -64,7 +64,7 @@ jobs:
           fi
 
       - name: Check the fundamentals source (a few well-known companies, printed to the log)
-        run: python runner/fundamentals.py --why AAPL MSFT NVDA JPM COST LLY CRWD ASML
+        run: python runner/fundamentals.py AAPL MSFT NVDA JPM COST LLY CRWD ASML
 
       - name: Run the brief (cell 1)
         if: (inputs.what || 'both') != 'preopen'

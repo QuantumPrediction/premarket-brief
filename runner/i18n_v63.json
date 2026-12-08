@@ -456,6 +456,8 @@
   "基本面摘要的數字全部來自公司呈交的報表，簡報不作估算：營收取報表內的總營收；第四季沒有獨立呈交，由全年數字減去首九個月得出；盈利用歸屬股東的淨利比較，不受拆股影響，每股盈利的變化大約等於淨利的變化減去股數的變化；自由現金流是近四季的經營現金流減資本開支；現金只計現金及等同現金的項目，不包括證券投資；借款不包括租賃負債，個別公司另行列示的借款項目可能沒有計入；銀行和保險公司不列現金流與借款。報表在業績公佈後數日至數星期才呈交，所以剛公佈的一季可能未出現。數字由程式讀取，未經人手核對，以公司的原始報表為準。": "Every figure in the fundamentals summary comes from the company's own filings; the brief estimates nothing. Revenue is total revenue as filed. The fourth quarter is not filed on its own, so it is the full year minus the first nine months. Earnings are compared on net income attributable to shareholders, which a stock split does not move; the change in earnings per share is roughly the change in net income minus the change in the share count. Free cash flow is operating cash flow minus capital spending over the last four quarters. Cash counts cash and cash equivalents only, not securities held as investments. Borrowings exclude lease liabilities, and borrowings a company lists under a separate heading may be left out. Banks and insurers get no cash-flow or borrowings line. Filings arrive days to weeks after results are announced, so the quarter just reported may not show yet. The figures are read by a program and not checked by hand; the company's original filing is the reference.",
   "淨利按年（近三季）": "Net income YoY (last 3 quarters)",
   "現金 $": "Cash $",
-  "現金 —": "Cash —"
+  "現金 —": "Cash —",
+  "；較新一季的報表尚未呈交或未見於數據": "; a newer quarterly report has not been filed or is not in the data yet",
+  "（待更新）": " (update pending)"
  }
 }
