@@ -1,0 +1,42 @@
+Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-10 | ET 03:26 · HK 16:26 | to the open 363 min
+Full brief: 2026-12-10 03:24 ET; Regime D, score 38.2, short open; Model market framework (D grade): the rules’ illustrative exposure limit is long 0 units / short 1 unit. For research reference only.
+⚠ Pre-market trading has not started (from 4:00 ET); quotes are from the prior after-hours session.
+⚠ Today is an event day: Cleveland Fed CPI*(HK 00:00), Fed Interest Rate Decision (HK 03:00), FOMC Statement (HK 03:00), FOMC Economic Projections (HK 03:00), FOMC Press Conference (HK 03:30) 目前列 for Intraday公布; 公布前 trigger參數, 規 then Qty減半.
+Market: Nasdaq 100 futures -1.25%; S&P 500 futures -0.79%; Russell 2000 futures -0.81%; VIX no new quote (prior 20.66); QQQ Latest 651.90 (-0.27%,-0.09 ATR; 19:55 ET)
+Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.
+[Position & order parameter simulator (recalculated at pre-market prices)]
+  WMG | gates closed | Gate closed: observation only
+  CART | gates closed | Gate closed: observation only
+  PFGC | gates closed | Gate closed: observation only
+  EXPO | gates closed | Gate closed: observation only
+  MANH | gates closed | Gate closed: observation only
+  LVS | Parameters valid · Within limit | Parameters valid (pre-market 37.01, distance to trigger 0.6 ATR)
+    LVS | Sell (short) | stop-limit order | trigger price 36.27 | price 36.03 | quantity 212 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 37.79; child order good till cancelled | shorting needs a margin account; confirm shares are available to borrow
+  ALLY | Parameters valid · Backup | Parameters valid (pre-market 36.95, distance to trigger 0.7 ATR)
+  EXE | Parameters valid · Backup | Parameters valid (pre-market 84.78, distance to trigger 0.7 ATR)
+[B-grade alerts] EXEL: pre-market 69.93, to trigger 70.65 only 0.4 ATR; ICE: pre-market 184.09 is past the trigger 181.94 (B grade: observation only); MOH: pre-market 220.08, to trigger 220.22 only 0.0 ATR
+[Tonight’s timeline] Hong Kong time (ET)
+  21:30 (08:30) ★★ Initial Jobless Clm *
+  21:30 (08:30) ★ Jobless Clm 4Wk Avg *
+  21:30 (08:30) ★★★ CPI YY, NSA
+  21:30 (08:30) ★★★ Core CPI YY, NSA
+  21:30 (08:30) ★★★ CPI MM, SA
+  21:30 (08:30) ★★★ CPI Index, NSA
+  21:30 (08:30) ★★★ Core CPI Index, SA*
+  21:30 (08:30) ★★★ Core CPI MM, SA
+  21:30 (08:30) ★ Cont Jobless Clm *
+  22:00 (09:00) CIEN reports (before open; Large cap)
+  22:30 (09:30) US open
+  23:00 (10:00) First 30 minutes complete (opening scenario check)
+  23:00 (10:00) ★ Existing Home Sales
+  23:00 (10:00) ★ Existing Home Sales
+  00:00 (next day) (11:00) ★★★ Cleveland Fed CPI*
+  00:00 (next day) (11:00) ★ Atlanta Fed GDPNow
+  03:00 (next day) (14:00) ★★★ Fed Interest Rate Decision
+  03:00 (next day) (14:00) ★★★ FOMC Statement
+  03:00 (next day) (14:00) ★★★ FOMC Economic Projections
+  03:30 (next day) (14:30) ★★★ FOMC Press Conference
+  05:00 (next day) (16:00) US close
+  05:05 (next day) (16:05) COST reports (after close; Large cap)
+  05:05 (next day) (16:05) RH reports (after close; Large cap)
+Pre-market quotes are delayed data and can lag. Research disclosure: this report is an automatically generated market-regime, breadth and technical screening tool. Everything in it is calculated by fixed rules and is the same for every reader; it does not take anyone’s financial situation, objectives or risk tolerance into account. Position sizes on this page are arithmetic from the figures each reader enters. The content is for research and education only; it is not investment advice, an offer or a solicitation, and it is not guaranteed to be accurate, complete or timely. Past results, including the follow-up record, do not indicate future results.

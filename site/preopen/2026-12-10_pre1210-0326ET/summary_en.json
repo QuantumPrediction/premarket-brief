@@ -1,0 +1,22 @@
+{
+ "stem": "2026-12-10_pre1210-0326ET",
+ "brief_date": "2026-12-10",
+ "run_et": "2026-12-10 03:26",
+ "head": [
+  "Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-10 | ET 03:26 · HK 16:26 | to the open 363 min",
+  "Full brief: 2026-12-10 03:24 ET; Regime D, score 38.2, short open; Model market framework (D grade): the rules’ illustrative exposure limit is long 0 units / short 1 unit. For research reference only.",
+  "⚠ Pre-market trading has not started (from 4:00 ET); quotes are from the prior after-hours session.",
+  "⚠ Today is an event day: Cleveland Fed CPI*(HK 00:00), Fed Interest Rate Decision (HK 03:00), FOMC Statement (HK 03:00), FOMC Economic Projections (HK 03:00), FOMC Press Conference (HK 03:30) 目前列 for Intraday公布; 公布前 trigger參數, 規 then Qty減半.",
+  "Market: Nasdaq 100 futures -1.25%; S&P 500 futures -0.79%; Russell 2000 futures -0.81%; VIX no new quote (prior 20.66); QQQ Latest 651.90 (-0.27%,-0.09 ATR; 19:55 ET)",
+  "Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.",
+  "[Position & order parameter simulator (recalculated at pre-market prices)]",
+  "  WMG | gates closed | Gate closed: observation only",
+  "  CART | gates closed | Gate closed: observation only",
+  "  PFGC | gates closed | Gate closed: observation only",
+  "  EXPO | gates closed | Gate closed: observation only",
+  "  MANH | gates closed | Gate closed: observation only",
+  "  LVS | Parameters valid · Within limit | Parameters valid (pre-market 37.01, distance to trigger 0.6 ATR)",
+  "    LVS | Sell (short) | stop-limit order | trigger price 36.27 | price 36.03 | quantity 212 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 37.79; child order good till cancelled | shorting needs a margin account; confirm shares are available to borrow"
+ ],
+ "qqq_premarket": null
+}

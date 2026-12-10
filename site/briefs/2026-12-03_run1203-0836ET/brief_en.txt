@@ -1,0 +1,151 @@
+Pre-market brief 2026-12-03 (data as of 2026-12-02 close, run 12-03 08:36 ET)
+Regime C Choppy | Only the pilot gate open | score 49 (prev 48, 5 days ago 25) | In correction; rally attempt day 7 
+[Bottom line] Model market framework (C grade): the rules’ illustrative exposure limit is long 1 unit / short 0 units. For research reference only.
+[1. Model market framework] Regime C Choppy | Only the pilot gate open | Rule exposure limit: long 1 unit (Regime C daily maximum of 1 unit) | Illustrative risk per unit: long $188 | Open risk 0.00% / cap 2% | Long exposure 0% / cap 30%
+[2. Rule-matched setups] Universe 918 names → long candidates 42 names → A grade 5, B grade 10, watch 25, excluded 2 (No pattern 13, Checklist too weak 6, Too extended 4, Invalidation too far 2, Possible takeover pin 2)
+  Long A: USFD (VCP, checklist 8/8) | RYAN (VCP, checklist 7/8, fails: Sector) | SIGI (VCP, checklist 7/8, fails: Sector) | ALLE (VCP, checklist 7/8, fails: Sector) | PCTY (Tightening, checklist 7/8, fails: Sector)
+  Long B grade: EXEL (Tightening+Pullback; still needs: A slots full (5 names), ranked lower) | HAE (VCP; still needs: A slots full (5 names), ranked lower) | FDS (VCP; still needs: Same sector already has 2 names (Financials)) | DHR (Tightening; still needs: A slots full (5 names), ranked lower) | LH (New-high breakout; still needs: A slots full (5 names), ranked lower) | EXPO (New-high breakout; still needs: Same sector already has 2 names (Industrials)) | OMC (New-high breakout; still needs: A slots full (5 names), ranked lower) | BDX (Pullback; still needs: A slots full (5 names), ranked lower) | TMO (Pullback; still needs: A slots full (5 names), ranked lower) | AMG (Pullback; still needs: Same sector already has 2 names (Financials))
+  Diversification: A grade with positions, total 5 names, across 3 sectors: Financials 2 names (RYAN, SIGI); Industrials 2 names (ALLE, PCTY); Consumer Staples 1 name (USFD).
+  Diversification: No pair among watchlist and positions has a correlation above 0.75.
+  Note: 2 names have no close today and were not scanned: AES, VAL
+  Compared with the previous list (11-25): new RYAN, SIGI, PCTY; stayed USFD, ALLE; dropped HOG (now Watch: Distance to trigger 4.5%; 10-day low from entry, more than 8%: wait for the pattern to tighten further; B-grade slots full), AIZ (No longer on any long list), AHR (No longer on any long list)
+  Follow-up: XYL (11-25 listed, Short A, Trigger 93.82, invalidation 97.34) Not triggered, 12-01 invalidation reached first, plan void
+  Follow-up: PLD (11-25 listed, Short A, Trigger 123.50, invalidation 128.67) Not triggered, price to trigger +3.6%
+  Follow-up: HOG (11-25 listed, Long ready, Trigger 34.43, invalidation 32.00) 11-27 Triggered, holding day 4, -0.3R
+  Follow-up: HBAN (11-25 listed, Short A, Trigger 14.48, invalidation 15.04) Not triggered, 11-27 invalidation reached first, plan void
+  Follow-up: AHR (11-25 listed, Long ready, Trigger 60.75, invalidation 56.80) Not triggered, price to trigger -2.3%
+  Follow-up: USFD (11-24 listed, Long ready, Trigger 110.79, invalidation 104.97) 11-25 Triggered, holding day 5, +0.2R
+  Follow-up: SBAC (11-24 listed, Short A, Trigger 169.83, invalidation 176.26) Not triggered, 11-25 invalidation reached first, plan void
+  Follow-up: MRSH (11-24 listed, Long ready, Trigger 213.73, invalidation 201.13) 11-25 Triggered, holding day 5, +0.1R
+  Follow-up: LH (11-24 listed, Long ready, Trigger 379.26, invalidation 361.19) 12-02 Triggered, holding day 1, +0.1R
+  Follow-up: ALLE (11-24 listed, Long ready, Trigger 193.99, invalidation 182.34) Not triggered, price to trigger -1.1%
+  Follow-up: AIZ (11-24 listed, Long ready, Trigger 327.32, invalidation 312.17) 11-25 Triggered, holding day 5, -0.8R
+  Results (2 list days): Long top picks (A or ready) 7, triggered 5, invalidated 0, average -0.13R
+  Results (2 list days): Long B 17, triggered 14, invalidated 4, average +0.03R
+  Results (2 list days): All long candidates (for comparison) 107, triggered 76, invalidated 17, average +0.04R
+  Results (2 list days): Short top picks 4, triggered 0, invalidated 0, average —
+  Results (2 list days): All short candidates (for comparison) 93, triggered 5, invalidated 1, average +0.04R
+[3. How to trade each]
+  USFD | already above, Trigger 111.08 | rule chase limit 116.52 | invalidation 104.97 (6.3%, Pattern low) | 26 shares (size 2.9%) | 2R 126.21 | 3R 133.28 | earnings 02-11
+  RYAN | already above, Trigger 48.76 | rule chase limit 51.15 | invalidation 45.79 (8.0%, Pattern low) | 47 shares (size 2.3%) | 2R 57.73 | 3R 61.71 | earnings 02-11
+  SIGI | Trigger 105.05 | rule chase limit 110.20 | invalidation 97.95 (6.8%, Pattern low) | 26 shares (size 2.7%) | 2R 119.27 | 3R 126.38 | earnings 01-28
+  ALLE | Trigger 193.99 | rule chase limit 203.49 | invalidation 182.34 (6.0%, Pattern low) | 16 shares (size 3.1%) | 2R 217.29 | 3R 228.94 | earnings 02-16
+  PCTY | Trigger 184.04 | rule chase limit 193.05 | invalidation 170.01 (7.6%, 10-day low) | 13 shares (size 2.4%) | 2R 212.11 | 3R 226.14 | earnings 02-04
+[Last 10 days] newest first; for several runs on one day, only the last is listed
+  12-03 (Thu) | score 49 | Regime C | gates pilot open | A grade: USFD, RYAN, SIGI, ALLE, PCTY | new RYAN, SIGI, PCTY | dropped AHR, HOG, AIZ (this run)
+  12-02 (Wed) | score 48 | Regime C | no run record (score recomputed from today’s data)
+  12-01 (Tue) | score 45 | Regime C | no run record (score recomputed from today’s data)
+  11-30 (Mon) | score 41 | Regime D | no run record (score recomputed from today’s data)
+  11-27 (Fri) | score 29 | Regime E | gates Downtrend open | Ready: USFD, AHR, HOG, AIZ, ALLE | new AHR, HOG | dropped LH, MRSH | ran 2 runs
+  11-25 (Wed) | score 24 | Regime E | gates Downtrend open | Ready: LH, USFD, AIZ, ALLE, MRSH | ran 8 runs
+  11-24 (Tue) | score 19 | Regime E | no run record (score recomputed from today’s data)
+  11-23 (Mon) | score 20 | Regime E | no run record (score recomputed from today’s data)
+  11-20 (Fri) | score 19 | Regime E | no run record (score recomputed from today’s data)
+  11-19 (Thu) | score 27 | Regime D | no run record (score recomputed from today’s data)
+[Simulated parameter summary (reference only, not a trading instruction)] Brief date 2026-12-03; rule limit: long 1 unit; the automated pre-market refresh (gap & level recalculation) re-checks each parameter set against pre-market prices
+  Within limit | USFD | After the open: if it holds above pivot 110.97 for the first 30 minutes, limit buy at no more than 116.51, quantity 15; after the fill, a sell stop at 104.97
+  Backup | RYAN | After the open: if it holds above pivot 48.72 for the first 30 minutes, limit buy at no more than 51.15, quantity 34; after the fill, a sell stop at 45.78
+  Backup | SIGI | Buy | stop-limit order | trigger price 105.06 | price 105.48 | quantity 24 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 97.94; child order good till cancelled
+  Backup | ALLE | Buy | stop-limit order | trigger price 194.00 | price 194.80 | quantity 14 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 182.34; child order good till cancelled
+  Backup | PCTY | Buy | stop-limit order | trigger price 184.05 | price 185.18 | quantity 12 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 170.01; child order good till cancelled
+[Tonight’s timeline] Hong Kong time (ET); the US opens at Hong Kong time 22:30
+  21:30 (08:30) ★★ Initial Jobless Clm *
+  21:30 (08:30) ★ Jobless Clm 4Wk Avg *
+  21:30 (08:30) ★ Cont Jobless Clm *
+  21:47 (08:47) Automated Pre-Market Refresh (Gap & Level Recalculation)
+  22:30 (09:30) US open
+  23:00 (10:00) First 30 minutes complete (opening scenario check)
+  23:00 (10:00) ★★ ISM N-Mfg Bus Act
+  23:00 (10:00) ★★ ISM N-Mfg Price Paid Idx
+  23:00 (10:00) ★★ ISM N-Mfg New Orders Idx
+  23:00 (10:00) ★★ ISM N-Mfg Employment Idx
+  23:00 (10:00) ★★ ISM N-Mfg PMI
+  23:00 (10:00) ★★ Durables Ex-Def, R MM
+  23:00 (10:00) ★★ Durables Ex-Transpt R MM
+  23:00 (10:00) ★★ Durable Goods, R MM
+  05:00 (next day) (16:00) US close
+  05:05 (next day) (16:05) VEEV reports (after close; Large cap)
+  05:05 (next day) (16:05) PATH reports (after close; Large cap)
+  05:05 (next day) (16:05) ULTA reports (after close; Large cap)
+Gates: long closed, pilot open, short closed, oversold no; short timing: n/a
+Pillars: Trend 29 (5-day +13), Breadth 73 (5-day +36), Risk appetite 57 (5-day +29), Volatility 62 (5-day +62), Rates and credit 17 (5-day -33)
+QQQ 666.26; 21EMA 665.32; 50-day MA 701.41; 200-day MA 684.64; prior high/low 669.61/662.01; 20-day low 606.23; 52-week high 762.86 (-12.7%); ATR 21.21; distribution days 6
+Correction low 606.23 (11-20, from the prior high -20.5%); Data day is rally day 7; no FTD yet.
+Open reference: Ref. price 660.74 (QQQ Pre-market (12-03 08:35 ET)), gap -0.83%, equal to -0.26 ATR.
+Breadth: >50-day MA 60%, >200-day MA 54%, >20-day MA 60% (5 days ago 36%); new highs 22 / new lows 1; breakout success rate 43% (54)
+Volatility and rates: VIX 18.4; VXN 26.5; VIX/VIX3M 0.91; 10-year 5.08%; Short rates (13-week T-bill), 3 months +44bp; the market is pricing in hikes.
+Since the close: Nasdaq 100 futures -0.92%; S&P 500 futures -0.99%; Russell 2000 futures -0.70%; VIX +14.40%; 10-year yield -5.2bp; Dollar index +0.12%; Crude oil -2.93%; Gold +2.78%; Bitcoin -13.45%
+Sectors 1 month: XLC +10.3%, XLY +2.7%, XLU +1.9%, XLP +0.9%, XLI +0.7%, XLRE +0.3%, XLV -0.4%, XLF -0.6%, XLB -3.9%, XLE -5.4%, XLK -5.8%
+Strongest industry groups: Industrial Conglomerates; Air Freight & Logistics; Insurance Brokers; Apparel, Accessories & Luxury Goods; Financial Exchanges & Data | weakest: Agricultural Products & Services; Oil & Gas Equipment & Services; Technology Hardware, Storage & Peripherals; Consumer Finance; Regional Banks
+Leaders: NVDA(S4,RS4), MU(S3,RS28), AMD(S3,RS61), AAPL(S2,RS82), SPCX(S—,RS60), TSLA(S1,RS71), META(S3,RS65), MSFT(S3,RS43), SNDK(S4,RS18), AMZN(S2,RS71), GOOGL(S4,RS26), INTC(S4,RS36), AVGO(S1,RS35), MRVL(S3,RS26), ORCL(S4,RS3), PLTR(S2,RS80), LITE(S4,RS11), NBIS(S4,RS7), BE(S1,RS76), LLY(S2,RS91)
+Long watch | VCP: CRL, HAE, RVTY, USFD, RYAN, SIGI, ALLE, CART | High Tight Flag: APP | Tight: PCTY, HOG, PTC, EXEL, DHR, PAG | New-high breakout: LH, MSI, EXPO, DGX, DRI, NDAQ, OMC | Relative strength: LIVN, CRL, MSI, ELF, R, DIS, CHYM, WAT, NDAQ, VRSN, EXPD, ARMK | Pullback: BDX, RVTY, TMO, AMG, EXEL, CART, CRBG, EQH | Gap up: none
+Short and avoid | Pullback to resistance: AVAV, AA, TPL, HL, SPXC, CDE, AMKR, CMI | New breakdown: LVS, LEN, ZTS, GBCI | Fallen leaders: SNDK, MU, DELL, HPE, PBF, NTAP, DINO, HALO, FTNT | Gap down: M
+Yesterday’s review: Indexes: Nasdaq 100 -0.6%, S&P 500 -0.0%, Dow +0.7%, Russell 2000 +0.5%, S&P 500 equal-weight +0.5%. Sectors: strongest Health Care +1.7%, Utilities +1.4%, Consumer Staples +1.3%; weakest Technology -0.9%, Communication -0.3%, Materials -0.3%. Breadth: advancers 542, decliners 370; 52-week highs 22, lows 1; Stage 2 share 34% (5 days ago 28%, 20 days ago 33%). Leaders: biggest gain LLY +2.4%, PLTR +1.8%, SPCX +1.7%; biggest drop SNDK -4.0%, INTC -3.3%, NVDA -3.2%.
+Earnings reactions: MRVL +0.2% (muted reaction); OKTA +2.0% (Beat, rose); M -15.4% (Beat but fell: weak); HQY +5.3% (Beat, rose); DCI +6.3% (Beat, rose); CRM -9.2% (Beat but fell: weak); FIVE +6.1% (Beat, rose)
+12-03 Earnings: VEEV (after close), PATH (after close), ULTA (after close), COO (after close), DOCU (after close), GWRE (after close)
+Key data: ★★08:30 Initial Jobless Clm *; ★08:30 Jobless Clm 4Wk Avg *; ★08:30 Cont Jobless Clm *; ★★10:00 ISM N-Mfg Bus Act; ★★10:00 ISM N-Mfg Price Paid Idx; ★★10:00 ISM N-Mfg New Orders Idx; ★★10:00 ISM N-Mfg Employment Idx; ★★10:00 ISM N-Mfg PMI; ★★10:00 Durables Ex-Def, R MM; ★★10:00 Durables Ex-Transpt R MM; ★★10:00 Durable Goods, R MM
+Calendar factors: none
+Earnings risk (within 3 days): AVAV (Pullback to resistance, 12-08 ⚠3 days)
+Headlines: Does value investing have a future without Warren Buffett? / Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage) / Want Reliable Healthcare Dividend Income? These 4 Stocks Include 3 That Stumbled and 1 Bouncing Back / Stocks fall and bitcoin tumbles as security and Nvidia fears weigh / Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing / Sandisk, Strategy Suffer Brutal November Stock Selloff / Is the Memory Chip Boom Over? NAND Prices Just Cracked / Own a Nasdaq-100 Index Fund? Here's How Much SpaceX Stock You Already Have.
+Today’s playbook: Longs: only the pilot gate is open; the illustrative size is 25% of standard risk. / Earnings risk: AVAV (Pullback to resistance, 12-08 ⚠3 days). The rules list no new setups in stocks reporting within 3 sessions. / Rally attempt: next session is day 8; the FTD window is open, watch for a gain ≥ 1.25% on rising volume. / Breakout success rate 43%, below 60%: even with a gate open, breakout setups get pilot size only. / Last 25 sessions: 6 distribution days; institutions are still selling. / There are 9 “fallen leaders” (still up a lot over the year, but more than 25% off the high and below the 50-day MA): past strength is not a reason to list them. / Open: Small gap down: the condition is holding the prior low and regaining the opening-range high.
+
+===== News (text) 2026-12-03 =====
+[Yesterday’s market review]
+  Indexes: Nasdaq 100 -0.6%, S&P 500 -0.0%, Dow +0.7%, Russell 2000 +0.5%, S&P 500 equal-weight +0.5%.
+  Sectors: strongest Health Care +1.7%, Utilities +1.4%, Consumer Staples +1.3%; weakest Technology -0.9%, Communication -0.3%, Materials -0.3%.
+  Breadth: advancers 542, decliners 370; 52-week highs 22, lows 1; Stage 2 share 34% (5 days ago 28%, 20 days ago 33%).
+  Leaders: biggest gain LLY +2.4%, PLTR +1.8%, SPCX +1.7%; biggest drop SNDK -4.0%, INTC -3.3%, NVDA -3.2%.
+[Earnings reactions]
+  MRVL  12-01 after close | Earnings surprise +0.8% | price +0.2% (all day) | muted reaction
+  OKTA  12-01 after close | Earnings surprise +11.2% | price +2.0% (all day) | Beat, rose
+  M     12-02 before open | Earnings surprise +64.6% | price -15.4% (all day) | Beat but fell: weak
+  HQY   12-01 after close | Earnings surprise +11.1% | price +5.3% (all day) | Beat, rose
+  DCI   12-02 before open | Earnings surprise +10.7% | price +6.3% (all day) | Beat, rose
+  CRM   12-02 after close | Earnings surprise +20.1% | price -9.2% (after hours / pre-market) | Beat but fell: weak
+  FIVE  12-02 after close | Earnings surprise +27.5% | price +6.1% (after hours / pre-market) | Beat, rose
+[12-03 and next-session earnings]
+  VEEV  12-03 after close | Veeva Systems Inc.
+  PATH  12-03 after close | UiPath, Inc.
+  ULTA  12-03 after close | Ulta Beauty, Inc.
+  COO   12-03 after close | The Cooper Companies, Inc.
+  DOCU  12-03 after close | DocuSign, Inc.
+  GWRE  12-03 after close | Guidewire Software, Inc.
+[Key economic data (ET)]
+  ★★  12-03 08:30 Initial Jobless Clm * | previous 189.0
+  ★   12-03 08:30 Jobless Clm 4Wk Avg * | previous 196.0
+  ★   12-03 08:30 Cont Jobless Clm * | previous 1.7
+  ★★  12-03 10:00 ISM N-Mfg Bus Act | previous 53.8
+  ★★  12-03 10:00 ISM N-Mfg Price Paid Idx | previous 73.0
+  ★★  12-03 10:00 ISM N-Mfg New Orders Idx | previous 55.9
+  ★★  12-03 10:00 ISM N-Mfg Employment Idx | previous 51.4
+  ★★  12-03 10:00 ISM N-Mfg PMI | previous 54.5
+  ★★  12-03 10:00 Durables Ex-Def, R MM | previous 0.4
+  ★★  12-03 10:00 Durables Ex-Transpt R MM | previous 0.5
+  ★★  12-03 10:00 Durable Goods, R MM | previous 0.2
+[Earnings risk for watchlist and positions (within 3 sessions)]
+  AVAV (Pullback to resistance, 12-08 ⚠3 days)
+[Market Headlines (ET)]
+  12-03 08:30 [SPX] Does value investing have a future without Warren Buffett?
+  12-03 08:24 [SPX] Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage) (Investor's Business Daily)
+  12-03 08:23 [SPX] Want Reliable Healthcare Dividend Income? These 4 Stocks Include 3 That Stumbled and 1 Bouncing Back (24/7 Wall St.)
+  12-03 08:22 [IXIC] Stocks fall and bitcoin tumbles as security and Nvidia fears weigh (Reuters)
+  12-03 08:19 [SPX] Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing (Investor's Business Daily)
+  12-03 08:16 [SPX] Sandisk, Strategy Suffer Brutal November Stock Selloff (GuruFocus.com)
+  12-03 08:13 [SNDK] Is the Memory Chip Boom Over? NAND Prices Just Cracked (24/7 Wall St.)
+  12-03 08:10 [QQQ] Own a Nasdaq-100 Index Fund? Here's How Much SpaceX Stock You Already Have. (Motley Fool)
+  12-03 08:01 [IXIC] US Equity Futures Fall Pre-Bell as Traders Await Nvidia CEO's Senate Hearing (MT Newswires)
+  12-03 08:00 [IXIC] Palantir Stock Monitors Multiple Buy Points. Wall Street Watches. (Investor's Business Daily)
+  12-03 08:00 [SNDK] Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress
+  12-03 07:57 [CRM] Sam Altman Showed Up on Salesforce’s Earnings Call. CRM Stock Still Sank 10% (24/7 Wall St.)
+  12-03 07:55 [CRM] Salesforce Guidance Revives Debate Over Organic Growth Amid Acquisitions (Investor's Business Daily)
+  12-03 07:21 [DCI] Donaldson Stock In Focus After Earnings Beat And Higher Guidance (Simply Wall St.)
+  12-03 07:15 [INTC] Taiwan Semiconductor Just Dropped 24% to $371—Why I Can’t Stop Buying Before Wall Street Wakes Up (24/7 Wall St.)
+  12-03 07:00 [NVDA] Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee
+  12-03 06:42 [SNDK] Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners (24/7 Wall St.)
+  12-03 06:36 [SNDK] Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Snowflake to Rise, Strategy to Fall (MT Newswires)
+  12-03 06:30 [SNDK] Does SanDisk Stock's Fall Since June Change Anything? (Trefis)
+  12-03 06:30 [INTC] Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks (GuruFocus.com)
+  12-03 06:30 [INTC] Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays (GuruFocus.com)
+  12-03 06:00 [SPX] Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead
+  12-03 06:00 [NVDA] Nvidia's circular financing unwind could do the work of two Fed rate hikes, Apollo's Sløk says: Chart of the Day
+  12-03 04:18 [IXIC] Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead

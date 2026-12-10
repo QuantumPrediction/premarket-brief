@@ -1,0 +1,21 @@
+Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-07 | ET 07:50 · HK 20:50 | to the open 100 min
+Full brief: 2026-12-06 20:50 ET; Regime D, score 39.6, short open; Model market framework (D grade): the rules’ illustrative exposure limit is long 0 units / short 1 unit. For research reference only.
+Market: Nasdaq 100 futures -0.65%; S&P 500 futures -0.14%; Russell 2000 futures +0.04%; VIX 22.44 (+0.66); QQQ Pre-market 647.52 (-1.05%,-0.32 ATR; 07:45 ET)
+Open scenario: Small gap down: the condition is holding the prior low and regaining the opening-range high.
+[Position & order parameter simulator (recalculated at pre-market prices)]
+  ALLE | gates closed | Gate closed: observation only
+  EXPO | gates closed | Gate closed: observation only
+  EHC | gates closed | Gate closed: observation only
+  FDS | gates closed | Gate closed: observation only
+  DOCU | gates closed | Gate closed: observation only
+  ALB | Parameters valid · Within limit | Parameters valid; pre-market 83.87 is only 0.3 ATR from the trigger and may trigger at the open
+    ALB | Sell (short) | stop-limit order | trigger price 82.93 | price 82.21 | quantity 72 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 87.31; child order good till cancelled | shorting needs a margin account; confirm shares are available to borrow
+  FCX | Parameters valid · Backup | Parameters valid; pre-market 53.30 is only 0.3 ATR from the trigger and may trigger at the open
+  ENS | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 133.92 cannot be confirmed
+[B-grade alerts] MTD: pre-market 1,722.24, to trigger 1,722.62 only 0.0 ATR; ABBV: pre-market 290.45, to trigger 291.36 only 0.1 ATR; DASH: pre-market 172.49, to trigger 169.51 only 0.4 ATR
+[Tonight’s timeline] Hong Kong time (ET)
+  22:30 (09:30) US open | 100 minutes later
+  23:00 (10:00) First 30 minutes complete (opening scenario check) | 130 minutes later
+  05:00 (next day) (16:00) US close
+  05:05 (next day) (16:05) TOL reports (after close; Large cap)
+Pre-market quotes are delayed data and can lag. Research disclosure: this report is an automatically generated market-regime, breadth and technical screening tool. Everything in it is calculated by fixed rules and is the same for every reader; it does not take anyone’s financial situation, objectives or risk tolerance into account. Position sizes on this page are arithmetic from the figures each reader enters. The content is for research and education only; it is not investment advice, an offer or a solicitation, and it is not guaranteed to be accurate, complete or timely. Past results, including the follow-up record, do not indicate future results.
