@@ -19,7 +19,7 @@ from common import (HK, LANGS, ROOT, clean_links, ensure_languages, env, env_boo
                     run_script, translate_doc, write)  # noqa: E402
 import fundamentals  # noqa: E402
 import ledger  # noqa: E402
-from publication import hk_session, require_plan  # noqa: E402
+from publication import hk_session, is_session, prior_session, require_plan, wait_for_close  # noqa: E402
 
 SCRIPT = "premarket_brief_v6_3.py"
 HIST = "premarket_out"
@@ -268,8 +268,21 @@ def prune(state, keep_days):
             os.rmdir(mdir)
 
 
+def latest_daily_bar(symbol="QQQ"):
+    """Date of the newest daily bar for the symbol the brief takes its calendar from; None if the source cannot be read."""
+    import yfinance as yf
+    try:
+        closes = yf.download(symbol, period="5d", interval="1d", auto_adjust=False, progress=False)["Close"].dropna(how="all")
+    except Exception as e:                                                        # noqa: BLE001 - reported, then retried by the caller
+        print(f"Daily bar check failed: {type(e).__name__}: {str(e)[:120]}", flush=True)
+        return None
+    return closes.index[-1].date() if len(closes) else None
+
+
 def main():
     state = os.path.abspath(env("STATE_DIR", os.path.join(ROOT, "state")))
+    if env_bool("PMB_PRODUCTION"):                                                # the source can lag the close: wait for it, never build on the old one
+        wait_for_close(latest_daily_bar, prior_session(hk_session(now_et()), is_session))
     acct = env_num("DEMO_ACCOUNT", 100000)
     values = dict(
         ACCOUNT_EQUITY=int(acct) if acct == int(acct) else acct, BASE_RISK_PCT=env_num("RISK_PCT", 0.75),

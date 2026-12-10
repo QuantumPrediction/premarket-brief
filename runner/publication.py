@@ -3,18 +3,40 @@ import datetime as dt
 import functools
 import json
 import math
+import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from sessions import OPEN, PRE_OPEN
 
 
-def require_plan(plan, session, is_session):
-    if not is_session(session):
-        raise RuntimeError(f"{session} is not a trading session")
+def prior_session(session, is_session):
     prior = session - dt.timedelta(days=1)
     while not is_session(prior):
         prior -= dt.timedelta(days=1)
+    return prior
+
+
+def wait_for_close(latest_bar, prior, attempts=10, pause=150, sleep=time.sleep):
+    """Poll until the data source shows the prior session's daily close; fail closed if it never does.
+
+    `latest_bar()` returns the date of the newest daily bar, or None when the source could not be read.
+    """
+    last = None
+    for n in range(attempts):
+        last = latest_bar()
+        if last is not None and last >= prior:
+            return last
+        if n + 1 < attempts:
+            print(f"Daily data ends at {last}; waiting for the {prior} close ({n + 1}/{attempts})", flush=True)
+            sleep(pause)
+    raise RuntimeError(f"Daily data still ends at {last}; the {prior} close never arrived")
+
+
+def require_plan(plan, session, is_session):
+    if not is_session(session):
+        raise RuntimeError(f"{session} is not a trading session")
+    prior = prior_session(session, is_session)
     if plan.get("brief_date") != session.isoformat() or plan.get("asof") != prior.isoformat():
         raise RuntimeError(
             f"Expected plan for {session} based on {prior}; "
