@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "runner"))
-from publication import check_local_plan, hk_session, require_plan, session_quote
+from publication import check_local_plan, hk_session, is_session, prior_session, require_plan, session_quote, wait_for_close
 import run_preopen
 import time_window
 
@@ -22,6 +22,31 @@ D = dt.date(2026, 12, 3)
 
 def when(hour, minute, day=D):
     return dt.datetime.combine(day, dt.time(hour, minute), tzinfo=ET)
+
+
+class WaitForCloseTests(unittest.TestCase):
+    PRIOR = dt.date(2026, 12, 9)
+
+    def poll(self, bars, attempts=3):
+        bars, naps = iter(bars), []
+        got = wait_for_close(lambda: next(bars), self.PRIOR, attempts=attempts, pause=150, sleep=naps.append)
+        return got, naps
+
+    def test_prior_session_skips_weekends_and_holidays(self):
+        self.assertEqual(prior_session(dt.date(2026, 12, 10), is_session), self.PRIOR)
+        self.assertEqual(prior_session(dt.date(2026, 12, 7), is_session), dt.date(2026, 12, 4))
+        self.assertEqual(prior_session(dt.date(2026, 11, 27), is_session), dt.date(2026, 11, 25))
+
+    def test_fresh_data_passes_without_waiting(self):
+        self.assertEqual(self.poll([self.PRIOR]), (self.PRIOR, []))
+
+    def test_late_close_is_waited_for(self):
+        # 2026-12-10: at 20:33 ET the source still ended at 12-08, so the brief was built for the wrong day.
+        self.assertEqual(self.poll([dt.date(2026, 12, 8), None, self.PRIOR]), (self.PRIOR, [150, 150]))
+
+    def test_close_that_never_arrives_fails_closed(self):
+        with self.assertRaisesRegex(RuntimeError, "still ends at 2026-12-08"):
+            self.poll([dt.date(2026, 12, 8)] * 3)
 
 
 class PublicationTests(unittest.TestCase):
