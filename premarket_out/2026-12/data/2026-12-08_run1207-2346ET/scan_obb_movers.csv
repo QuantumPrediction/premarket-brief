@@ -1,0 +1,4 @@
+symbol,name,price,chg,pct,List,Ticker,Px,Chg%,InPool,InList,RS,Stage,Name,Earn
+AGXI,"Ace Green Holdings, Inc. Common Stock",$130,+108.3,+499.0783%,升幅榜,AGXI,130.0,499.078,False,False,,,"Ace Green Holdings, Inc. C",
+JLHL,Julong Holding Limited Class A Ordinary Shares,$9.46,+5.12,+117.9724%,升幅榜,JLHL,9.46,117.972,False,False,,,Julong Holding Limited Cla,
+ELRY,"Elroy Air, Inc. Common Stock",$6.99,+3.09,+79.2308%,升幅榜,ELRY,6.99,79.231,False,False,,,"Elroy Air, Inc. Common Sto",

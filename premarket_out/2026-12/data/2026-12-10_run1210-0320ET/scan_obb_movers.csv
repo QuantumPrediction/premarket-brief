@@ -1,0 +1,6 @@
+symbol,name,price,chg,pct,List,Ticker,Px,Chg%,InPool,InList,RS,Stage,Name,Earn
+XHG,XChange TEC.INC,$7.98,+4.77,+148.5981%,升幅榜,XHG,7.98,148.598,False,False,,,XChange TEC.INC,
+MBX,"MBX Biosciences, Inc.",$80.33,+31.34,+63.9722%,升幅榜,MBX,80.33,63.972,False,False,,,"MBX Biosciences, Inc.",
+TANH,Tantech Holdings Ltd.,$26.23,+8.05,+44.2794%,升幅榜,TANH,26.23,44.279,False,False,,,Tantech Holdings Ltd.,
+NUS,"Nu Skin Enterprises, Inc.",$5.15,+1.54,+42.6593%,升幅榜,NUS,5.15,42.659,False,False,,,"Nu Skin Enterprises, Inc.",
+AGXI,"Ace Green Holdings, Inc. Common Stock",$32.76,-42.14,-56.2617%,跌幅榜,AGXI,32.76,-56.262,False,False,,,"Ace Green Holdings, Inc. C",
