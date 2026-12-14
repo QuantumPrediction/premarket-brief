@@ -458,6 +458,18 @@
   "現金 $": "Cash $",
   "現金 —": "Cash —",
   "；較新一季的報表尚未呈交或未見於數據": "; a newer quarterly report has not been filed or is not in the data yet",
-  "（待更新）": " (update pending)"
+  "（待更新）": " (update pending)",
+  "Edge Lab 回測（2005–2016 年，約 3,600 隻美股，每邊扣 0.25% 成本）": "the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way)",
+  "做空形態只列作觀察：Edge Lab 回測（2005–2016 年，約 3,600 隻美股，每邊扣 0.25% 成本），做空形態每筆平均 −0.17R 至 −0.54R，空頭閘門開時也沒有改善。": "Short setups are watch only: in the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way) they averaged −0.17R to −0.54R per trade, and did no better when the short gate was open. ",
+  "做空形態：只列作觀察。做空形態每筆平均 −0.17R 至 −0.54R，空頭閘門開時也沒有改善。": "Short setups: watch only. In the backtest they averaged −0.17R to −0.54R per trade, and did no better when the short gate was open.",
+  "：不追新高突破的翌日開市價。新高突破後翌日開市追入，每筆平均 −0.13R 至 −0.29R。": ": don’t chase the next open after a new-high breakout. In the backtest that entry averaged −0.13R to −0.29R per trade.",
+  "個交易日內公佈業績，不在業績前入場。財報前 5 個交易日內入場，每筆平均比其他差約 0.06R。": "trading days or fewer to results, so no entry before them. In the backtest, entries within 5 trading days of results averaged about 0.06R per trade worse than others.",
+  "：RS 低於 80。RS 低於 80 的形態，每筆平均比 RS 80 或以上差約 0.09R。": ": RS below 80. In the backtest, setups with RS below 80 averaged about 0.09R per trade worse than those at 80 or above.",
+  "交易時段內有重要經濟數據：規則示範注碼減半。": "Key economic data during the session: the rule demo halves position size.",
+  "（空）": " (short)",
+  "做空觀察": "Short watch",
+  "做空形態只列作觀察（回測每筆平均蝕錢）": "short setups are watch only (they lost money per trade on average in the backtest)",
+  "以下只作迴避名單和市場警號。": "What follows is an avoid list and a market warning only.",
+  "只作觀察": "watch only"
  }
 }

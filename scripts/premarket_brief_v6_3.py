@@ -104,6 +104,7 @@ if os.environ.get("PMB_SKIP_INSTALL") != "1":
 import numpy as np
 import sessions as US                             # runner/sessions.py：美股交易時段的唯一定義（夜盤、盤前、正式、盤後）
 import fundamentals as FA                         # runner/fundamentals.py：名單股票的基本面（公司向美國證交會呈交的報表數據）
+import evidence as EV                             # runner/evidence.py：網站引用的回測結果（Edge Lab，2005–2016）
 import pandas as pd
 import requests
 import yfinance as yf
@@ -1052,6 +1053,8 @@ LONG_GATE = bool(reg_now >= 3 and q.c > q.s50)
 PILOT_GATE = bool((not LONG_GATE) and ((score_now >= TH["regime_bands"][2] and q.c > q.ema21) or RALLY["ftd_valid"]))
 SHORT_SETUP = bool(reg_now <= 1 and q.c < q.s50 and s50_down)
 SHORT_GATE = bool(SHORT_SETUP and not OVERSOLD)
+SHORT_WATCH_ONLY = EV.SHORT_WATCH_ONLY                                      # 做空形態只作觀察（回測每筆平均蝕錢，見 runner/evidence.py）
+SHORT_WATCH_NOTE = f"做空形態只列作觀察：{EV.SOURCE}，{EV.SHORT}。"
 GATE_OPEN = bool(LONG_GATE or PILOT_GATE or SHORT_GATE)
 if LONG_GATE:
     RISK_MULT, SIDE = TH["risk_mult"][REG_L], "多頭閘門開"
@@ -2267,7 +2270,7 @@ elif PILOT_GATE:
 else:
     PLAY.append("做多：多頭與試單閘門均關閉，做多形態只列作觀察；「抗跌強勢」名單通常是下一輪的領先股。")
 if SHORT_GATE:
-    PLAY.append("做空：" + SHORT_TIMING + "。規則只容許「回抽阻力」名單內的弱股，標示「已超跌」的除外。")
+    PLAY.append("做空：" + SHORT_TIMING + "。" + (SHORT_WATCH_NOTE if SHORT_WATCH_ONLY else "規則只容許「回抽阻力」名單內的弱股，標示「已超跌」的除外。"))
 elif SHORT_SETUP and OVERSOLD:
     PLAY.append("做空：超賣閘門觸發，規則不開新空頭形態。")
 if CAL_FLAGS:
@@ -2516,7 +2519,7 @@ T6_ORDER = {"VCP": 0, "HTF": 1, "收窄": 2, "新高突破": 3, "回調": 4, "�
 T6_L, T6_S = [], []                                             # 全部候選（做多、做空），每隻一個 dict
 T6_LA, T6_LB, T6_SA, T6_SB = [], [], [], []                     # 做多首選（A 級或預備）、做多 B 級、做空首選、做空 B 級
 T6_SI_L, T6_SI_S = [], []                                       # 要查沽空數據和引伸波幅的代號
-T6_SGATE = bool(SHORT_GATE and not SHORT_TIMING.startswith("破位邊緣"))   # 空頭閘門開，而且不是在破位邊緣（破位邊緣不追空）
+T6_SGATE = bool(SHORT_GATE and not SHORT_TIMING.startswith("破位邊緣") and not SHORT_WATCH_ONLY)   # 空頭閘門開、不在破位邊緣，而且做空形態未被設為只觀察
 T6_WATCH, T6_WATCH_NA = [], []                                  # 自選名單體檢的結果；沒有數據的代號
 
 def t6_warn(stage, e):
@@ -3619,7 +3622,7 @@ if USE_OPENBB:
 T6_BUD, T6_DIV, T6_TXT, T6_TV = {}, [], [], []
 T6_FR_L = T6_FR_S = pd.DataFrame()
 T6_TOP_L, T6_TOP_S = ("A 級" if long_ok else "預備"), ("A 級" if T6_SGATE else "預備")
-T6_LAB_L, T6_LAB_S = ("做多 A 級" if long_ok else "做多預備"), ("做空 A 級" if T6_SGATE else "做空預備")
+T6_LAB_L, T6_LAB_S = ("做多 A 級" if long_ok else "做多預備"), ("做空 A 級" if T6_SGATE else "做空觀察" if SHORT_WATCH_ONLY else "做空預備")
 T6_VERDICT = ""
 T6_KEYS = {"形態": "未有形態", "趨勢": "未在 Stage 2", "距離": "距離太遠", "財報": "財報在即或未確認", "失效位": "失效位太遠", "清單": "清單太弱", "超跌": "已超跌", "軋空": "軋空風險"}
 
@@ -3824,7 +3827,7 @@ def t6_finalize():
                 (slots_l, f"風險上限只餘 {heat_left:.2f}%"), (n_fit, f"多倉上限只餘 {expo_left:.0f}%")]
         n_long, lim_l = min(opts, key=lambda x: x[0])
     if not T6_SGATE:
-        n_short, lim_s = 0, ("QQQ 在破位邊緣，規則不追空" if SHORT_GATE else "空頭條件成立但市場超賣" if (SHORT_SETUP and OVERSOLD) else "空頭閘門未開")
+        n_short, lim_s = 0, ("做空形態只列作觀察（回測每筆平均蝕錢）" if SHORT_WATCH_ONLY else "QQQ 在破位邊緣，規則不追空" if SHORT_GATE else "空頭條件成立但市場超賣" if (SHORT_SETUP and OVERSOLD) else "空頭閘門未開")
     else:
         opts = [(len(T6_SA), f"A 級只有 {len(T6_SA)} 隻"), (day_cap, f"Regime {REG_L} 每日最多 {day_cap} 單位"),
                 (slots_s, f"風險上限只餘 {heat_left:.2f}%")]
@@ -4254,7 +4257,7 @@ bo_txt = "樣本不足" if np.isnan(BO_FOLLOW) else f"{BO_FOLLOW:.0f}%（{BO_FOL
 risk_txt = f"${RISK_DOLLARS:,.0f}（標準的 {RISK_MULT * 100:.0f}%）" if GATE_OPEN else "不開新倉"
 hero.append('<div class="kv">'
             f'<div><small>多倉總上限</small><b>{TH["long_cap"][REG_L]}</b></div>'
-            f'<div><small>空倉</small><b>{TH["short_cap"][REG_L] if SHORT_GATE else "不做"}</b></div>'
+            f'<div><small>空倉</small><b>{"只作觀察" if SHORT_WATCH_ONLY else TH["short_cap"][REG_L] if SHORT_GATE else "不做"}</b></div>'
             f'<div><small>每注風險</small><b>{risk_txt}</b></div>'
             f'<div><small>突破成功率（5–15 日前的突破）</small><b>{bo_txt}</b></div>'
             f'<div><small>52 週新高 / 新低</small><b>{fnum(NH.iloc[-1], 0)} / {fnum(NL.iloc[-1], 0)}</b></div>'
@@ -4360,7 +4363,8 @@ s5 = (long_note
       + f"<h3>月高首日突破（{len(BO1M)}）</h3>" + render(BO1M, SPEC["bo1m"], 12))
 
 # --- 6 做空 ---
-short_note = ("" if SHORT_GATE else '<div class="warnbox">空頭閘門未開，以下只作迴避名單和市場警號。</div>')
+short_note = (f'<div class="warnbox">{esc(SHORT_WATCH_NOTE)}以下只作迴避名單和市場警號。</div>' if SHORT_WATCH_ONLY else
+              "" if SHORT_GATE else '<div class="warnbox">空頭閘門未開，以下只作迴避名單和市場警號。</div>')
 s6 = (short_note + (f'<div class="note">空頭時機：{esc(SHORT_TIMING)}。</div>' if SHORT_SETUP else "")
       + f"<h3>回抽阻力（{len(S_RETEST)}）</h3><div class='note'>Stage 4、RS ≤ 30、50 日線向下，近 3 日反彈到 21EMA 或 50 日線附近。規則以反彈受阻回落作為技術觸發條件，形態失效位設於反彈高位之上。</div>" + render(S_RETEST, SPEC["retest"], 15)
       + f"<h3>新跌破（{len(BD)}）</h3><div class='note'>上日首次跌穿 52 週低位，或 Stage 4 股票首次跌穿月低。低於 50 日線 15% 以上或低於 21EMA 3 個 ATR 以上，標為已超跌。</div>" + render(BD, SPEC["bd"], 15)
@@ -5028,7 +5032,9 @@ def t6_page_head():
         a1 = "只有試單閘門開：規則示範注碼為標準風險的 25%。"
     else:
         a1 = "多頭與試單閘門均關閉：做多形態只列作觀察。"
-    if SHORT_GATE:
+    if SHORT_GATE and SHORT_WATCH_ONLY:
+        a1 += SHORT_WATCH_NOTE
+    elif SHORT_GATE:
         a1 += {"阻力區": "空頭閘門開，QQQ 已反彈到下降中的 21EMA 附近：規則容許反彈失敗的弱股形態。",
                "中間位置": "空頭閘門開，但 QQQ 未反彈到阻力：規則只容許已反彈到自身均線的弱股。",
                "破位邊緣": "空頭閘門開，但 QQQ 在破位邊緣：規則不追空。"}.get(SHORT_TIMING.split("：")[0], f"空頭閘門開：{SHORT_TIMING}。")
