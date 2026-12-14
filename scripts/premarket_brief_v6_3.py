@@ -1053,6 +1053,8 @@ LONG_GATE = bool(reg_now >= 3 and q.c > q.s50)
 PILOT_GATE = bool((not LONG_GATE) and ((score_now >= TH["regime_bands"][2] and q.c > q.ema21) or RALLY["ftd_valid"]))
 SHORT_SETUP = bool(reg_now <= 1 and q.c < q.s50 and s50_down)
 SHORT_GATE = bool(SHORT_SETUP and not OVERSOLD)
+SHORT_WATCH_ONLY = EV.SHORT_WATCH_ONLY                                      # 做空形態只作觀察（回測每筆平均蝕錢，見 runner/evidence.py）
+SHORT_WATCH_NOTE = f"做空形態只列作觀察：{EV.SOURCE}，{EV.SHORT}。"
 GATE_OPEN = bool(LONG_GATE or PILOT_GATE or SHORT_GATE)
 if LONG_GATE:
     RISK_MULT, SIDE = TH["risk_mult"][REG_L], "多頭閘門開"
@@ -2517,8 +2519,6 @@ T6_ORDER = {"VCP": 0, "HTF": 1, "收窄": 2, "新高突破": 3, "回調": 4, "�
 T6_L, T6_S = [], []                                             # 全部候選（做多、做空），每隻一個 dict
 T6_LA, T6_LB, T6_SA, T6_SB = [], [], [], []                     # 做多首選（A 級或預備）、做多 B 級、做空首選、做空 B 級
 T6_SI_L, T6_SI_S = [], []                                       # 要查沽空數據和引伸波幅的代號
-SHORT_WATCH_ONLY = EV.SHORT_WATCH_ONLY                                      # 做空形態只作觀察（回測每筆平均蝕錢，見 runner/evidence.py）
-SHORT_WATCH_NOTE = f"做空形態只列作觀察：{EV.SOURCE}，{EV.SHORT}。"
 T6_SGATE = bool(SHORT_GATE and not SHORT_TIMING.startswith("破位邊緣") and not SHORT_WATCH_ONLY)   # 空頭閘門開、不在破位邊緣，而且做空形態未被設為只觀察
 T6_WATCH, T6_WATCH_NA = [], []                                  # 自選名單體檢的結果；沒有數據的代號
 
