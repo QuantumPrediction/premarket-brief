@@ -1,0 +1,737 @@
+{
+ "run_id": "2026-12-14_run1214-0404ET",
+ "brief_date": "2026-12-14",
+ "asof": "2026-12-11",
+ "run_et": "2026-12-14 04:04",
+ "run_hk": "2026-12-14 17:04",
+ "regime": "E",
+ "regime_name": "Downtrend",
+ "side": "Short gate open, middle of range",
+ "verdict": "Model market framework (E grade): the rules’ illustrative exposure limit is zero, and every setup is listed for observation only. For research reference only.",
+ "cycle": "In correction; rally attempt day 14",
+ "short_timing": "Middle of range: new short setups need a bounce to resistance first",
+ "score": 30.2,
+ "score_prev": 22.7,
+ "score_5": 39.6,
+ "score_txt": "30",
+ "score_prev_txt": "23",
+ "score_5_txt": "39.6",
+ "regime_raw": "D",
+ "regime_held": true,
+ "gates": {
+  "long": false,
+  "pilot": false,
+  "short": true,
+  "oversold": false
+ },
+ "event_day": false,
+ "n_long": 0,
+ "n_short": 0,
+ "universe": 918,
+ "long_candidates": 75,
+ "pct50": 40.0,
+ "vix": 23.2,
+ "bo_follow": 37.0,
+ "anchor": "QQQ",
+ "anchor_close": 640.57,
+ "picks_live": false,
+ "long_ok": false,
+ "short_ok": false,
+ "play": [
+  "Longs: the long and pilot gates are both closed, so long setups are listed for observation only; the “relative strength” list often holds the next leaders.",
+  "Shorts: Middle of range: new short setups need a bounce to resistance first. Short setups are watch only: in the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way) they averaged −0.17R to −0.54R per trade, and did no better when the short gate was open.",
+  "Rally attempt: next session is day 15; the FTD window is open, watch for a gain ≥ 1.25% on rising volume.",
+  "Breakout success rate only 37%: breakouts are failing, so the rules pause breakout setups.",
+  "Last 25 sessions: 6 distribution days; institutions are still selling.",
+  "There are 11 “fallen leaders” (still up a lot over the year, but more than 25% off the high and below the 50-day MA): past strength is not a reason to list them.",
+  "Open: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes."
+ ],
+ "picks": [
+  {
+   "ticker": "WMG",
+   "name": "",
+   "side": "Long",
+   "tier": "Ready",
+   "setup": "VCP+Relative strength",
+   "sector": "Communication",
+   "close": 33.71,
+   "trigger": 33.38,
+   "stop": 31.61,
+   "dist": 1.0,
+   "risk": 5.3,
+   "earn": "02-04",
+   "missing": "",
+   "why": "VCP 2T 5→5%, volume dry-up 0.79, base 1 5-day; Since the index top +22.1%; RS line at a new high; RS 93, Communication Sector rank 1, U/D volume ratio 1.85",
+   "fund": "Revenue YoY +7.1%, +10%, +17% | Net income YoY +63%, turned profitable, +408% | Flags: Revenue growth slowed two quarters in a row (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 93.0,
+   "npass": 8,
+   "nck": 8,
+   "fails": [],
+   "earn_td": 38
+  },
+  {
+   "ticker": "CART",
+   "name": "",
+   "side": "Long",
+   "tier": "Ready",
+   "setup": "Tightening",
+   "sector": "Consumer Staples",
+   "close": 56.6,
+   "trigger": 57.75,
+   "stop": 55.33,
+   "dist": -2.0,
+   "risk": 4.2,
+   "earn": "02-04",
+   "missing": "",
+   "why": "10-day range narrowed to 3.7% (percentile 4 in the last 6 months), volume dry-up 0.44; RS 91, Consumer Staples Sector rank 3, U/D volume ratio 1.30",
+   "fund": "Revenue YoY +17%, +14%, +14% | Net income YoY +2.1%, -4.3%, +36% | Flags: none (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 91.0,
+   "npass": 8,
+   "nck": 8,
+   "fails": [],
+   "earn_td": 38
+  },
+  {
+   "ticker": "EHC",
+   "name": "",
+   "side": "Long",
+   "tier": "Ready",
+   "setup": "Pullback",
+   "sector": "Health Care",
+   "close": 132.02,
+   "trigger": 136.19,
+   "stop": 130.89,
+   "dist": -3.1,
+   "risk": 3.9,
+   "earn": "—",
+   "missing": "",
+   "why": "Pulled back to 50-day MA; volume below average for the last 3 days; RS 80, Health Care Sector rank 7, U/D volume ratio 1.51",
+   "fund": "Revenue YoY +8.9%, +9.6%, +9.0% | Net income YoY +18%, +8.3%, +28% | Flags: none (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 80.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": null
+  },
+  {
+   "ticker": "MA",
+   "name": "",
+   "side": "Long",
+   "tier": "Ready",
+   "setup": "Pullback",
+   "sector": "Financials",
+   "close": 661.33,
+   "trigger": 682.22,
+   "stop": 653.28,
+   "dist": -3.1,
+   "risk": 4.2,
+   "earn": "—",
+   "missing": "",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 93, U/D volume ratio 1.58",
+   "fund": "Revenue YoY +14%, +14%, +16% | Net income YoY +18%, +19%, +18% | Flags: Revenue growth slowed two quarters in a row (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 93.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Volume"
+   ],
+   "earn_td": null
+  },
+  {
+   "ticker": "HAE",
+   "name": "",
+   "side": "Long",
+   "tier": "Ready",
+   "setup": "VCP+Relative strength",
+   "sector": "Health Care",
+   "close": 125.48,
+   "trigger": 129.49,
+   "stop": 121.76,
+   "dist": -3.1,
+   "risk": 6.0,
+   "earn": "02-04",
+   "missing": "",
+   "why": "VCP 3T 12→7→5%, volume dry-up 0.76, base 2 5-day; Since the index top +21.2%; RS line at a new high; RS 98, Health Care Sector rank 7, U/D volume ratio 1.08",
+   "fund": "Revenue YoY +9.3%, +5.6%, +4.8% | Net income YoY +20%, -3.0%, turned to a loss | Flags: none (Quarter ended 2026-09-26)",
+   "live": false,
+   "rs": 98.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Money flow"
+   ],
+   "earn_td": 38
+  },
+  {
+   "ticker": "AA",
+   "name": "",
+   "side": "Short",
+   "tier": "Ready",
+   "setup": "Pullback to resistance",
+   "sector": "Materials",
+   "close": 35.73,
+   "trigger": 34.87,
+   "stop": 36.98,
+   "dist": 2.5,
+   "risk": 6.1,
+   "earn": "01-21",
+   "missing": "",
+   "why": "Stage 4, bounced to the falling 21EMA, RS 4, Materials Sector rank 8, U/D volume ratio 0.86",
+   "fund": "Revenue YoY +24%, +31%, -5.2% | Net income YoY +108%, +148%, -22% | Flags: none (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 4.0,
+   "npass": 8,
+   "nck": 8,
+   "fails": [],
+   "earn_td": 28
+  },
+  {
+   "ticker": "KTOS",
+   "name": "",
+   "side": "Short",
+   "tier": "Ready",
+   "setup": "Pullback to resistance",
+   "sector": "Industrials",
+   "close": 32.41,
+   "trigger": 31.5,
+   "stop": 33.54,
+   "dist": 2.9,
+   "risk": 6.5,
+   "earn": "02-23",
+   "missing": "",
+   "why": "Stage 4, bounced to the falling 21EMA, RS 3, Industrials Sector rank 4, U/D volume ratio 0.68",
+   "fund": "Revenue YoY +36%, +31%, +23% | Net income YoY turned to a loss, +52%, +164% | Flags: Loss in the latest quarter; Negative free cash flow; Share count YoY +9% (Quarter ended 2026-09-27)",
+   "live": false,
+   "rs": 3.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 51
+  },
+  {
+   "ticker": "GLPI",
+   "name": "",
+   "side": "Short",
+   "tier": "Ready",
+   "setup": "Pullback to resistance",
+   "sector": "Real Estate",
+   "close": 36.93,
+   "trigger": 36.11,
+   "stop": 37.76,
+   "dist": 2.3,
+   "risk": 4.6,
+   "earn": "—",
+   "missing": "",
+   "why": "Stage 4, bounced to the falling 21EMA, RS 21, Real Estate Sector rank 2, U/D volume ratio 0.88",
+   "fund": "Revenue YoY +9.5%, +9.0%, +6.3% | Net income YoY -14%, +51%, +40% | Flags: none (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 21.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": null
+  }
+ ],
+ "bgrade": [
+  {
+   "ticker": "MCK",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Health Care",
+   "close": 1071.0,
+   "trigger": 1096.18,
+   "stop": 1059.01,
+   "dist": -2.3,
+   "risk": 3.4,
+   "earn": "—",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 92, Health Care Sector rank 7, U/D volume ratio 1.62",
+   "fund": "Revenue YoY +7.6%, +7.7%, +6.0% | Net income YoY +9.7%, -22%, +33% | Flags: none (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 92.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Volume"
+   ],
+   "earn_td": null
+  },
+  {
+   "ticker": "ABBV",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Health Care",
+   "close": 290.78,
+   "trigger": 295.5,
+   "stop": 285.83,
+   "dist": -1.6,
+   "risk": 3.3,
+   "earn": "—",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 90, Health Care Sector rank 7, U/D volume ratio 1.36",
+   "fund": "Revenue YoY +10%, +10%, +12% | Net income YoY +2168%, +285%, -46% | Flags: none (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 90.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Volume"
+   ],
+   "earn_td": null
+  },
+  {
+   "ticker": "CXT",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Technology",
+   "close": 56.64,
+   "trigger": 57.32,
+   "stop": 54.12,
+   "dist": -1.2,
+   "risk": 5.6,
+   "earn": "—",
+   "missing": "Ready slots full (5 names), ranked lower",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 85, Technology Sector rank 10, U/D volume ratio 1.40",
+   "fund": "Revenue YoY +12%, +22%, +17% | Net income YoY -24%, +42%, -71% | Flags: Gross margin down YoY (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 85.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Volume"
+   ],
+   "earn_td": null
+  },
+  {
+   "ticker": "ZBH",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Health Care",
+   "close": 106.69,
+   "trigger": 108.32,
+   "stop": 103.65,
+   "dist": -1.5,
+   "risk": 4.3,
+   "earn": "—",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 84, Health Care Sector rank 7, U/D volume ratio 1.08",
+   "fund": "Revenue YoY +3.1%, +4.8%, +9.3% | Net income YoY -17%, +30%, +31% | Flags: Revenue growth slowed two quarters in a row (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 84.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Money flow"
+   ],
+   "earn_td": null
+  },
+  {
+   "ticker": "MRSH",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Financials",
+   "close": 210.65,
+   "trigger": 217.37,
+   "stop": 205.48,
+   "dist": -3.1,
+   "risk": 5.5,
+   "earn": "—",
+   "missing": "Ready slots full (5 names), ranked lower",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 92, U/D volume ratio 1.68",
+   "fund": "Revenue YoY +8.1%, +6.2%, +7.6% | Net income YoY +8.2%, +4.5%, -17% | Flags: none (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 92.0,
+   "npass": 5,
+   "nck": 8,
+   "fails": [
+    "Contraction",
+    "Volume"
+   ],
+   "earn_td": null
+  },
+  {
+   "ticker": "EXLS",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Tightening+Pullback",
+   "sector": "Industrials",
+   "close": 44.25,
+   "trigger": 46.99,
+   "stop": 43.44,
+   "dist": -5.8,
+   "risk": 7.6,
+   "earn": "02-23",
+   "missing": "Distance to trigger 5.7%",
+   "why": "10-day range narrowed to 7.4% (percentile 17 in the last 6 months), volume dry-up 0.79; Pulled back to 21EMA; volume below average for the last 3 days; RS 94, Industrials Sector rank 4, U/D volume ratio 1.36",
+   "fund": "Revenue YoY +20%, +16%, +14% | Net income YoY +18%, -2.3%, +0.8% | Flags: none (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 94.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Distance"
+   ],
+   "earn_td": 51
+  },
+  {
+   "ticker": "FCN",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Relative strength",
+   "sector": "Industrials",
+   "close": 212.06,
+   "trigger": 217.94,
+   "stop": 209.65,
+   "dist": -2.7,
+   "risk": 3.8,
+   "earn": "02-25",
+   "missing": "Only on the relative-strength list; no contraction or breakout pattern yet",
+   "why": "Since the index top +54.1%; RS line at a new high; RS 98, Industrials Sector rank 4, U/D volume ratio 1.56",
+   "fund": "Revenue YoY +5.9%, +5.3%, +9.5% | Net income YoY -23%, -19%, -6.8% | Flags: none (Quarter ended 2026-09-30)",
+   "live": false,
+   "rs": 98.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Volume"
+   ],
+   "earn_td": 53
+  },
+  {
+   "ticker": "EXPO",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Relative strength",
+   "sector": "Industrials",
+   "close": 93.28,
+   "trigger": 95.23,
+   "stop": 92.07,
+   "dist": -2.0,
+   "risk": 3.3,
+   "earn": "02-04",
+   "missing": "Only on the relative-strength list; no contraction or breakout pattern yet",
+   "why": "Since the index top +34.8%; RS line at a new high; RS 98, Industrials Sector rank 4, U/D volume ratio 2.58",
+   "fund": "Revenue YoY +18%, +21%, +14% | Net income YoY +10%, +11%, +11% | Flags: none (Quarter ended 2026-10-02)",
+   "live": false,
+   "rs": 98.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Volume"
+   ],
+   "earn_td": 38
+  },
+  {
+   "ticker": "USFD",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Relative strength",
+   "sector": "Consumer Staples",
+   "close": 112.81,
+   "trigger": 115.95,
+   "stop": 112.08,
+   "dist": -2.7,
+   "risk": 3.3,
+   "earn": "—",
+   "missing": "Only on the relative-strength list; no contraction or breakout pattern yet",
+   "why": "Since the index top +16.9%; RS line at a new high; RS 95, Consumer Staples Sector rank 3, U/D volume ratio 1.45",
+   "fund": "Revenue YoY +2.1%, +4.5%, +2.8% | Net income YoY +42%, +23%, +0.9% | Flags: none (Quarter ended 2026-09-26)",
+   "live": false,
+   "rs": 95.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Volume"
+   ],
+   "earn_td": null
+  },
+  {
+   "ticker": "PFGC",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Relative strength",
+   "sector": "Consumer Staples",
+   "close": 113.17,
+   "trigger": 115.29,
+   "stop": 111.46,
+   "dist": -1.8,
+   "risk": 3.3,
+   "earn": "—",
+   "missing": "Only on the relative-strength list; no contraction or breakout pattern yet",
+   "why": "Since the index top +20.7%; RS line at a new high; RS 92, Consumer Staples Sector rank 3, U/D volume ratio 1.29",
+   "fund": "Revenue YoY +5.5%, +6.4%, +6.4% | Net income YoY +38%, +23%, -28% | Flags: none (Quarter ended 2026-09-26)",
+   "live": false,
+   "rs": 92.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Contraction"
+   ],
+   "earn_td": null
+  }
+ ],
+ "timeline": [
+  {
+   "et": "08:47",
+   "hk": "21:47",
+   "next": false,
+   "what": "Automated Pre-Market Refresh (Gap & Level Recalculation)",
+   "kind": "System",
+   "code": "me"
+  },
+  {
+   "et": "09:30",
+   "hk": "22:30",
+   "next": false,
+   "what": "US open",
+   "kind": "Market",
+   "code": "mkt"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "First 30 minutes complete (opening scenario check)",
+   "kind": "Market",
+   "code": "mkt"
+  },
+  {
+   "et": "16:00",
+   "hk": "05:00",
+   "next": true,
+   "what": "US close",
+   "kind": "Market",
+   "code": "mkt"
+  },
+  {
+   "et": "16:05",
+   "hk": "05:05",
+   "next": true,
+   "what": "ORCL reports (after close; Large cap)",
+   "kind": "Earnings",
+   "code": "earn"
+  }
+ ],
+ "sectors": [
+  {
+   "code": "XLC",
+   "name": "Communication",
+   "r21": 2.2,
+   "r63": -3.2,
+   "ex21": 9.4,
+   "pct50": 78.0
+  },
+  {
+   "code": "XLRE",
+   "name": "Real Estate",
+   "r21": -2.3,
+   "r63": 1.9,
+   "ex21": 4.9,
+   "pct50": 59.0
+  },
+  {
+   "code": "XLP",
+   "name": "Consumer Staples",
+   "r21": -2.4,
+   "r63": 6.5,
+   "ex21": 4.8,
+   "pct50": 58.0
+  },
+  {
+   "code": "XLI",
+   "name": "Industrials",
+   "r21": -4.4,
+   "r63": -3.5,
+   "ex21": 2.8,
+   "pct50": 54.0
+  },
+  {
+   "code": "XLU",
+   "name": "Utilities",
+   "r21": -4.6,
+   "r63": 0.7,
+   "ex21": 2.6,
+   "pct50": 30.0
+  },
+  {
+   "code": "XLY",
+   "name": "Consumer Discretionary",
+   "r21": -4.7,
+   "r63": 2.4,
+   "ex21": 2.4,
+   "pct50": 48.0
+  },
+  {
+   "code": "XLV",
+   "name": "Health Care",
+   "r21": -5.0,
+   "r63": 7.4,
+   "ex21": 2.2,
+   "pct50": 49.0
+  },
+  {
+   "code": "XLB",
+   "name": "Materials",
+   "r21": -6.0,
+   "r63": -0.8,
+   "ex21": 1.2,
+   "pct50": 34.0
+  },
+  {
+   "code": "XLE",
+   "name": "Energy",
+   "r21": -7.2,
+   "r63": -8.3,
+   "ex21": -0.0,
+   "pct50": 3.0
+  },
+  {
+   "code": "XLK",
+   "name": "Technology",
+   "r21": -10.5,
+   "r63": -15.2,
+   "ex21": -3.3,
+   "pct50": 25.0
+  }
+ ],
+ "open_utc": "2026-12-14T14:30:00Z",
+ "open_hk": "22:30",
+ "trig": [
+  {
+   "dir": "up",
+   "what": "Close back above 21EMA 656.85",
+   "dist": 2.2,
+   "mean": "Price condition for the pilot gate (also needs score ≥ 40, now 30)"
+  },
+  {
+   "dir": "up",
+   "what": "Close back above 200-day MA 686.11",
+   "dist": 6.8,
+   "mean": "long-term divide; until it is regained, treat bounces as hitting resistance"
+  },
+  {
+   "dir": "up",
+   "what": "Close back above 50-day MA 688.70",
+   "dist": 7.2,
+   "mean": "Price condition for the long gate (also needs Regime A or B)"
+  },
+  {
+   "dir": "up",
+   "what": "FTD: from rally day 4, a one-day gain ≥ 1.25% on higher volume than the prior day",
+   "dist": null,
+   "mean": "Pilot gate opens (25% of standard risk); Next session is day 1 5-day"
+  },
+  {
+   "dir": "down",
+   "what": "Break below the correction low 606.23",
+   "dist": -5.7,
+   "mean": "Rally attempt void, count restarts"
+  }
+ ],
+ "short_watch_only": true,
+ "avoid": [
+  {
+   "src": "bt",
+   "text": "Short setups: watch only. In the backtest they averaged −0.17R to −0.54R per trade, and did no better when the short gate was open."
+  },
+  {
+   "src": "bt",
+   "text": "Breakout success rate only 37%: don’t chase the next open after a new-high breakout. In the backtest that entry averaged −0.13R to −0.29R per trade."
+  }
+ ],
+ "evidence_src": "the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way)",
+ "ledger": {
+  "top": {
+   "n": 43,
+   "pending": 9,
+   "triggered": 23,
+   "open": 16,
+   "trigger_rate": 0.6764705882352942,
+   "hit2r_rate": 0.14285714285714285,
+   "avg_r": -1.1940000000000002,
+   "closed": 7
+  },
+  "top_gate_open": {
+   "n": 20,
+   "pending": 0,
+   "triggered": 13,
+   "open": 11,
+   "trigger_rate": 0.65,
+   "hit2r_rate": 0.0,
+   "avg_r": -1.009,
+   "closed": 2
+  },
+  "top_gate_closed": {
+   "n": 23,
+   "pending": 9,
+   "triggered": 10,
+   "open": 5,
+   "trigger_rate": 0.7142857142857143,
+   "hit2r_rate": 0.2,
+   "avg_r": -1.268,
+   "closed": 5
+  },
+  "other": {
+   "n": 421,
+   "pending": 75,
+   "triggered": 155,
+   "open": 79,
+   "trigger_rate": 0.4479768786127168,
+   "hit2r_rate": 0.17105263157894737,
+   "avg_r": -1.0641447368421053,
+   "closed": 76
+  },
+  "min_sample": 10
+ },
+ "last_session": {
+  "date": "2026-12-11",
+  "triggered": [
+   "EXE (short)",
+   "PFGC",
+   "WMG"
+  ],
+  "target": [],
+  "invalidated": [
+   "ADP",
+   "BKNG (short)",
+   "FDS",
+   "LVS (short)",
+   "MANH",
+   "NFLX (short)",
+   "ROP"
+  ],
+  "expired": [
+   "EHC"
+  ]
+ }
+}

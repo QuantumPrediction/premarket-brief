@@ -1,0 +1,137 @@
+盘前简报 2026-12-14（数据截至 2026-12-11 收盘，执行 12-14 04:04 ET）
+Regime E 空头｜空头闸门开，中间位置｜分数 30（昨 23，5 日前 40）｜调整中，反弹尝试第 14 日
+【结论】模型市况框架（E 级）：规则示范敞口上限为零，所有形态只列作观察，仅供研究参考。
+【一、模型市况框架】Regime E 空头｜空头闸门开，中间位置｜规则示范新仓上限：多头 0 单位（多头与试仓闸门都未开）、空头 0 单位（做空形态只列作观察（回测每笔平均蚀钱））｜示范每单位风险 多头 $188、空头 $375｜未平仓风险 0.00%／上限 1%｜多仓市值 0%／上限 10%
+【二、符合规则的技术形态】股票池 918 只 → 做多候选 75 只 → 预备 5、B 级 10、观察 58、剔除 2（距离太远 32、未有形态 22、清单太弱 4、疑似收购锁价 2）
+  做多预备：WMG（VCP＋抗跌强势，清单 8/8）｜CART（收窄，清单 8/8）｜EHC（回调，清单 7/8，不通过：板块）｜MA（回调，清单 6/7，不通过：成交）｜HAE（VCP＋抗跌强势，清单 6/8，不通过：板块、资金）
+  做多 B 级：MCK（回调；尚欠：同板块已有 2 只（医疗））｜ABBV（回调；尚欠：同板块已有 2 只（医疗））｜CXT（回调；尚欠：预备名额已满（5 只），排序在后）｜ZBH（回调；尚欠：同板块已有 2 只（医疗））｜MRSH（回调；尚欠：预备名额已满（5 只），排序在后）｜EXLS（收窄＋回调；尚欠：距触发价还有 5.7%）｜FCN（抗跌强势；尚欠：只在抗跌强势名单，未有收缩或突破形态）｜EXPO（抗跌强势；尚欠：只在抗跌强势名单，未有收缩或突破形态）｜USFD（抗跌强势；尚欠：只在抗跌强势名单，未有收缩或突破形态）｜PFGC（抗跌强势；尚欠：只在抗跌强势名单，未有收缩或突破形态）
+  做空观察：AA（清单 8/8）｜KTOS（清单 7/8，不通过：板块）｜GLPI（清单 7/8，不通过：板块）｜B 级：NVT（尚欠：预备名额已满（3 只），排序在后）｜BKNG（尚欠：预备名额已满（3 只），排序在后）｜AEIS（尚欠：现价高于触发价 4.2%，未到位）｜MKSI（尚欠：现价高于触发价 4.2%，未到位）｜NLY（尚欠：现价高于触发价 4.2%，未到位）
+  分散：预备和持仓合共 5 只，分布在 4 个板块：医疗 2 只（EHC、HAE）；通讯 1 只（WMG）；必需消费 1 只（CART）；金融 1 只（MA）。
+  分散：名单和持仓之间没有相关系数高于 0.75 的组合。
+  与上一份名单（12-10）比较：新入选 WMG、CART、EHC、HAE；留在名单 MA；跌出 ADP（现在是观察：距触发价还有 3.9%；B 级名额已满）、EW（现在是观察：只在抗跌强势名单，未有收缩或突破形态；B 级名额已满）、MCK（现在是B：同板块已有 2 只（医疗））
+  跟进：NFLX（12-10 列出，做空 A 级，触发位 58.73，失效位 61.57）未触发，12-11 先穿形态失效位，计划作废
+  跟进：MCK（12-10 列出，做多预备，触发位 1096.17，失效位 1059.01）未触发，现价距触发价 -2.3%
+  跟进：MA（12-10 列出，做多预备，触发位 682.84，失效位 653.87）未触发，现价距触发价 -3.2%
+  跟进：EW（12-10 列出，做多预备，触发位 108.37，失效位 104.36）未触发，现价距触发价 -2.3%
+  跟进：BKNG（12-10 列出，做空 A 级，触发位 148.70，失效位 157.50）未触发，12-11 先穿形态失效位，计划作废
+  跟进：ADP（12-10 列出，做多预备，触发位 324.17，失效位 313.63）未触发，12-11 先穿形态失效位，计划作废
+  跟进：PFGC（12-09 列出，做多预备，触发位 113.55，失效位 107.75）12-11 触发，持有第 1 日，-0.1R
+  跟进：MANH（12-09 列出，做多预备，触发位 264.26，失效位 244.52）未触发，12-11 先穿形态失效位，计划作废
+  跟进：LVS（12-09 列出，做空 A 级，触发位 36.27，失效位 37.79）未触发，12-11 先穿形态失效位，计划作废
+  跟进：EXE（12-09 列出，做空 A 级，触发位 83.15，失效位 86.46）12-11 触发，持有第 1 日，+0.5R
+  跟进：F（12-08 列出，做空 A 级，触发位 11.53，失效位 12.28）12-09 触发，持有第 3 日，-0.2R
+  跟进：EXPO（12-08 列出，做多预备，触发位 95.23，失效位 89.34）未触发，现价距触发价 -2.0%
+  成绩（9 个名单日）：做多首选（A 级或预备） 27 个，已触发 19 个，其中失效 8 个，平均 -0.52R
+  成绩（9 个名单日）：做多 B 级 73 个，已触发 54 个，其中失效 26 个，平均 -0.55R
+  成绩（9 个名单日）：做多全部候选（对照） 370 个，已触发 211 个，其中失效 116 个，平均 -0.56R
+  成绩（9 个名单日）：做空首选 15 个，已触发 7 个，其中失效 0 个，平均 +0.32R
+  成绩（9 个名单日）：做空全部候选（对照） 173 个，已触发 55 个，其中失效 5 个，平均 +0.27R
+【三、每只怎样做】
+  WMG｜已升穿，触发位 33.38｜规则追价上限 35.02｜失效位 31.61（6.2%，形态低位）｜89 股（仓位 3.0%）｜2R 37.91｜3R 40.01｜财报 02-04
+  CART｜触发位 57.75｜规则追价上限 60.57｜失效位 55.33（4.2%，10 日低位）｜77 股（仓位 4.4%）｜2R 62.58｜3R 64.99｜财报 02-04
+  EHC｜触发位 136.19｜规则追价上限 142.85｜失效位 130.89（3.9%，3 日低位）｜35 股（仓位 4.8%）｜2R 146.77｜3R 152.07｜财报 —
+  MA｜触发位 682.22｜规则追价上限 715.62｜失效位 653.28（4.2%，3 日低位）｜6 股（仓位 4.1%）｜2R 740.11｜3R 769.05｜财报 —
+  HAE｜触发位 129.49｜规则追价上限 135.83｜失效位 121.76（6.0%，形态低位）｜24 股（仓位 3.1%）｜2R 144.95｜3R 152.68｜财报 02-04
+  做空 AA｜跌穿 34.87｜规则追空下限 33.82｜失效位 36.98（6.1%）｜176 股｜2R 30.63｜3R 28.51｜回补天数 3.4｜财报 01-21
+  做空 KTOS｜跌穿 31.50｜规则追空下限 30.55｜失效位 33.54（6.5%）｜183 股｜2R 27.42｜3R 25.38｜回补天数 2.2｜财报 02-23
+  做空 GLPI｜跌穿 36.11｜规则追空下限 35.03｜失效位 37.76（4.5%）｜228 股｜2R 32.83｜3R 31.19｜回补天数 4.2｜财报 —
+【基本面（公司报表数据，只列事实）】
+  WMG｜营收按年 +7.1%、+10%、+17%｜净利按年 +63%、转盈、+408%｜留意：营收增长连续两季放缓（季度截至 2026-09-30）
+  CART｜营收按年 +17%、+14%、+14%｜净利按年 +2.1%、-4.3%、+36%｜留意：没有（季度截至 2026-09-30）
+  EHC｜营收按年 +8.9%、+9.6%、+9.0%｜净利按年 +18%、+8.3%、+28%｜留意：没有（季度截至 2026-09-30）
+  MA｜营收按年 +14%、+14%、+16%｜净利按年 +18%、+19%、+18%｜留意：营收增长连续两季放缓（季度截至 2026-09-30）
+  HAE｜营收按年 +9.3%、+5.6%、+4.8%｜净利按年 +20%、-3.0%、转亏｜留意：没有（季度截至 2026-09-26）
+  AA｜营收按年 +24%、+31%、-5.2%｜净利按年 +108%、+148%、-22%｜留意：没有（季度截至 2026-09-30）
+  KTOS｜营收按年 +36%、+31%、+23%｜净利按年 转亏、+52%、+164%｜留意：最新季亏损；自由现金流为负；股数按年 +9%（季度截至 2026-09-27）
+  GLPI｜营收按年 +9.5%、+9.0%、+6.3%｜净利按年 -14%、+51%、+40%｜留意：没有（季度截至 2026-09-30）
+【近 10 日回顾】新到旧；同一日跑了几次只列最后一次
+  12-14（一）｜分数 30｜Regime E｜闸门 空头开｜预备：WMG、CART、EHC、MA、HAE｜新入选 WMG、CART、EHC、HAE｜跌出 ADP、EW、MCK｜当日跑了 2 次（今次）
+  12-11（五）｜分数 25｜Regime E｜闸门 空头开｜预备：MA、ADP、EW、MCK｜新入选 MA、ADP、EW、MCK｜跌出 WMG、CART、PFGC、EXPO、MANH
+  12-10（四）｜分数 38｜Regime D｜闸门 空头开｜预备：WMG、CART、PFGC、EXPO、MANH｜新入选 PFGC、MANH｜跌出 ROP、SIGI
+  12-09（三）｜分数 34｜Regime D｜闸门 空头开｜预备：EXPO、WMG、CART、ROP、SIGI｜新入选 EXPO、CART｜跌出 ALLE、EHC
+  12-08（二）｜分数 35｜Regime D｜闸门 空头开｜预备：ALLE、WMG、ROP、EHC、SIGI｜新入选 WMG、ROP、SIGI｜跌出 EXPO、FDS、DOCU
+  12-07（一）｜分数 40｜Regime D｜闸门 空头开｜预备：ALLE、EXPO、EHC、FDS、DOCU｜新入选 EXPO、EHC、FDS、DOCU｜跌出 USFD、PCTY、EXEL、HLT
+  12-04（五）｜分数 48｜Regime C｜闸门 试仓开｜A 级：USFD、ALLE、PCTY、EXEL、HLT｜新入选 EXEL、HLT｜跌出 RYAN、SIGI
+  12-03（四）｜分数 49｜Regime C｜闸门 试仓开｜A 级：USFD、RYAN、SIGI、ALLE、PCTY
+  12-02（三）｜分数 47｜Regime C｜没有执行纪录（分数按今日数据回算）
+  12-01（二）｜分数 44｜Regime D｜没有执行纪录（分数按今日数据回算）
+【模拟参数摘要（仅供参考，非交易指令）】简报日 2026-12-14；规则示范上限：多头 0 单位；系统开盘前更新（盘前价格重算）会按盘前价重新判断每组参数
+  多头闸门未开：以下多头参数只作试算，规则上不适用
+  后备　｜WMG｜开盘后判定：首 30 分钟站在 pivot 33.35 之上，限价买入，价格不高于 35.01，数量 54；成交后设卖出止损单，止损价 31.61
+  后备　｜CART｜买入｜止损限价单｜触发价 57.75｜价格 57.92｜数量 71｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 55.33，子单期限 撤单前有效
+  后备　｜EHC｜买入｜止损限价单｜触发价 136.19｜价格 136.82｜数量 31｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 130.89，子单期限 撤单前有效
+  后备　｜MA｜买入｜止损限价单｜触发价 682.23｜价格 684.79｜数量 5｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 653.27，子单期限 撤单前有效
+  后备　｜HAE｜买入｜止损限价单｜触发价 129.49｜价格 130.15｜数量 22｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 121.75，子单期限 撤单前有效
+  后备　｜AA｜卖出（做空）｜止损限价单｜触发价 34.86｜价格 34.58｜数量 154｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 36.99，子单期限 撤单前有效｜做空要融资账户，并确认有券可借
+  后备　｜KTOS｜卖出（做空）｜止损限价单｜触发价 31.49｜价格 31.18｜数量 158｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 33.54，子单期限 撤单前有效｜做空要融资账户，并确认有券可借
+  后备　｜GLPI｜卖出（做空）｜止损限价单｜触发价 36.11｜价格 35.95｜数量 206｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 37.76，子单期限 撤单前有效｜做空要融资账户，并确认有券可借
+【今晚时间表】香港时间（美东）；美股开盘是香港时间 22:30
+  21:47（08:47）系统开盘前更新（盘前价格重算）
+  22:30（09:30）美股开盘
+  23:00（10:00）开盘首 30 分钟完结（开盘情景判定）
+  05:00（翌日）（16:00）美股收盘
+  05:05（翌日）（16:05）ORCL 公布业绩（收盘后；大型股）
+闸门：多头 关，试仓 关，空头 开，超卖 否；空头时机：中间位置：规则要求反弹到阻力才有新空头形态
+支柱：趋势 17（5 日 +0），宽度 27（5 日 -55），风险偏好 38（5 日 +12），波动率 50（5 日 +0），利率与信贷 33（5 日 +17）
+QQQ 640.57；21EMA 656.85；50 日线 688.70；200 日线 686.11；前一日高低 645.28/631.68；20 日低 606.23；52 周高 762.86（-16.0%）；ATR 18.23；派发日 6
+调整低位 606.23（11-20，距之前高位 -20.5%）；数据日是反弹第 14 日，未有 FTD。
+开盘参考：参考价 642.65（QQQ 盘前价（12-14 04:05 ET）），缺口 +0.33%，相当于 +0.11 ATR。
+宽度：>50 日线 40%，>200 日线 45%，>20 日线 29%（5 日前 62%）；新高 4 / 新低 40；突破成功率 37%（70 个）
+波动与利率：VIX 23.2；VXN 31.0；VIX/VIX3M 0.96；10 年期 4.88%；短端利率（13 周国库券）三个月 +31bp，市场正在消化加息。
+自收盘以来：Nasdaq 100 期货 +0.44%；S&P 500 期货 +0.60%；Russell 2000 期货 +1.46%；VIX -3.18%；10 年期收益率 —；美元指数 +0.17%；原油 +1.14%；黄金 -0.77%；Bitcoin +0.74%
+板块 1 个月：XLC +2.2%，XLRE -2.3%，XLP -2.4%，XLI -4.4%，XLU -4.6%，XLY -4.7%，XLV -5.0%，XLB -6.0%，XLE -7.2%，XLK -10.5%
+最强行业组别：Research & Consulting Services；Data Processing & Outsourced Services；Diversified Support Services；Movies & Entertainment；Health Care Distributors｜最弱：Semiconductor Materials & Equipment；Agricultural Products & Services；Regional Banks；Oil & Gas Equipment & Services；Diversified Banks
+龙头：NVDA(S4,RS3)，MU(S3,RS44)，AMD(S3,RS40)，AAPL(S3,RS73)，SPCX(S—,RS58)，TSLA(S3,RS25)，MSFT(S3,RS35)，META(S2,RS81)，SNDK(S4,RS16)，AMZN(S3,RS61)，GOOGL(S4,RS11)，AVGO(S1,RS55)，INTC(S4,RS22)，MRVL(S4,RS29)，ORCL(S4,RS2)，PLTR(S3,RS82)，LLY(S2,RS91)，LITE(S4,RS19)，NBIS(S4,RS3)，CRWV(S4,RS2)
+做多观察｜VCP: HAE, WMG, MOH｜High Tight Flag: APP｜收窄: A, PTC, EXLS, MTD, CART, TYL, PAG｜新高突破: 无｜抗跌强势: BIIB, FCN, REGN, EXPO, LIVN, HAE, CHH, LH, ABNB, AMGN, ELAN, AHR｜回调: AMGN, DOCU, PCTY, PVH, MRNA, A, ELF, MSI｜向上缺口: 无
+做空与回避｜回抽阻力: KTOS, AA, FN, AEIS, NFLX, LEA, LVS, NLY｜新跌破: MSTR, MUR, HUBS, CYTK, WAL, MTDR, HAL, CEG｜堕落龙头: DELL, HPE, MU, PBF, DINO, AMD, ILMN, NTAP, MPC, VLO, HALO｜向下缺口: GME, RH, PR, FANG
+昨日回顾：指数：Nasdaq 100 +1.3%，S&P 500 +0.3%，道指 -0.3%，Russell 2000 -0.3%，S&P 500 等权 -0.2%，半导体 +3.3%。 板块：最强 通讯 +1.3%、科技 +1.2%、非必需消费 +0.8%；最弱 能源 -4.8%、公用 -2.5%、必需消费 -0.7%。 宽度：上升 477 只，下跌 437 只；52 周新高 4，新低 40；Stage 2 股票占 26%（5 日前 35%，20 日前 34%）。 龙头：升幅最大 AVGO +8.7%、MU +6.6%、META +5.9%；跌幅最大 CRWV -7.2%、NBIS -6.6%、GOOGL -1.2%。
+财报反应：COST -1.6%（胜预期但跌：弱）；RH -22.6%（逊预期，跌）
+12-14 财报：ORCL（收盘后）
+重点数据：这两日没有列出重点数据。
+日历因素：无
+财报风险（3 日内）：无
+标题：Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus / Nasdaq-100 Is Still Up 455% From 2015 Peak – This Tech Analyst Says AI Bears Risk Missing Another Rally / Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach / Japanese Shipping Companies Set to Benefit From High Energy Carrier Rates / Tom Lee Reveals 7 Picks For 2027 — Sees An AI ‘Demand Shock Ahead’ Amid CoreWeave And Oracle Funding Concerns / Asian Equities Rise as Tech Stocks Rebound / Nvidia: Evercore cuts price target on rising neocloud financing risks / NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing
+今日剧本：做多：多头与试仓闸门均关闭，做多形态只列作观察；“抗跌强势”名单通常是下一轮的领先股。 / 做空：中间位置：规则要求反弹到阻力才有新空头形态。做空形态只列作观察：Edge Lab 回测（2005–2016 年，约 3,600 只美股，每边扣 0.25% 成本），做空形态每笔平均 −0.17R 至 −0.54R，空头闸门开时也没有改善。 / 反弹尝试：下一个交易日是第 15 日，FTD 窗口已开，留意升幅 ≥ 1.25% 且成交放大的日子。 / 突破成功率只有 37%：突破正在失败，规则暂停突破形态。 / 近 25 日有 6 个派发日，机构仍在卖。 / 有 11 只“堕落龙头”（过去一年升幅仍大，但已跌离高位 25% 以上、失守 50 日线）：旧强势不构成入选理由。 / 开盘：大致平开：条件是首 30 分钟站在开盘区间上半和前一日收盘之上。
+补充数据层（只供参考，不计入分数）：波动结构：VIX 23.2，VIX3M 24.2，比率 0.96（接近持平）；VIX9D 23.3，高于 VIX。市场仍然紧张，但未到恐慌定价；比率回落到 0.95 以下才算回复正常。 QQQ 隐含波动率：到 12-14（3 日）的平价跨式成本 1.6%，盈亏平衡位 630.78 至 651.22。 做空候选中回补天数 5 日以上的：LEA（7.7 日）、DVA（6.3 日），逼空风险高。
+
+===== 消息面（文字版）2026-12-14 =====
+【昨日市场回顾】
+  指数：Nasdaq 100 +1.3%，S&P 500 +0.3%，道指 -0.3%，Russell 2000 -0.3%，S&P 500 等权 -0.2%，半导体 +3.3%。
+  板块：最强 通讯 +1.3%、科技 +1.2%、非必需消费 +0.8%；最弱 能源 -4.8%、公用 -2.5%、必需消费 -0.7%。
+  宽度：上升 477 只，下跌 437 只；52 周新高 4，新低 40；Stage 2 股票占 26%（5 日前 35%，20 日前 34%）。
+  龙头：升幅最大 AVGO +8.7%、MU +6.6%、META +5.9%；跌幅最大 CRWV -7.2%、NBIS -6.6%、GOOGL -1.2%。
+【财报反应】
+  COST  12-10 收盘后｜盈利惊喜 +14.5%｜股价 -1.6%（数据日全日）｜胜预期但跌：弱
+  RH    12-10 收盘后｜盈利惊喜 -124.5%｜股价 -22.6%（数据日全日）｜逊预期，跌
+【12-14 及下一个交易日的财报】
+  ORCL  12-14 收盘后｜Oracle Corporation
+  NDSN  12-15 收盘后｜Nordson Corporation
+【重点经济数据（美东时间）】
+  这两日没有列出重点数据。
+【名单与持仓的财报风险（3 个交易日内）】
+  没有。
+【市场要闻（美东时间）】
+  12-14 04:00 [SPX] Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus
+  12-14 03:09 [SPX] Nasdaq-100 Is Still Up 455% From 2015 Peak – This Tech Analyst Says AI Bears Risk Missing Another Rally（Stocktwits）
+  12-14 02:50 [MU] Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach（Stocktwits）
+  12-14 02:08 [IXIC] Japanese Shipping Companies Set to Benefit From High Energy Carrier Rates（The Wall Street Journal）
+  12-14 01:56 [CRWV] Tom Lee Reveals 7 Picks For 2027 — Sees An AI ‘Demand Shock Ahead’ Amid CoreWeave And Oracle Funding Concerns（Stocktwits）
+  12-14 01:56 [MU] Asian Equities Rise as Tech Stocks Rebound（The Wall Street Journal）
+  12-14 01:06 [CRWV] Nvidia: Evercore cuts price target on rising neocloud financing risks（Investing.com）
+  12-14 00:40 [CRWV] NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing（Stocktwits）
+  12-13 23:43 [MU] Asia stocks rally into rate decisions, Nvidia test（Reuters）
+  12-13 23:33 [IXIC] No AI Disruption: This Moat Stock Is Up 23% During the Nasdaq Correction（Motley Fool）
+  12-13 23:25 [SPX] This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up（Stocktwits）
+  12-13 23:23 [MU] Caris Life Sciences And 2 Other AI Stocks To Watch（Simply Wall St.）
+  12-13 23:15 [CRWV] CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?（TIKR）
+  12-13 23:08 [IXIC] Asia stocks rise as chipmakers rebound; AI concerns remain（Investing.com）
+  12-13 23:05 [SPX] Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.（Investor's Business Daily）
+  12-13 22:37 [COST] Costco Stock Faces Reality Check After Worst Week Since May – Here’s What Analysts See Ahead（Stocktwits）
+  12-13 22:24 [SPX] Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus（Stocktwits）
+  12-13 21:57 [MU] Oracle, Micron earnings put AI spending and memory chip demand in focus
+  12-13 21:45 [AVGO] Investors Are Gobbling Up Broadcom (AVGO) Shares Ahead of These Shareholder Initiatives（Insider Monkey）
+  12-13 21:04 [AVGO] TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week（Stocktwits）
+  12-13 21:00 [SPX] Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks（The Wall Street Journal）
+  12-13 17:30 [AVGO] Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.（Motley Fool）
+  12-13 16:35 [CRWV] “No AI Company Is Too Big to Fail,” Says Sen. Adam Schiff. CoreWeave and Oracle Shouldn’t Count on Washington（TIKR）
+  12-13 15:23 [AVGO] If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy（Motley Fool）

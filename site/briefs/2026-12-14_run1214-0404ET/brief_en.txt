@@ -1,0 +1,137 @@
+Pre-market brief 2026-12-14 (data as of 2026-12-11 close, run 12-14 04:04 ET)
+Regime E Downtrend | Short gate open, middle of range | score 30 (prev 23, 5 days ago 40) | In correction; rally attempt day 14 
+[Bottom line] Model market framework (E grade): the rules’ illustrative exposure limit is zero, and every setup is listed for observation only. For research reference only.
+[1. Model market framework] Regime E Downtrend | Short gate open, middle of range | Rule exposure limit: long 0 units (Neither the long gate nor the pilot gate is open), short 0 units (short setups are watch only (they lost money per trade on average in the backtest)) | Illustrative risk per unit: long $188, short $375 | Open risk 0.00% / cap 1% | Long exposure 0% / cap 10%
+[2. Rule-matched setups] Universe 918 names → long candidates 75 names → Ready 5, B grade 10, watch 58, excluded 2 (Too extended 32, No pattern 22, Checklist too weak 4, Possible takeover pin 2)
+  Long ready: WMG (VCP+Relative strength, checklist 8/8) | CART (Tightening, checklist 8/8) | EHC (Pullback, checklist 7/8, fails: Sector) | MA (Pullback, checklist 6/7, fails: Volume) | HAE (VCP+Relative strength, checklist 6/8, fails: Sector, Money flow)
+  Long B grade: MCK (Pullback; still needs: Same sector already has 2 names (Health Care)) | ABBV (Pullback; still needs: Same sector already has 2 names (Health Care)) | CXT (Pullback; still needs: Ready slots full (5 names), ranked lower) | ZBH (Pullback; still needs: Same sector already has 2 names (Health Care)) | MRSH (Pullback; still needs: Ready slots full (5 names), ranked lower) | EXLS (Tightening+Pullback; still needs: Distance to trigger 5.7%) | FCN (Relative strength; still needs: Only on the relative-strength list; no contraction or breakout pattern yet) | EXPO (Relative strength; still needs: Only on the relative-strength list; no contraction or breakout pattern yet) | USFD (Relative strength; still needs: Only on the relative-strength list; no contraction or breakout pattern yet) | PFGC (Relative strength; still needs: Only on the relative-strength list; no contraction or breakout pattern yet)
+  Short watch: AA (Checklist 8/8) | KTOS (Checklist 7/8, fails: Sector) | GLPI (Checklist 7/8, fails: Sector) | B grade: NVT (still needs: Ready slots full (3 names), ranked lower) | BKNG (still needs: Ready slots full (3 names), ranked lower) | AEIS (still needs: Price above trigger 4.2%, not there yet) | MKSI (still needs: Price above trigger 4.2%, not there yet) | NLY (still needs: Price above trigger 4.2%, not there yet)
+  Diversification: Ready with positions, total 5 names, across 4 sectors: Health Care 2 names (EHC, HAE); Communication 1 name (WMG); Consumer Staples 1 name (CART); Financials 1 name (MA).
+  Diversification: No pair among watchlist and positions has a correlation above 0.75.
+  Compared with the previous list (12-10): new WMG, CART, EHC, HAE; stayed MA; dropped ADP (now Watch: Distance to trigger 3.9%; B-grade slots full), EW (now Watch: Only on the relative-strength list; no contraction or breakout pattern yet; B-grade slots full), MCK (now B: Same sector already has 2 names (Health Care))
+  Follow-up: NFLX (12-10 listed, Short A, Trigger 58.73, invalidation 61.57) Not triggered, 12-11 invalidation reached first, plan void
+  Follow-up: MCK (12-10 listed, Long ready, Trigger 1096.17, invalidation 1059.01) Not triggered, price to trigger -2.3%
+  Follow-up: MA (12-10 listed, Long ready, Trigger 682.84, invalidation 653.87) Not triggered, price to trigger -3.2%
+  Follow-up: EW (12-10 listed, Long ready, Trigger 108.37, invalidation 104.36) Not triggered, price to trigger -2.3%
+  Follow-up: BKNG (12-10 listed, Short A, Trigger 148.70, invalidation 157.50) Not triggered, 12-11 invalidation reached first, plan void
+  Follow-up: ADP (12-10 listed, Long ready, Trigger 324.17, invalidation 313.63) Not triggered, 12-11 invalidation reached first, plan void
+  Follow-up: PFGC (12-09 listed, Long ready, Trigger 113.55, invalidation 107.75) 12-11 Triggered, holding day 1, -0.1R
+  Follow-up: MANH (12-09 listed, Long ready, Trigger 264.26, invalidation 244.52) Not triggered, 12-11 invalidation reached first, plan void
+  Follow-up: LVS (12-09 listed, Short A, Trigger 36.27, invalidation 37.79) Not triggered, 12-11 invalidation reached first, plan void
+  Follow-up: EXE (12-09 listed, Short A, Trigger 83.15, invalidation 86.46) 12-11 Triggered, holding day 1, +0.5R
+  Follow-up: F (12-08 listed, Short A, Trigger 11.53, invalidation 12.28) 12-09 Triggered, holding day 3, -0.2R
+  Follow-up: EXPO (12-08 listed, Long ready, Trigger 95.23, invalidation 89.34) Not triggered, price to trigger -2.0%
+  Results (9 list days): Long top picks (A or ready) 27, triggered 19, invalidated 8, average -0.52R
+  Results (9 list days): Long B 73, triggered 54, invalidated 26, average -0.55R
+  Results (9 list days): All long candidates (for comparison) 370, triggered 211, invalidated 116, average -0.56R
+  Results (9 list days): Short top picks 15, triggered 7, invalidated 0, average +0.32R
+  Results (9 list days): All short candidates (for comparison) 173, triggered 55, invalidated 5, average +0.27R
+[3. How to trade each]
+  WMG | already above, Trigger 33.38 | rule chase limit 35.02 | invalidation 31.61 (6.2%, Pattern low) | 89 shares (size 3.0%) | 2R 37.91 | 3R 40.01 | earnings 02-04
+  CART | Trigger 57.75 | rule chase limit 60.57 | invalidation 55.33 (4.2%, 10-day low) | 77 shares (size 4.4%) | 2R 62.58 | 3R 64.99 | earnings 02-04
+  EHC | Trigger 136.19 | rule chase limit 142.85 | invalidation 130.89 (3.9%, 3-day low) | 35 shares (size 4.8%) | 2R 146.77 | 3R 152.07 | earnings —
+  MA | Trigger 682.22 | rule chase limit 715.62 | invalidation 653.28 (4.2%, 3-day low) | 6 shares (size 4.1%) | 2R 740.11 | 3R 769.05 | earnings —
+  HAE | Trigger 129.49 | rule chase limit 135.83 | invalidation 121.76 (6.0%, Pattern low) | 24 shares (size 3.1%) | 2R 144.95 | 3R 152.68 | earnings 02-04
+  Short AA | break below 34.87 | rule short-chase limit 33.82 | invalidation 36.98 (6.1%) | 176 shares | 2R 30.63 | 3R 28.51 | days to cover 3.4 | earnings 01-21
+  Short KTOS | break below 31.50 | rule short-chase limit 30.55 | invalidation 33.54 (6.5%) | 183 shares | 2R 27.42 | 3R 25.38 | days to cover 2.2 | earnings 02-23
+  Short GLPI | break below 36.11 | rule short-chase limit 35.03 | invalidation 37.76 (4.5%) | 228 shares | 2R 32.83 | 3R 31.19 | days to cover 4.2 | earnings —
+[Fundamentals (from company filings; facts only)]
+  WMG | Revenue YoY +7.1%, +10%, +17% | Net income YoY +63%, turned profitable, +408% | Flags: Revenue growth slowed two quarters in a row (Quarter ended 2026-09-30)
+  CART | Revenue YoY +17%, +14%, +14% | Net income YoY +2.1%, -4.3%, +36% | Flags: none (Quarter ended 2026-09-30)
+  EHC | Revenue YoY +8.9%, +9.6%, +9.0% | Net income YoY +18%, +8.3%, +28% | Flags: none (Quarter ended 2026-09-30)
+  MA | Revenue YoY +14%, +14%, +16% | Net income YoY +18%, +19%, +18% | Flags: Revenue growth slowed two quarters in a row (Quarter ended 2026-09-30)
+  HAE | Revenue YoY +9.3%, +5.6%, +4.8% | Net income YoY +20%, -3.0%, turned to a loss | Flags: none (Quarter ended 2026-09-26)
+  AA | Revenue YoY +24%, +31%, -5.2% | Net income YoY +108%, +148%, -22% | Flags: none (Quarter ended 2026-09-30)
+  KTOS | Revenue YoY +36%, +31%, +23% | Net income YoY turned to a loss, +52%, +164% | Flags: Loss in the latest quarter; Negative free cash flow; Share count YoY +9% (Quarter ended 2026-09-27)
+  GLPI | Revenue YoY +9.5%, +9.0%, +6.3% | Net income YoY -14%, +51%, +40% | Flags: none (Quarter ended 2026-09-30)
+[Last 10 days] newest first; for several runs on one day, only the last is listed
+  12-14 (Mon) | score 30 | Regime E | gates Downtrend open | Ready: WMG, CART, EHC, MA, HAE | new WMG, CART, EHC, HAE | dropped ADP, EW, MCK | ran 2 runs (this run)
+  12-11 (Fri) | score 25 | Regime E | gates Downtrend open | Ready: MA, ADP, EW, MCK | new MA, ADP, EW, MCK | dropped WMG, CART, PFGC, EXPO, MANH
+  12-10 (Thu) | score 38 | Regime D | gates Downtrend open | Ready: WMG, CART, PFGC, EXPO, MANH | new PFGC, MANH | dropped ROP, SIGI
+  12-09 (Wed) | score 34 | Regime D | gates Downtrend open | Ready: EXPO, WMG, CART, ROP, SIGI | new EXPO, CART | dropped ALLE, EHC
+  12-08 (Tue) | score 35 | Regime D | gates Downtrend open | Ready: ALLE, WMG, ROP, EHC, SIGI | new WMG, ROP, SIGI | dropped EXPO, FDS, DOCU
+  12-07 (Mon) | score 40 | Regime D | gates Downtrend open | Ready: ALLE, EXPO, EHC, FDS, DOCU | new EXPO, EHC, FDS, DOCU | dropped USFD, PCTY, EXEL, HLT
+  12-04 (Fri) | score 48 | Regime C | gates pilot open | A grade: USFD, ALLE, PCTY, EXEL, HLT | new EXEL, HLT | dropped RYAN, SIGI
+  12-03 (Thu) | score 49 | Regime C | gates pilot open | A grade: USFD, RYAN, SIGI, ALLE, PCTY
+  12-02 (Wed) | score 47 | Regime C | no run record (score recomputed from today’s data)
+  12-01 (Tue) | score 44 | Regime D | no run record (score recomputed from today’s data)
+[Simulated parameter summary (reference only, not a trading instruction)] Brief date 2026-12-14; rule limit: long 0 units; the automated pre-market refresh (gap & level recalculation) re-checks each parameter set against pre-market prices
+  Long gate closed: the long parameters below are illustrative only and do not apply under the rules
+  Backup | WMG | After the open: if it holds above pivot 33.35 for the first 30 minutes, limit buy at no more than 35.01, quantity 54; after the fill, a sell stop at 31.61
+  Backup | CART | Buy | stop-limit order | trigger price 57.75 | price 57.92 | quantity 71 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 55.33; child order good till cancelled
+  Backup | EHC | Buy | stop-limit order | trigger price 136.19 | price 136.82 | quantity 31 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 130.89; child order good till cancelled
+  Backup | MA | Buy | stop-limit order | trigger price 682.23 | price 684.79 | quantity 5 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 653.27; child order good till cancelled
+  Backup | HAE | Buy | stop-limit order | trigger price 129.49 | price 130.15 | quantity 22 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 121.75; child order good till cancelled
+  Backup | AA | Sell (short) | stop-limit order | trigger price 34.86 | price 34.58 | quantity 154 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 36.99; child order good till cancelled | shorting needs a margin account; confirm shares are available to borrow
+  Backup | KTOS | Sell (short) | stop-limit order | trigger price 31.49 | price 31.18 | quantity 158 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 33.54; child order good till cancelled | shorting needs a margin account; confirm shares are available to borrow
+  Backup | GLPI | Sell (short) | stop-limit order | trigger price 36.11 | price 35.95 | quantity 206 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 37.76; child order good till cancelled | shorting needs a margin account; confirm shares are available to borrow
+[Tonight’s timeline] Hong Kong time (ET); the US opens at Hong Kong time 22:30
+  21:47 (08:47) Automated Pre-Market Refresh (Gap & Level Recalculation)
+  22:30 (09:30) US open
+  23:00 (10:00) First 30 minutes complete (opening scenario check)
+  05:00 (next day) (16:00) US close
+  05:05 (next day) (16:05) ORCL reports (after close; Large cap)
+Gates: long closed, pilot closed, short open, oversold no; short timing: Middle of range: new short setups need a bounce to resistance first
+Pillars: Trend 17 (5-day +0), Breadth 27 (5-day -55), Risk appetite 38 (5-day +12), Volatility 50 (5-day +0), Rates and credit 33 (5-day +17)
+QQQ 640.57; 21EMA 656.85; 50-day MA 688.70; 200-day MA 686.11; prior high/low 645.28/631.68; 20-day low 606.23; 52-week high 762.86 (-16.0%); ATR 18.23; distribution days 6
+Correction low 606.23 (11-20, from the prior high -20.5%); Data day is rally day 14; no FTD yet.
+Open reference: Ref. price 642.65 (QQQ Pre-market (12-14 04:05 ET)), gap +0.33%, equal to +0.11 ATR.
+Breadth: >50-day MA 40%, >200-day MA 45%, >20-day MA 29% (5 days ago 62%); new highs 4 / new lows 40; breakout success rate 37% (70)
+Volatility and rates: VIX 23.2; VXN 31.0; VIX/VIX3M 0.96; 10-year 4.88%; Short rates (13-week T-bill), 3 months +31bp; the market is pricing in hikes.
+Since the close: Nasdaq 100 futures +0.44%; S&P 500 futures +0.60%; Russell 2000 futures +1.46%; VIX -3.18%; 10-year yield —; Dollar index +0.17%; Crude oil +1.14%; Gold -0.77%; Bitcoin +0.74%
+Sectors 1 month: XLC +2.2%, XLRE -2.3%, XLP -2.4%, XLI -4.4%, XLU -4.6%, XLY -4.7%, XLV -5.0%, XLB -6.0%, XLE -7.2%, XLK -10.5%
+Strongest industry groups: Research & Consulting Services; Data Processing & Outsourced Services; Diversified Support Services; Movies & Entertainment; Health Care Distributors | weakest: Semiconductor Materials & Equipment; Agricultural Products & Services; Regional Banks; Oil & Gas Equipment & Services; Diversified Banks
+Leaders: NVDA(S4,RS3), MU(S3,RS44), AMD(S3,RS40), AAPL(S3,RS73), SPCX(S—,RS58), TSLA(S3,RS25), MSFT(S3,RS35), META(S2,RS81), SNDK(S4,RS16), AMZN(S3,RS61), GOOGL(S4,RS11), AVGO(S1,RS55), INTC(S4,RS22), MRVL(S4,RS29), ORCL(S4,RS2), PLTR(S3,RS82), LLY(S2,RS91), LITE(S4,RS19), NBIS(S4,RS3), CRWV(S4,RS2)
+Long watch | VCP: HAE, WMG, MOH | High Tight Flag: APP | Tight: A, PTC, EXLS, MTD, CART, TYL, PAG | New-high breakout: none | Relative strength: BIIB, FCN, REGN, EXPO, LIVN, HAE, CHH, LH, ABNB, AMGN, ELAN, AHR | Pullback: AMGN, DOCU, PCTY, PVH, MRNA, A, ELF, MSI | Gap up: none
+Short and avoid | Pullback to resistance: KTOS, AA, FN, AEIS, NFLX, LEA, LVS, NLY | New breakdown: MSTR, MUR, HUBS, CYTK, WAL, MTDR, HAL, CEG | Fallen leaders: DELL, HPE, MU, PBF, DINO, AMD, ILMN, NTAP, MPC, VLO, HALO | Gap down: GME, RH, PR, FANG
+Yesterday’s review: Indexes: Nasdaq 100 +1.3%, S&P 500 +0.3%, Dow -0.3%, Russell 2000 -0.3%, S&P 500 equal-weight -0.2%, Semiconductors +3.3%. Sectors: strongest Communication +1.3%, Technology +1.2%, Consumer Discretionary +0.8%; weakest Energy -4.8%, Utilities -2.5%, Consumer Staples -0.7%. Breadth: advancers 477, decliners 437; 52-week highs 4, lows 40; Stage 2 share 26% (5 days ago 35%, 20 days ago 34%). Leaders: biggest gain AVGO +8.7%, MU +6.6%, META +5.9%; biggest drop CRWV -7.2%, NBIS -6.6%, GOOGL -1.2%.
+Earnings reactions: COST -1.6% (Beat but fell: weak); RH -22.6% (Missed, fell)
+12-14 Earnings: ORCL (after close)
+Key data: No key data are listed for these two days.
+Calendar factors: none
+Earnings risk (within 3 days): none
+Headlines: Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus / Nasdaq-100 Is Still Up 455% From 2015 Peak – This Tech Analyst Says AI Bears Risk Missing Another Rally / Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach / Japanese Shipping Companies Set to Benefit From High Energy Carrier Rates / Tom Lee Reveals 7 Picks For 2027 — Sees An AI ‘Demand Shock Ahead’ Amid CoreWeave And Oracle Funding Concerns / Asian Equities Rise as Tech Stocks Rebound / Nvidia: Evercore cuts price target on rising neocloud financing risks / NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing
+Today’s playbook: Longs: the long and pilot gates are both closed, so long setups are listed for observation only; the “relative strength” list often holds the next leaders. / Shorts: Middle of range: new short setups need a bounce to resistance first. Short setups are watch only: in the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way) they averaged −0.17R to −0.54R per trade, and did no better when the short gate was open. / Rally attempt: next session is day 15; the FTD window is open, watch for a gain ≥ 1.25% on rising volume. / Breakout success rate only 37%: breakouts are failing, so the rules pause breakout setups. / Last 25 sessions: 6 distribution days; institutions are still selling. / There are 11 “fallen leaders” (still up a lot over the year, but more than 25% off the high and below the 50-day MA): past strength is not a reason to list them. / Open: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.
+Extra data layer (reference only, not scored): Volatility structure: VIX 23.2, VIX3M 24.2, ratio 0.96 (near flat); VIX9D 23.3, above VIX. The market is still tense but not priced for panic; the ratio falling back below 0.95 marks a return to normal. QQQ implied move: ATM straddle to 12-14 (3 days) costs 1.6%, breakevens 630.78 to 651.22. Short candidates with 5+ days to cover: LEA (7.7 days), DVA (6.3 days); high squeeze risk.
+
+===== News (text) 2026-12-14 =====
+[Yesterday’s market review]
+  Indexes: Nasdaq 100 +1.3%, S&P 500 +0.3%, Dow -0.3%, Russell 2000 -0.3%, S&P 500 equal-weight -0.2%, Semiconductors +3.3%.
+  Sectors: strongest Communication +1.3%, Technology +1.2%, Consumer Discretionary +0.8%; weakest Energy -4.8%, Utilities -2.5%, Consumer Staples -0.7%.
+  Breadth: advancers 477, decliners 437; 52-week highs 4, lows 40; Stage 2 share 26% (5 days ago 35%, 20 days ago 34%).
+  Leaders: biggest gain AVGO +8.7%, MU +6.6%, META +5.9%; biggest drop CRWV -7.2%, NBIS -6.6%, GOOGL -1.2%.
+[Earnings reactions]
+  COST  12-10 after close | Earnings surprise +14.5% | price -1.6% (all day) | Beat but fell: weak
+  RH    12-10 after close | Earnings surprise -124.5% | price -22.6% (all day) | Missed, fell
+[12-14 and next-session earnings]
+  ORCL  12-14 after close | Oracle Corporation
+  NDSN  12-15 after close | Nordson Corporation
+[Key economic data (ET)]
+  No key data are listed for these two days.
+[Earnings risk for watchlist and positions (within 3 sessions)]
+  none.
+[Market Headlines (ET)]
+  12-14 04:00 [SPX] Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus
+  12-14 03:09 [SPX] Nasdaq-100 Is Still Up 455% From 2015 Peak – This Tech Analyst Says AI Bears Risk Missing Another Rally (Stocktwits)
+  12-14 02:50 [MU] Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach (Stocktwits)
+  12-14 02:08 [IXIC] Japanese Shipping Companies Set to Benefit From High Energy Carrier Rates (The Wall Street Journal)
+  12-14 01:56 [CRWV] Tom Lee Reveals 7 Picks For 2027 — Sees An AI ‘Demand Shock Ahead’ Amid CoreWeave And Oracle Funding Concerns (Stocktwits)
+  12-14 01:56 [MU] Asian Equities Rise as Tech Stocks Rebound (The Wall Street Journal)
+  12-14 01:06 [CRWV] Nvidia: Evercore cuts price target on rising neocloud financing risks (Investing.com)
+  12-14 00:40 [CRWV] NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing (Stocktwits)
+  12-13 23:43 [MU] Asia stocks rally into rate decisions, Nvidia test (Reuters)
+  12-13 23:33 [IXIC] No AI Disruption: This Moat Stock Is Up 23% During the Nasdaq Correction (Motley Fool)
+  12-13 23:25 [SPX] This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up (Stocktwits)
+  12-13 23:23 [MU] Caris Life Sciences And 2 Other AI Stocks To Watch (Simply Wall St.)
+  12-13 23:15 [CRWV] CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy? (TIKR)
+  12-13 23:08 [IXIC] Asia stocks rise as chipmakers rebound; AI concerns remain (Investing.com)
+  12-13 23:05 [SPX] Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead. (Investor's Business Daily)
+  12-13 22:37 [COST] Costco Stock Faces Reality Check After Worst Week Since May – Here’s What Analysts See Ahead (Stocktwits)
+  12-13 22:24 [SPX] Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus (Stocktwits)
+  12-13 21:57 [MU] Oracle, Micron earnings put AI spending and memory chip demand in focus
+  12-13 21:45 [AVGO] Investors Are Gobbling Up Broadcom (AVGO) Shares Ahead of These Shareholder Initiatives (Insider Monkey)
+  12-13 21:04 [AVGO] TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week (Stocktwits)
+  12-13 21:00 [SPX] Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks (The Wall Street Journal)
+  12-13 17:30 [AVGO] Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. (Motley Fool)
+  12-13 16:35 [CRWV] “No AI Company Is Too Big to Fail,” Says Sen. Adam Schiff. CoreWeave and Oracle Shouldn’t Count on Washington (TIKR)
+  12-13 15:23 [AVGO] If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy (Motley Fool)

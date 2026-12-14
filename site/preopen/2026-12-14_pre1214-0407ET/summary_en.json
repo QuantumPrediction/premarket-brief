@@ -1,0 +1,22 @@
+{
+ "stem": "2026-12-14_pre1214-0407ET",
+ "brief_date": "2026-12-14",
+ "run_et": "2026-12-14 04:07",
+ "head": [
+  "Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-14 | ET 04:07 · HK 17:07 | to the open 322 min",
+  "Full brief: 2026-12-14 04:04 ET; Regime E, score 30.2, short open; Model market framework (E grade): the rules’ illustrative exposure limit is zero, and every setup is listed for observation only. For research reference only.",
+  "Market: Nasdaq 100 futures +0.45%; S&P 500 futures +0.53%; Russell 2000 futures +1.31%; VIX 22.80 (-0.76); QQQ Pre-market 642.65 (+0.33%, +0.11 ATR; 04:05 ET)",
+  "Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.",
+  "[Position & order parameter simulator (recalculated at pre-market prices)]",
+  "  WMG | gates closed | Gate closed: observation only",
+  "  CART | gates closed | Gate closed: observation only",
+  "  EHC | gates closed | Gate closed: observation only",
+  "  MA | gates closed | Gate closed: observation only",
+  "  HAE | gates closed | Gate closed: observation only",
+  "  AA | gates closed | Gate closed: observation only",
+  "  KTOS | gates closed | Gate closed: observation only",
+  "  GLPI | gates closed | Gate closed: observation only",
+  "[B-grade alerts] CXT: pre-market 56.85, to trigger 57.32 only 0.2 ATR; ZBH: pre-market 107.70, to trigger 108.32 only 0.2 ATR; NVT: pre-market 110.49, to trigger 108.20 only 0.4 ATR"
+ ],
+ "qqq_premarket": null
+}
