@@ -35,5 +35,8 @@ ARCHIVE_DAYS=365
 # 完整報告另存在 state/site（要另行放在收費服務之後）
 BUILD_MODE=full
 
+# 網站流量統計（Cloudflare Web Analytics，免費）：在 Cloudflare 建立網站後，把 32 位的 token 貼在這裡；留空 = 不加統計
+ANALYTICS_CF_TOKEN=
+
 # 數據源診斷（數據源狀態表、日曆來源）：false = 只印在 Actions 的執行紀錄（預設）；true = 也顯示在簡報內
 SHOW_DEBUG_PANEL=false

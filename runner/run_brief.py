@@ -15,11 +15,13 @@ import shutil
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import (HK, LANGS, ROOT, clean_links, ensure_languages, env, env_bool, env_num, github_wording, now_et, redirect_page,
+from common import (ET, HK, LANGS, ROOT, clean_links, ensure_languages, env, env_bool, env_num, github_wording, now_et, redirect_page,
                     run_script, translate_doc, write)  # noqa: E402
+import evidence as EV  # noqa: E402
 import fundamentals  # noqa: E402
 import ledger  # noqa: E402
 from publication import hk_session, is_session, prior_session, require_plan, wait_for_close  # noqa: E402
+import sessions  # noqa: E402
 
 SCRIPT = "premarket_brief_v6_3.py"
 HIST = "premarket_out"
@@ -31,6 +33,51 @@ def num(x, nd=2):
     except (TypeError, ValueError):
         return None
     return None if math.isnan(x) else round(x, nd)
+
+
+def trading_days_to(mmdd, day):
+    """Weekdays from day to the next date with this month-day ("02-04"); None when there is no date. Holidays are not removed."""
+    if isinstance(day, dt.datetime):
+        day = day.date()
+    try:
+        m, d = (int(x) for x in str(mmdd).split("-")[:2])
+        when = dt.date(day.year, m, d)
+    except (TypeError, ValueError):
+        return None
+    if (when - day).days < -180:                                   # January results seen from December
+        when = when.replace(year=day.year + 1)
+    if when < day:
+        return None
+    return sum(1 for i in range((when - day).days) if (day + dt.timedelta(days=i + 1)).weekday() < 5)
+
+
+def avoid_list(G, picks, bgrade):
+    """What the rules and the backtest say not to do tonight, each line tagged with where it comes from. Only lines that apply today."""
+    out = []
+    if EV.SHORT_WATCH_ONLY and (G.get("SHORT_GATE") or G.get("T6_SA")):
+        out.append({"src": "bt", "text": f"做空形態：只列作觀察。{EV.SHORT}。"})
+    bo = num(G.get("BO_FOLLOW"), 0)
+    if bo is not None and bo < 50:
+        out.append({"src": "bt", "text": f"突破成功率只有 {bo:.0f}%：不追新高突破的翌日開市價。{EV.BREAKOUT}。"})
+    near = [p["ticker"] for p in picks + bgrade if p.get("earn_td") is not None and p["earn_td"] <= EV.EARN_DAYS]
+    if near:
+        out.append({"src": "bt", "text": f"{'、'.join(dict.fromkeys(near))}：{EV.EARN_DAYS} 個交易日內公佈業績，不在業績前入場。{EV.EARNINGS}。"})
+    weak = [p["ticker"] for p in picks if p["side"] == "做多" and p.get("rs") is not None and p["rs"] < EV.RS_MIN]
+    if weak:
+        out.append({"src": "bt", "text": f"{'、'.join(weak)}：RS 低於 {EV.RS_MIN}。{EV.RS}。"})
+    if G.get("EVENT_DAY"):
+        out.append({"src": "rule", "text": "交易時段內有重要經濟數據：規則示範注碼減半。"})
+    return out
+
+
+def last_session(recs, day):
+    """The first-choice names whose follow-up changed on the last trading day (the morning question: what happened overnight)."""
+    top = [r for r in recs if r.get("group") == "top"]
+    def names(key, statuses=None):
+        return sorted({r["ticker"] + ("（空）" if r.get("direction") == "short" else "") for r in top
+                       if r.get(key) == day and (statuses is None or r.get("status") in statuses)})
+    return {"date": day, "triggered": names("trigger_date"), "target": names("exit_date", {"HIT_2R"}),
+            "invalidated": names("exit_date", {"INVALIDATED"}), "expired": names("exit_date", {"EXPIRED"})}
 
 
 def summary(G):
@@ -49,7 +96,9 @@ def summary(G):
                 "tier": tier, "setup": str(c.get("Setup", "")), "sector": sec(t), "close": close, "trigger": trig, "stop": stop,
                 "dist": num(dist, 1), "risk": num(risk, 1), "earn": str(c.get("Earn", "") or ""),
                 "missing": str(c.get("Reason", "") or "") or "；".join(str(m[1]) for m in c.get("Miss", []) or []),   # what the brief shows as 尚欠
-                "why": str(c.get("Why", "") or ""), "fund": fundamentals.one_line(G.get("T6_FA", {}).get(t)), "live": bool(live)}   # live = its gate is open today, so it can become an order
+                "why": str(c.get("Why", "") or ""), "fund": fundamentals.one_line(G.get("T6_FA", {}).get(t)), "live": bool(live),   # live = its gate is open today, so it can become an order
+                "rs": num(c.get("RS"), 0), "npass": int(c.get("NPass") or 0), "nck": len(c.get("Ck") or {}), "fails": [str(x) for x in c.get("Fails") or []],
+                "earn_td": trading_days_to(c.get("Earn"), G["SESS_D"])}
 
     long_ok, short_ok = bool(G.get("long_ok")), bool(G.get("T6_SGATE"))
     picks = ([pick(c, G.get("T6_TOP_L", "A 級"), long_ok) for c in G.get("T6_LA", [])]
@@ -69,6 +118,8 @@ def summary(G):
     bud = G.get("T6_BUD", {}) or {}
     run_ts = G["RUN_TS"]
     sess = G["SESS_D"]
+    opens = dt.datetime.combine(sess, dt.time(*sessions.OPEN), tzinfo=ET)
+    trig = [{"dir": "up" if a == "↑" else "down", "what": str(what), "dist": num(dist, 1), "mean": str(mean)} for a, what, dist, mean in G.get("TRIG", [])]
     return {
         "run_id": G["RUN_ID"], "brief_date": f"{sess:%Y-%m-%d}", "asof": f"{G['ASOF']:%Y-%m-%d}",
         "run_et": f"{run_ts:%Y-%m-%d %H:%M}", "run_hk": f"{run_ts.astimezone(HK):%Y-%m-%d %H:%M}" if getattr(run_ts, "tzinfo", None) else "",
@@ -85,6 +136,8 @@ def summary(G):
         "pct50": num(G.get("pct50_now"), 0), "vix": num(G.get("vix_now"), 1), "bo_follow": num(G.get("BO_FOLLOW"), 0),
         "anchor": "QQQ", "anchor_close": num(G["q"].c, 2), "picks_live": long_ok or short_ok, "long_ok": long_ok, "short_ok": short_ok,
         "play": list(G.get("PLAY", []))[:8], "picks": picks, "bgrade": bgrade, "timeline": timeline, "sectors": secs,
+        "open_utc": opens.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "open_hk": f"{opens.astimezone(HK):%H:%M}",
+        "trig": trig, "short_watch_only": bool(G.get("SHORT_WATCH_ONLY")), "avoid": avoid_list(G, picks, bgrade), "evidence_src": EV.SOURCE,
     }
 
 
@@ -318,6 +371,7 @@ def main():
         led = ledger.html_tc(recs, lambda x: html.escape(str(x), quote=True), G.get("LEDGER_NOTE", ""))
         dash = re.sub(r"<!--ledger-->.*?<!--/ledger-->", lambda m: "<!--ledger-->" + led + "<!--/ledger-->", dash, count=1, flags=re.S)
         s["ledger"] = ledger.summary(recs)
+        s["last_session"] = last_session(recs, s["asof"])
     except Exception as e:                                                        # noqa: BLE001 - the brief still publishes
         print(f"Ledger skipped: {type(e).__name__}: {e}", flush=True)
         recs = []
