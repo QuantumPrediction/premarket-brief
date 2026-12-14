@@ -49,7 +49,7 @@ class RunnerParts(unittest.TestCase):
 
 class PageParts(unittest.TestCase):
     def test_headline(self):
-        self.assertEqual(B.headline({"n_long": 0, "n_short": 0}, "tc"), "今日所有形態只作觀察")
+        self.assertEqual(B.headline({"n_long": 0, "n_short": 0}, "tc"), "今晚規則不開新倉")   # wording changed on purpose (watch-day reframe)
         self.assertEqual(B.headline({"n_long": 2, "n_short": 0}, "en"), "Rule demo limit today: 2 long, 0 short")
 
     def test_cards_flag_soon_results_and_weak_rs(self):
@@ -81,6 +81,23 @@ class PageParts(unittest.TestCase):
         self.assertEqual(B.analytics(), "")
         del os.environ["ANALYTICS_CF_TOKEN"]
         self.assertEqual(B.analytics(), "")
+
+    def test_watch_day_wording_and_signup_button(self):
+        import os
+        s = {"trig": [], "n_long": 0, "n_short": 0}
+        self.assertEqual(B.headline(s, "tc"), "今晚規則不開新倉")
+        self.assertEqual(B.signup(s, "tc"), "")                            # no SIGNUP_URL: no button
+        os.environ["SIGNUP_URL"] = "https://forms.gle/abc123"
+        self.assertIn("加入等候名單：閘門重開通知", B.signup(s, "tc"))
+        self.assertIn("daily alerts", B.signup({"trig": [], "n_long": 2, "n_short": 0}, "en"))
+        os.environ["SIGNUP_URL"] = 'javascript:alert(1)'
+        self.assertEqual(B.signup(s, "tc"), "")
+        del os.environ["SIGNUP_URL"]
+
+    def test_glossary_in_three_languages(self):
+        for lang, word in (("tc", "試單閘門"), ("sc", "试单闸门"), ("en", "Pilot gate")):
+            self.assertIn(word, B.glossary(lang))
+        self.assertEqual(len(B.L["gloss"][0]), len(B.L["gloss"][1]))
 
 
 if __name__ == "__main__":

@@ -19,7 +19,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import LANGS, ROOT, ensure_languages, env, now_et, strip_bar  # noqa: E402
+from common import LANGS, ROOT, ensure_languages, env, now_et, strip_bar, translate  # noqa: E402
 
 LANG_DIR = {"tc": "", "sc": "zh-hans/", "en": "en/"}             # the home page is Traditional Chinese
 HTML_LANG = {"en": "en", "tc": "zh-Hant", "sc": "zh-Hans"}
@@ -31,7 +31,18 @@ REG_BANDS = {"E": (0, 25), "D": (25, 40), "C": (40, 55), "B": (55, 70), "A": (70
 # label: (English, Traditional Chinese, Simplified Chinese)
 L = {
     "site": ("US Pre-market Brief", "美股盤前簡報", "美股盘前简报"),
-    "h_watch": ("All setups are watch-only today", "今日所有形態只作觀察", "今日所有形态只作观察"),
+    "value": ("Get ready for the US open in about 10 minutes: what the rules allow tonight, which setups to watch, and what to avoid.",
+              "每晚約 10 分鐘準備美股開市：今晚規則容許做甚麼、看哪幾隻、避開甚麼。",
+              "每晚约 10 分钟准备美股开市：今晚规则容许做什么、看哪几只、避开什么。"),
+    "h_watch": ("No new positions under the rules tonight", "今晚規則不開新倉", "今晚规则不开新仓"),
+    "watch_sub": ("The watch list and alert prices are ready for the day a gate reopens.",
+                  "觀察名單和提示價已準備好，閘門重開時就用得上。", "观察名单和提示价已准备好，闸门重开时就用得上。"),
+    "cta_watch": ("Join the waiting list: gate-reopen alerts", "加入等候名單：閘門重開通知", "加入等候名单：闸门重开通知"),
+    "cta_daily": ("Join the waiting list: daily alerts", "加入等候名單：每日推送", "加入等候名单：每日推送"),
+    "cta_note": ("Alerts are being prepared; the form only collects interest.", "通知功能籌備中，表格只作登記意向。", "通知功能筹备中，表格只作登记意向。"),
+    "hdetail": ("Score {s}, grade {g}; gates: long {a}, pilot {b}, short {c}", "分數 {s}，{g} 級；閘門：多頭{a}、試單{b}、空頭{c}",
+                "分数 {s}，{g} 级；闸门：多头{a}、试单{b}、空头{c}"),
+    "gloss_h": ("What the terms mean", "名詞解釋", "名词解释"),
     "h_limit": ("Rule demo limit today: {a} long, {b} short", "今日規則示範上限：做多 {a}、做空 {b} 單位", "今日规则示范上限：做多 {a}、做空 {b} 单位"),
     "change_h": ("What would change this", "會改變結論", "会改变结论"),
     "open_at": ("US open: {t} Hong Kong time", "美股開市：香港時間 {t}", "美股开市：香港时间 {t}"),
@@ -207,6 +218,33 @@ L = {
     "skip": ("Skip to today’s plan", "跳到今日計劃", "跳到今日计划"),
     "lang": ("Language", "語言", "语言"),
 }
+GLOSS_TC = [
+    ("市況級別", "由市場健康分數（0–100）分成 A 至 E，A 最好。降級即日生效，升級要連續兩個交易日留在較高區間。"),
+    ("閘門", "按市場狀況決定規則是否容許新倉的開關。多頭閘門：級別 B 或以上，而且 QQQ 在 50 日線之上。試單閘門：分數 40 或以上而且 QQQ 在 21EMA 之上，"
+             "或出現有效 FTD。空頭閘門：級別 D 或以下、QQQ 在下降中的 50 日線之下，而且未超賣。"),
+    ("FTD", "跟進日：反彈第 4 日起，指數單日升 1.25% 或以上，而且成交高於上日，代表反彈可能變成升勢。"),
+    ("技術觸發位／提示價", "形態成立的價位：做多是升穿，做空是跌穿。閘門未開時叫提示價，只作參考。"),
+    ("形態失效位", "價格去到這裡，形態就不再成立。"),
+    ("風險", "觸發位到失效位的距離，佔觸發位的百分比。"),
+    ("R", "一筆交易的風險單位。+1R 即賺回一個「觸發位到失效位」的距離，−1R 即虧損同樣距離。"),
+    ("RS", "相對強度，0–99。數字越高，代表過去一段時間比越多股票強。"),
+    ("清單", "八項檢查（趨勢、RS、板塊、收縮、成交、資金、距離、事件）通過了多少項。"),
+]
+GLOSS_EN = [
+    ("Regime", "The market health score (0–100) split into grades A to E; A is best. A downgrade applies the same day; an upgrade needs two "
+               "consecutive sessions in the higher band."),
+    ("Gates", "Switches that say whether the rules allow new positions. Long gate: grade B or better and QQQ above its 50-day average. Pilot gate: "
+              "score 40 or more and QQQ above its 21EMA, or a valid FTD. Short gate: grade D or worse, QQQ below a falling 50-day average, and not oversold."),
+    ("FTD", "Follow-through day: from day 4 of a rally attempt, the index gains 1.25% or more on higher volume than the day before; the rally may be turning into an uptrend."),
+    ("Pivot / alert price", "The price where the setup confirms: a break above for longs, below for shorts. While the gate is closed it is only an alert price."),
+    ("Invalidation", "If the price gets here, the setup no longer holds."),
+    ("Risk", "The distance from pivot to invalidation, as a percentage of the pivot."),
+    ("R", "One unit of risk per trade. +1R means a gain equal to the pivot-to-invalidation distance; −1R a loss of the same size."),
+    ("RS", "Relative strength, 0–99. The higher it is, the more stocks this one has beaten over recent months."),
+    ("Checklist", "How many of eight checks pass: trend, RS, sector, contraction, volume, money flow, distance and events."),
+]
+L["gloss"] = (GLOSS_EN, GLOSS_TC, [(translate(a, "sc"), translate(b, "sc").replace("试仓闸门", "试单闸门")) for a, b in GLOSS_TC])   # same word as the gate label
+
 IDX = {"en": 0, "tc": 1, "sc": 2}
 PUN = {"en": {"c": ", ", "p": ". ", "k": ": ", "o": " (", "x": ")"},
        "tc": {"c": "，", "p": "。", "k": "：", "o": "（", "x": "）"}}
@@ -452,6 +490,24 @@ def headline(s, lang):
     return t("h_limit", lang, a=a, b=b) if (a or b) else t("h_watch", lang)
 
 
+def watch_day(s):
+    return "trig" in s and not (s.get("n_long") or s.get("n_short"))
+
+
+def signup(s, lang):
+    """The waiting-list button, only when SIGNUP_URL is set to an https address (a form the owner runs, such as Google Forms or Tally)."""
+    url = env("SIGNUP_URL", "").strip()
+    if not re.fullmatch(r"https://[^\s\"'<>]+", url):
+        return ""
+    return (f'<p class="cta"><a class="btn" href="{e(url)}" rel="noopener">{e(t("cta_watch" if watch_day(s) else "cta_daily", lang))}</a>'
+            f'<small>{e(t("cta_note", lang))}</small></p>')
+
+
+def glossary(lang):
+    items = "".join(f"<dt>{e(a)}</dt><dd>{e(b)}</dd>" for a, b in L["gloss"][IDX[lang]])
+    return f'<details class="gloss"><summary>{e(t("gloss_h", lang))}</summary><dl>{items}</dl></details>'
+
+
 def change_line(s, lang):
     """The nearest level each way that would change the conclusion (the brief's QQQ triggers)."""
     items = []
@@ -591,23 +647,26 @@ def page(lang, latest, latest_pre, hist, mode="full"):
     except ValueError:
         acct = "$100,000"
     body = (
+        f'<p class="value">{e(t("value", lang))}</p>'
         f'<section class="hero r{e(s["regime"])}" aria-labelledby="verdict">'
         f'<div class="tag" aria-hidden="true"><span class="letter">{e(s["regime"])}</span><span class="tagname">{e(s["regime_name"])}</span></div>'
         f'<div class="herotext"><p class="when">{e(t("brief_for", lang))} <b>{e(s["brief_date"])}</b>{p["c"]}{e(t("data_to", lang))} {e(s["asof"])}{p["p"]}'
         f'{e(t("updated", lang))} {e(s["run_et"][11:])} ET{p["o"]}{e(t("hk", lang))} {e(s["run_hk"][11:])}{p["x"]}{p["p"].strip()}</p>'
-        + (f'<h1 id="verdict">{e(headline(s, lang))}</h1><p class="verdictline">{e(s["verdict"])}</p>' if "trig" in s else
+        + (f'<h1 id="verdict">{e(headline(s, lang))}</h1>' + (f'<p class="watchsub">{e(t("watch_sub", lang))}</p>' if watch_day(s) else "")
+           + f'<p class="verdictline">{e(s["verdict"])}</p>' if "trig" in s else
            f'<h1 id="verdict">{e(s["verdict"] or s["side"])}</h1>')
+        + change_line(s, lang) + open_line(s, lang) + ("" if free else signup(s, lang))
+        + f'<details class="hdetail" open><summary>{e(t("hdetail", lang, s=s.get("score_txt") or fmt(s["score"], 0), g=s["regime"], a=t("open" if g["long"] else "closed", lang), b=t("open" if g["pilot"] else "closed", lang), c=t("open" if g["short"] else "closed", lang)))}</summary>'
         + f'<p class="sub">{e(t("regime", lang))} {e(s["regime"])} {e(s["regime_name"])}'
         f'{p["k"]}{e(s["side"])}{p["p"]}{e(t("cycle", lang))}{p["k"]}{e(s["cycle"])}{p["p"].strip()}</p>'
         + (f'<p class="holdp"><span class="hold">{e(t("held", lang, s=s.get("score_txt") or fmt(s["score"], 0), r=s.get("regime_raw", ""), g=s["regime"]))}</span></p>'
            if s.get("regime_held") else "")
-        + change_line(s, lang) + open_line(s, lang)
         + range_bar(s, lang) + f'<p class="small quiet">{e(t("range_note", lang))}</p>'
         f'<ul class="gates">{gate(t("gate_long", lang), g["long"], lang)}{gate(t("gate_pilot", lang), g["pilot"], lang)}'
-        f'{gate(t("gate_short", lang), g["short"], lang, bad=True)}{gate(t("oversold", lang), g["oversold"], lang, "yes", "no", bad=True)}</ul>'
+        f'{gate(t("gate_short", lang), g["short"], lang, bad=True)}{gate(t("oversold", lang), g["oversold"], lang, "yes", "no", bad=True)}</ul></details>'
         + (f'<p class="event">{e(t("event_day", lang))}</p>' if s.get("event_day") else "")
         + ("" if free else f'<div class="actions"><a class="btn" href="{up}briefs/{e(run)}/{lang}.html">{e(t("open_brief", lang))}</a>{pre_btn}</div>')
-        + '</div></section>' + last_line(s, lang))
+        + '</div></section>' + glossary(lang) + last_line(s, lang))
     longs = {x["ticker"] for x in S["tc"].get("picks", []) if x.get("side") == "做多"}
     lw = [x for x in watch if x["ticker"] in longs]
     sw = [x for x in watch if x["ticker"] not in longs]
@@ -823,6 +882,17 @@ footer .disc{font-size:13px;line-height:1.6;color:var(--ink2)}
 .avoid .src{flex:none;font-size:12px;border:1px solid var(--muted);border-radius:999px;padding:0 8px;color:var(--ink2)}
 .scorecard{border:1px solid var(--rule);border-radius:12px;padding:16px 20px}.scorecard h2{font-size:18px}
 @media (max-width:600px){.fnums{grid-template-columns:repeat(2,minmax(0,1fr))}.avoid li{flex-direction:column;gap:4px}}
+.value{margin:18px 0 0;font-size:16px;color:var(--ink2);max-width:70ch}
+.watchsub{margin:-2px 0 8px;font-size:17px}
+.cta{margin:14px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}.cta small{font-size:13px;color:var(--ink2)}
+details.hdetail{margin-top:14px}details.hdetail>summary{cursor:pointer;font-size:15px;color:var(--ink2)}details.hdetail[open]>summary{margin-bottom:4px}
+details.gloss{margin:12px 0 0}details.gloss>summary{cursor:pointer;color:var(--brand);font-size:15px}
+.gloss dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:6px 16px;margin:10px 0 0;font-size:15px;max-width:90ch}
+.gloss dt{font-weight:600}.gloss dd{margin:0;color:var(--ink2)}
+@media (max-width:600px){.gloss dl{grid-template-columns:minmax(0,1fr)}.gloss dd{margin-bottom:8px}
+ .hero{padding:16px;margin-top:14px}.hero .tag{padding:4px 12px}.letter{font-size:40px}.tagname{font-size:15px}
+ .actions{gap:8px;margin-top:14px}.actions .btn{min-height:40px;padding:6px 12px;font-size:15px}
+ .lastses{font-size:14px;padding:10px 12px}.sideplan li{padding:7px 10px;font-size:15px}section{margin-top:32px}}
 """
 
 JS = r"""
@@ -864,6 +934,9 @@ JS = r"""
       if (ev.key === 'ArrowRight') { at(idx + 1); ev.preventDefault(); }
     });
   });
+  if (window.matchMedia && window.matchMedia('(max-width:600px)').matches) {
+    document.querySelectorAll('details.hdetail').forEach(function(d){ d.removeAttribute('open'); });
+  }
   document.querySelectorAll('[data-open]').forEach(function(el){
     var at = Date.parse(el.getAttribute('data-open'));
     if (isNaN(at)) return;

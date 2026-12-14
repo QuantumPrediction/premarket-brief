@@ -35,6 +35,9 @@ ARCHIVE_DAYS=365
 # 完整報告另存在 state/site（要另行放在收費服務之後）
 BUILD_MODE=full
 
+# 首頁「加入等候名單」按鈕：貼上你自己的報名表格網址（例如 Google Forms 或 Tally，要 https:// 開頭）；留空 = 不顯示按鈕
+SIGNUP_URL=
+
 # 網站流量統計（Cloudflare Web Analytics，免費）：在 Cloudflare 建立網站後，把 32 位的 token 貼在這裡；留空 = 不加統計
 ANALYTICS_CF_TOKEN=
 
