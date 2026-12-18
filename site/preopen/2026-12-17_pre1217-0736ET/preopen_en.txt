@@ -1,0 +1,25 @@
+Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-17 | ET 07:36 · HK 20:36 | to the open 114 min
+Full brief: 2026-12-17 07:34 ET; Regime E, score 23.1, pilot, short open; Model market framework (E grade): the rules’ illustrative exposure limit is long 1 unit / short 0 units. For research reference only.
+Market: Nasdaq 100 futures +2.02%; S&P 500 futures +1.35%; Russell 2000 futures +0.76%; VIX 21.95 (-1.88); QQQ Pre-market 651.12 (+1.91%, +0.84 ATR; 07:30 ET)
+Open scenario: Small gap up: the rules do not chase the first print; the condition is holding the upper half of the opening range for 30 minutes without falling back below the prior close.
+[Position & order parameter simulator (recalculated at pre-market prices)]
+  HAE | Checked after the open · Within limit | No pre-market quote: for the first 30 minutes after the open the rules require holding pivot 129.36 (from above), with a limit of no more than 135.82
+  A | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 186.52 cannot be confirmed
+  SN | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 248.80 cannot be confirmed
+  VLTO | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 118.25 cannot be confirmed
+  SIGI | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 101.86 cannot be confirmed
+[B-grade alerts] THC: pre-market 290.00 is past the trigger 284.94 (B grade: observation only)
+[Tonight’s timeline] Hong Kong time (ET)
+  21:30 (08:30) ★★ Initial Jobless Clm * | 54 minutes later
+  21:30 (08:30) ★★ Philly Fed Business Indx* | 54 minutes later
+  21:30 (08:30) ★ Build Permits: Change MM | 54 minutes later
+  21:30 (08:30) ★ Jobless Clm 4Wk Avg * | 54 minutes later
+  21:30 (08:30) ★ Housing Starts Number | 54 minutes later
+  21:30 (08:30) ★ Cont Jobless Clm * | 54 minutes later
+  22:00 (09:00) ACN reports (before open; Large cap) | 84 minutes later
+  22:30 (09:30) US open | 114 minutes later
+  23:00 (10:00) First 30 minutes complete (opening scenario check) | 144 minutes later
+  05:00 (next day) (16:00) US close
+  05:05 (next day) (16:05) MU reports (after close; Large cap)
+  05:05 (next day) (16:05) NKE reports (after close; Large cap)
+Pre-market quotes are delayed data and can lag. Research disclosure: this report is an automatically generated market-regime, breadth and technical screening tool. Everything in it is calculated by fixed rules and is the same for every reader; it does not take anyone’s financial situation, objectives or risk tolerance into account. Position sizes on this page are arithmetic from the figures each reader enters. The content is for research and education only; it is not investment advice, an offer or a solicitation, and it is not guaranteed to be accurate, complete or timely. Past results, including the follow-up record, do not indicate future results.

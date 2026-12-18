@@ -1,0 +1,157 @@
+盘前简报 2026-12-09（数据截至 2026-12-08 收盘，执行 12-08 20:31 ET）
+Regime D 防守｜空头闸门开，阻力区｜分数 34（昨 35，5 日前 47）｜调整中，反弹尝试第 11 日
+【结论】模型市况框架（D 级）：规则示范敞口上限为多头 0 单位／空头 1 单位，仅供研究参考。
+【一、模型市况框架】Regime D 防守｜空头闸门开，阻力区｜规则示范新仓上限：多头 0 单位（多头与试仓闸门都未开）、空头 1 单位（Regime D 每日最多 1 单位）｜示范每单位风险 多头 $188、空头 $375｜未平仓风险 0.00%／上限 1%｜多仓市值 0%／上限 10%
+【二、符合规则的技术形态】股票池 917 只 → 做多候选 80 只 → 预备 5、B 级 10、观察 64、剔除 1（未有形态 34、距离太远 10、失效位太远 9、清单太弱 8、名额已满 2、未在 Stage 2 1、疑似收购锁价 1）
+  做多预备：EXPO（收窄，清单 8/8）｜WMG（收窄，清单 8/8）｜CART（收窄，清单 8/8）｜ROP（VCP，清单 7/8，不通过：板块）｜SIGI（收窄，清单 7/8，不通过：板块）
+  做多 B 级：EXEL（收窄＋回调；尚欠：预备名额已满（5 只），排序在后）｜KNSL（收窄；尚欠：预备名额已满（5 只），排序在后）｜BAH（新高突破；尚欠：预备名额已满（5 只），排序在后）｜DHR（VCP；尚欠：预备名额已满（5 只），排序在后）｜EHC（VCP；尚欠：预备名额已满（5 只），排序在后）｜WTS（VCP；尚欠：预备名额已满（5 只），排序在后）｜SPGI（收窄；尚欠：预备名额已满（5 只），排序在后）｜NDAQ（新高突破＋抗跌强势；尚欠：预备名额已满（5 只），排序在后）｜BDX（回调；尚欠：预备名额已满（5 只），排序在后）｜MTD（回调；尚欠：预备名额已满（5 只），排序在后）
+  做空 A 级：BKNG（清单 8/8）｜F（清单 8/8）｜ALLY（清单 8/8）｜B 级：CDE（尚欠：A名额已满（3 只），排序在后）｜NFG（尚欠：A名额已满（3 只），排序在后）｜SFM（尚欠：A名额已满（3 只），排序在后）｜LVS（尚欠：现价高于触发价 5.7%，未到位）｜MTG（尚欠：回补天数 5.6 日，逼空风险高）
+  分散：预备和持仓合共 5 只，分布在 5 个板块：工业 1 只（EXPO）；通讯 1 只（WMG）；必需消费 1 只（CART）；科技 1 只（ROP）；金融 1 只（SIGI）。
+  分散：名单和持仓之间没有相关系数高于 0.75 的组合。
+  与上一份名单（12-07）比较：新入选 EXPO、CART；留在名单 WMG、ROP、SIGI；跌出 ALLE（现在是观察：距触发价还有 3.8%；B 级名额已满）、EHC（现在是B：预备名额已满（5 只），排序在后）
+  跟进：XYL（12-07 列出，做空 A 级，触发位 96.45，失效位 102.95）未触发，现价距触发价 +2.9%
+  跟进：WMG（12-07 列出，做多预备，触发位 34.03，失效位 31.61）未触发，现价距触发价 -1.5%
+  跟进：SIGI（12-07 列出，做多预备，触发位 105.90，失效位 100.79）未触发，现价距触发价 -0.2%
+  跟进：ROP（12-07 列出，做多预备，触发位 492.50，失效位 469.48）12-08 触发，持有第 1 日，-0.3R
+  跟进：FDS（12-04 列出，做多预备，触发位 324.31，失效位 308.70）12-07 触发，持有第 2 日，+0.9R
+  跟进：FCX（12-04 列出，做空 A 级，触发位 52.50，失效位 55.02）12-07 触发，持有第 2 日，-0.1R
+  跟进：EXPO（12-04 列出，做多预备，触发位 94.73，失效位 87.42）12-07 触发，持有第 2 日，-0.3R
+  跟进：ENS（12-04 列出，做空 A 级，触发位 133.93，失效位 141.87）12-07 触发，持有第 2 日，+0.0R
+  跟进：EHC（12-04 列出，做多预备，触发位 139.50，失效位 130.20）未触发，现价距触发价 -2.6%
+  跟进：DOCU（12-04 列出，做多预备，触发位 85.99，失效位 84.89）12-07 触发，持有第 2 日，+2.5R
+  跟进：ALB（12-04 列出，做空 A 级，触发位 82.94，失效位 87.30）12-07 触发，持有第 2 日，+0.7R
+  跟进：HLT（12-03 列出，做多 A 级，触发位 374.99，失效位 365.40）12-08 触发，持有第 1 日，+0.0R
+  成绩（6 个名单日）：做多首选（A 级或预备） 19 个，已触发 16 个，其中失效 2 个，平均 +0.14R
+  成绩（6 个名单日）：做多 B 级 52 个，已触发 48 个，其中失效 6 个，平均 +0.51R
+  成绩（6 个名单日）：做多全部候选（对照） 266 个，已触发 190 个，其中失效 32 个，平均 +0.16R
+  成绩（6 个名单日）：做空首选 8 个，已触发 3 个，其中失效 0 个，平均 +0.21R
+  成绩（6 个名单日）：做空全部候选（对照） 130 个，已触发 23 个，其中失效 1 个，平均 +0.17R
+【三、每只怎样做】
+  EXPO｜触发位 95.23｜规则追价上限 99.89｜失效位 89.34（6.2%，10 日低位）｜31 股（仓位 3.0%）｜2R 106.99｜3R 112.88｜财报 02-04
+  WMG｜触发位 34.03｜规则追价上限 35.70｜失效位 31.61（7.1%，10 日低位）｜77 股（仓位 2.6%）｜2R 38.88｜3R 41.30｜财报 02-04
+  CART｜触发位 58.11｜规则追价上限 60.95｜失效位 55.33（4.8%，10 日低位）｜67 股（仓位 3.9%）｜2R 63.66｜3R 66.44｜财报 —
+  ROP｜触发位 492.50｜规则追价上限 516.61｜失效位 469.48（4.7%，形态低位）｜8 股（仓位 3.9%）｜2R 538.54｜3R 561.57｜财报 01-26
+  SIGI｜触发位 105.95｜规则追价上限 111.13｜失效位 100.79（4.9%，10 日低位）｜36 股（仓位 3.8%）｜2R 116.25｜3R 121.40｜财报 01-28
+  做空 BKNG｜跌穿 148.04｜规则追空下限 143.60｜失效位 155.40（5.0%）｜50 股｜2R 133.32｜3R 125.96｜回补天数 1.9｜财报 02-24
+  做空 F｜跌穿 11.53｜规则追空下限 11.18｜失效位 12.28（6.5%）｜498 股｜2R 10.02｜3R 9.27｜回补天数 2.5｜财报 02-10
+  做空 ALLY｜跌穿 36.32｜规则追空下限 35.23｜失效位 37.60（3.5%）｜294 股｜2R 33.78｜3R 32.50｜回补天数 3.5｜财报 —
+【基本面（公司报表数据，只列事实）】
+  EXPO｜营收按年 +18%、+21%、+14%｜净利按年 +10%、+11%、+11%｜留意：没有（季度截至 2026-10-02）
+  WMG｜营收按年 +7.1%、+10%、+17%｜净利按年 +63%、转盈、+408%｜留意：营收增长连续两季放缓（季度截至 2026-09-30）
+  CART｜营收按年 +17%、+14%、+14%｜净利按年 +2.1%、-4.3%、+36%｜留意：没有（季度截至 2026-09-30）
+  ROP｜营收按年 +7.6%、+8.5%、+11%｜净利按年 +22%、+209%、+54%｜留意：营收增长连续两季放缓（季度截至 2026-09-30）
+  SIGI｜营收按年 -2.5%、+4.5%、+5.7%｜净利按年 +12%、+51%、-11%｜留意：营收按年倒退（季度截至 2026-09-30）
+  BKNG｜营收按年 -1.3%、+8.1%、+16%｜净利按年 —、—、—｜留意：营收按年倒退（季度截至 2026-09-30）
+  F｜营收按年 -2.0%、-3.8%、+6.4%｜净利按年 -16%、亏损扩大、+439%｜留意：营收按年倒退（季度截至 2026-09-30）
+  ALLY｜营收按年 +7.6%、+9.8%、+36%｜净利按年 +8.8%、+16%、转盈｜留意：营收增长连续两季放缓（季度截至 2026-09-30）
+【近 10 日回顾】新到旧；同一日跑了几次只列最后一次
+  12-09（三）｜分数 34｜Regime D｜闸门 空头开｜预备：EXPO、WMG、CART、ROP、SIGI｜新入选 EXPO、CART｜跌出 ALLE、EHC（今次）
+  12-08（二）｜分数 35｜Regime D｜闸门 空头开｜预备：ALLE、WMG、ROP、EHC、SIGI｜新入选 WMG、ROP、SIGI｜跌出 EXPO、FDS、DOCU
+  12-07（一）｜分数 40｜Regime D｜闸门 空头开｜预备：ALLE、EXPO、EHC、FDS、DOCU｜新入选 EXPO、EHC、FDS、DOCU｜跌出 USFD、PCTY、EXEL、HLT
+  12-04（五）｜分数 48｜Regime C｜闸门 试仓开｜A 级：USFD、ALLE、PCTY、EXEL、HLT｜新入选 EXEL、HLT｜跌出 RYAN、SIGI
+  12-03（四）｜分数 49｜Regime C｜闸门 试仓开｜A 级：USFD、RYAN、SIGI、ALLE、PCTY｜新入选 RYAN、SIGI、PCTY｜跌出 AHR、HOG、AIZ
+  12-02（三）｜分数 47｜Regime C｜没有执行纪录（分数按今日数据回算）
+  12-01（二）｜分数 44｜Regime D｜没有执行纪录（分数按今日数据回算）
+  11-30（一）｜分数 39｜Regime D｜没有执行纪录（分数按今日数据回算）
+  11-27（五）｜分数 29｜Regime E｜闸门 空头开｜预备：USFD、AHR、HOG、AIZ、ALLE｜新入选 AHR、HOG｜跌出 LH、MRSH｜当日跑了 2 次
+  11-25（三）｜分数 24｜Regime E｜闸门 空头开｜预备：LH、USFD、AIZ、ALLE、MRSH｜当日跑了 8 次
+【模拟参数摘要（仅供参考，非交易指令）】简报日 2026-12-09；规则示范上限：多头 0 单位、空头 1 单位；系统开盘前更新（盘前价格重算）会按盘前价重新判断每组参数
+  多头闸门未开：以下多头参数只作试算，规则上不适用
+  后备　｜EXPO｜买入｜止损限价单｜触发价 95.23｜价格 95.62｜数量 29｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 89.34，子单期限 撤单前有效
+  后备　｜WMG｜买入｜止损限价单｜触发价 34.04｜价格 34.25｜数量 70｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 31.61，子单期限 撤单前有效
+  后备　｜CART｜买入｜止损限价单｜触发价 58.11｜价格 58.29｜数量 62｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 55.33，子单期限 撤单前有效
+  后备　｜ROP｜买入｜止损限价单｜触发价 492.51｜价格 494.96｜数量 7｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 469.48，子单期限 撤单前有效
+  后备　｜SIGI｜买入｜止损限价单｜触发价 105.95｜价格 106.39｜数量 33｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 100.79，子单期限 撤单前有效
+  上限内｜BKNG｜卖出（做空）｜止损限价单｜触发价 148.04｜价格 147.02｜数量 43｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 155.41，子单期限 撤单前有效｜做空要融资账户，并确认有券可借
+  后备　｜F｜卖出（做空）｜止损限价单｜触发价 11.52｜价格 11.44｜数量 440｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 12.29，子单期限 撤单前有效｜做空要融资账户，并确认有券可借
+  后备　｜ALLY｜卖出（做空）｜止损限价单｜触发价 36.32｜价格 36.14｜数量 256｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 37.60，子单期限 撤单前有效｜做空要融资账户，并确认有券可借
+【今晚时间表】香港时间（美东）；美股开盘是香港时间 22:30
+  20:30（07:30）系统开盘前更新（盘前价格重算）
+  22:00（09:00）CHWY 公布业绩（开盘前；大型股）
+  22:30（09:30）美股开盘
+  23:00（10:00）开盘首 30 分钟完结（开盘情景判定）
+  23:00（10:00）★ Existing Home Sales
+  03:00（翌日）（14:00）★★★ FOMC Decision Fed Funds Tgt Rate
+  05:00（翌日）（16:00）美股收盘
+  05:05（翌日）（16:05）AVGO 公布业绩（收盘后；大型股）
+  05:05（翌日）（16:05）ADBE 公布业绩（收盘后；大型股）
+闸门：多头 关，试仓 关，空头 开，超卖 否；空头时机：阻力区：QQQ 已反弹到下降中的 21EMA 附近，规则容许空反弹失败的形态
+支柱：趋势 21（5 日 -4），宽度 45（5 日 -27），风险偏好 38（5 日 -12），波动率 50（5 日 -12），利率与信贷 17（5 日 +0）
+QQQ 649.73；21EMA 661.80；50 日线 694.55；200 日线 685.65；前一日高低 652.18/643.97；20 日低 606.23；52 周高 762.86（-14.8%）；ATR 20.18；派发日 5
+调整低位 606.23（11-20，距之前高位 -20.5%）；数据日是反弹第 11 日，未有 FTD。
+开盘参考：参考价 646.95（QQQ 盘后价（12-08 19:55 ET）），缺口 -0.43%，相当于 -0.14 ATR。
+宽度：>50 日线 54%，>200 日线 51%，>20 日线 45%（5 日前 54%）；新高 21 / 新低 26；突破成功率 69%（49 个）
+波动与利率：VIX 21.8；VXN 30.5；VIX/VIX3M 0.96；10 年期 5.00%；短端利率（13 周国库券）三个月 +44bp，市场正在消化加息。
+自收盘以来：Nasdaq 100 期货 -0.59%；S&P 500 期货 -0.41%；Russell 2000 期货 -0.21%；VIX —；10 年期收益率 —；美元指数 +0.03%；原油 -0.09%；黄金 -0.06%；Bitcoin -0.09%
+板块 1 个月：XLC +4.9%，XLI +2.5%，XLP +2.1%，XLE +1.7%，XLU +1.4%，XLRE +0.4%，XLV +0.2%，XLY -0.3%，XLF -1.4%，XLB -1.6%，XLK -3.2%
+最强行业组别：Data Processing & Outsourced Services；Research & Consulting Services；Insurance Brokers；Household Products；Financial Exchanges & Data｜最弱：Agricultural Products & Services；Regional Banks；Diversified Banks；Consumer Finance；Oil & Gas Refining & Marketing
+龙头：NVDA(S4,RS2)，MU(S3,RS34)，AMD(S3,RS39)，AAPL(S2,RS87)，SPCX(S—,RS34)，TSLA(S3,RS34)，MSFT(S3,RS44)，META(S2,RS61)，SNDK(S4,RS18)，AMZN(S2,RS61)，GOOGL(S4,RS18)，INTC(S4,RS25)，AVGO(S4,RS24)，MRVL(S3,RS41)，ORCL(S4,RS2)，PLTR(S2,RS84)，LITE(S4,RS27)，NBIS(S4,RS5)，LLY(S2,RS95)，BE(S4,RS47)
+做多观察｜VCP: HAE, MRNA, RVTY, FDS, ROP, RGEN, RCL, AVNT｜High Tight Flag: APP｜收窄: EXPO, MANH, SIGI, ALLE, EXEL, PTC, WMG, KNSL｜新高突破: BAH, NDAQ, QLYS, DBX, ELAN｜抗跌强势: DOCU, PAYC, CVLT, CBOE, CDW, PCTY, ELF, MANH, DIS, CACI, EXLS, NDAQ｜回调: CROX, RVTY, VTRS, MAS, BDX, MTD, ALLE, CSL｜向上缺口: 无
+做空与回避｜回抽阻力: CDE, LVS, PEGA, SFM, BKNG, CMC, F, PODD｜新跌破: FIS, AGCO, KBH, LEN, UBER, GLPI, THO, CRUS｜堕落龙头: MU, DELL, AMD, PBF, HPE, DINO, NTAP, MPC｜向下缺口: TOL
+昨日回顾：指数：Nasdaq 100 +0.9%，S&P 500 +0.4%，道指 +0.6%，Russell 2000 -0.3%，S&P 500 等权 +0.0%，半导体 -0.1%。 板块：最强 科技 +1.5%、能源 +0.3%、金融 +0.2%；最弱 原材料 -1.1%、公用 -1.0%、必需消费 -0.5%。 宽度：上升 410 只，下跌 502 只；52 周新高 21，新低 26；Stage 2 股票占 33%（5 日前 32%，20 日前 33%）。 龙头：升幅最大 SPCX +5.4%、MSFT +4.0%、PLTR +3.8%；跌幅最大 BE -3.4%、AMD -2.3%、MU -1.9%。
+财报反应：AZO -6.7%（胜预期但跌：弱）；GME -1.1%（反应平淡）；OLLI +0.3%（反应平淡）；CNM +3.6%（符合预期，大升）；THO -7.2%（逊预期，跌）；SNPS +6.5%（大升）；LULU -7.2%（胜预期但跌：弱）；CASY -0.7%（反应平淡）；AVAV +17.1%（大升）；TOL -5.5%（逊预期，跌）
+12-09 财报：AVGO（收盘后），ADBE（收盘后），CHWY（开盘前），MTN（收盘后）
+重点数据：★10:00 Existing Home Sales；★★★14:00 FOMC Decision Fed Funds Tgt Rate
+日历因素：今日是事件日：14:00 FOMC Decision Fed Funds Tgt Rate。规则把公布前的示范仓位减半。
+财报风险（3 日内）：无
+标题：What AeroVironment (AVAV) Said on Its Q2 Earnings Call / What lululemon athletica (LULU) Said on Its Q3 Earnings Call / U.S. stock futures dip with Fed rate hike, Nvidia filing in focus / Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead / Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia / AST SpaceMobile can't get enough rockets, so it's building one / History of Salesforce: Company timeline, facts & milestones / Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.
+今日剧本：做多：多头与试仓闸门均关闭，做多形态只列作观察；“抗跌强势”名单通常是下一轮的领先股。 / 做空：阻力区：QQQ 已反弹到下降中的 21EMA 附近，规则容许空反弹失败的形态。规则只容许“回抽阻力”名单内的弱股，标示“已超跌”的除外。 / 日历：今日是事件日：14:00 FOMC Decision Fed Funds Tgt Rate。规则把公布前的示范仓位减半。 / 反弹尝试：下一个交易日是第 12 日，FTD 窗口已开，留意升幅 ≥ 1.25% 且成交放大的日子。 / 有 8 只“堕落龙头”（过去一年升幅仍大，但已跌离高位 25% 以上、失守 50 日线）：旧强势不构成入选理由。 / 开盘：大致平开：条件是首 30 分钟站在开盘区间上半和前一日收盘之上。
+补充数据层（只供参考，不计入分数）：波动结构：VIX 21.8，VIX3M 22.8，比率 0.96（接近持平）；VIX9D 23.4，高于 VIX。市场仍然紧张，但未到恐慌定价；比率回落到 0.95 以下才算回复正常。 QQQ 隐含波动率：到 12-09（1 日）的平价跨式成本 1.5%，盈亏平衡位 640.03 至 659.97。 财报隐含波动率：LEN ±8.6%（财报 12-16 收盘后，期权 12-18 到期）。 做空候选中回补天数 5 日以上的：MTG（5.6 日）、PEGA（5.4 日）、CMC（5.2 日），逼空风险高。
+
+===== 消息面（文字版）2026-12-09 =====
+【昨日市场回顾】
+  指数：Nasdaq 100 +0.9%，S&P 500 +0.4%，道指 +0.6%，Russell 2000 -0.3%，S&P 500 等权 +0.0%，半导体 -0.1%。
+  板块：最强 科技 +1.5%、能源 +0.3%、金融 +0.2%；最弱 原材料 -1.1%、公用 -1.0%、必需消费 -0.5%。
+  宽度：上升 410 只，下跌 502 只；52 周新高 21，新低 26；Stage 2 股票占 33%（5 日前 32%，20 日前 33%）。
+  龙头：升幅最大 SPCX +5.4%、MSFT +4.0%、PLTR +3.8%；跌幅最大 BE -3.4%、AMD -2.3%、MU -1.9%。
+【日历因素】
+  今日是事件日：14:00 FOMC Decision Fed Funds Tgt Rate。规则把公布前的示范仓位减半。
+【财报反应】
+  AZO   12-08 开盘前｜盈利惊喜 +6.7%｜股价 -6.7%（数据日全日）｜胜预期但跌：弱
+  GME   12-08 开盘前｜盈利惊喜 —｜股价 -1.1%（数据日全日）｜反应平淡
+  OLLI  12-08 开盘前｜盈利惊喜 +2.9%｜股价 +0.3%（数据日全日）｜反应平淡
+  CNM   12-08 开盘前｜盈利惊喜 +1.5%｜股价 +3.6%（数据日全日）｜符合预期，大升
+  THO   12-08 开盘前｜盈利惊喜 -72.3%｜股价 -7.2%（数据日全日）｜逊预期，跌
+  SNPS  12-08 收盘后｜盈利惊喜 —｜股价 +6.5%（盘后／盘前）｜大升
+  LULU  12-08 收盘后｜盈利惊喜 +66.4%｜股价 -7.2%（盘后／盘前）｜胜预期但跌：弱
+  CASY  12-08 收盘后｜盈利惊喜 —｜股价 -0.7%（盘后／盘前）｜反应平淡
+  AVAV  12-08 收盘后｜盈利惊喜 —｜股价 +17.1%（盘后／盘前）｜大升
+  TOL   12-07 收盘后｜盈利惊喜 -15.3%｜股价 -5.5%（数据日全日）｜逊预期，跌
+【12-09 及下一个交易日的财报】
+  AVGO  12-09 收盘后｜Broadcom Inc.
+  COST  12-10 收盘后｜Costco Wholesale Corporation
+  CIEN  12-10 开盘前｜Ciena Corporation
+  ADBE  12-09 收盘后｜Adobe Inc.
+  CHWY  12-09 开盘前｜Chewy, Inc.
+  RH    12-10 收盘后｜RH
+  MTN   12-09 收盘后｜Vail Resorts, Inc.
+【重点经济数据（美东时间）】
+  ★   12-09 10:00　Existing Home Sales｜前值 3.75
+  ★★★ 12-09 14:00　FOMC Decision Fed Funds Tgt Rate｜前值 3.88
+【名单与持仓的财报风险（3 个交易日内）】
+  没有。
+【市场要闻（美东时间）】
+  12-08 20:13 [AVAV] What AeroVironment (AVAV) Said on Its Q2 Earnings Call（MarketBeat）
+  12-08 20:13 [LULU] What lululemon athletica (LULU) Said on Its Q3 Earnings Call（MarketBeat）
+  12-08 20:08 [SPX] U.S. stock futures dip with Fed rate hike, Nvidia filing in focus（Investing.com）
+  12-08 20:04 [SPX] Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead（Investor's Business Daily）
+  12-08 20:03 [MSFT] Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia（24/7 Wall St.）
+  12-08 19:37 [SPCX] AST SpaceMobile can't get enough rockets, so it's building one（TheStreet）
+  12-08 19:34 [IXIC] History of Salesforce: Company timeline, facts & milestones（TheStreet）
+  12-08 19:25 [SPCX] Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.（Motley Fool）
+  12-08 19:00 [SPX] The AI Drag on the Stock Market Is Even Worse Than It Looks（The Wall Street Journal）
+  12-08 18:57 [IXIC] SEC Charges 26 Traders, Alleging They Helped in U.S.-Listed China Stock Frauds（Barrons.com）
+  12-08 18:53 [LULU] Lululemon slashes sales forecast, pulls plug on footwear business（NY Post）
+  12-08 18:25 [SPX] Why SailPoint Stock Trounced the Market on Tuesday（Motley Fool）
+  12-08 18:23 [LULU] Lululemon Q3 2026 Earnings: Recap of $LULU Earnings, Stock Forecast（TheStreet）
+  12-08 18:20 [AVAV] AeroVironment Inc (AVAV) (Q2 2027) Earnings Call Highlights: Record Revenue, $2 Billion Backlog ...（GuruFocus.com）
+  12-08 18:20 [LULU] Lululemon Athletica Inc (LULU) (Q3 2026) Earnings Call Highlights: Revenue Slides 9% as New CEO ...（GuruFocus.com）
+  12-08 17:58 [IXIC] Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform（Motley Fool）
+  12-08 17:38 [IXIC] Why Anthropic Stock Could Hit Some Trouble Above $120（Barrons.com）
+  12-08 17:30 [MSFT] Big Tech needs to distribute responsibility of AI safety: Microsoft president
+  12-08 17:05 [PLTR] Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline（MT Newswires）
+  12-08 17:00 [AVAV] Here's What Key Metrics Tell Us About AeroVironment (AVAV) Q2 Earnings（Zacks）
+  12-08 16:57 [AVAV] AeroVironment surges 10% on earnings beat and raised guidance（Investing.com）
+  12-08 16:57 [AVAV] AeroVironment Stock Jumps After Earnings. The Military Still Needs New Technology.（Barrons.com）
+  12-08 16:45 [MSFT] Chance of an AI accident 'is growing,' Microsoft president explains
+  12-08 16:35 [AVAV] AeroVironment (AVAV) Tops Q2 Earnings and Revenue Estimates（Zacks）

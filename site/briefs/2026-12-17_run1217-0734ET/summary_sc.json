@@ -1,0 +1,726 @@
+{
+ "run_id": "2026-12-17_run1217-0734ET",
+ "brief_date": "2026-12-17",
+ "asof": "2026-12-16",
+ "run_et": "2026-12-17 07:34",
+ "run_hk": "2026-12-17 20:34",
+ "regime": "E",
+ "regime_name": "空头",
+ "side": "只有试仓闸门开",
+ "verdict": "模型市况框架（E 级）：规则示范敞口上限为多头 1 单位／空头 0 单位，仅供研究参考。",
+ "cycle": "调整后已出现 FTD（12-16），试仓阶段",
+ "short_timing": "阻力区：QQQ 已反弹到下降中的 21EMA 附近，规则容许空反弹失败的形态",
+ "score": 23.1,
+ "score_prev": 19.4,
+ "score_5": 38.2,
+ "score_txt": "23",
+ "score_prev_txt": "19",
+ "score_5_txt": "38",
+ "regime_raw": "E",
+ "regime_held": false,
+ "gates": {
+  "long": false,
+  "pilot": true,
+  "short": true,
+  "oversold": false
+ },
+ "event_day": false,
+ "n_long": 1,
+ "n_short": 0,
+ "universe": 918,
+ "long_candidates": 51,
+ "pct50": 28.0,
+ "vix": 23.8,
+ "bo_follow": 24.0,
+ "anchor": "QQQ",
+ "anchor_close": 638.94,
+ "picks_live": true,
+ "long_ok": true,
+ "short_ok": false,
+ "play": [
+  "做多：只有试仓闸门开，规则示范仓位为标准风险的 25%。",
+  "做空：阻力区：QQQ 已反弹到下降中的 21EMA 附近，规则容许空反弹失败的形态。做空形态只列作观察：Edge Lab 回测（2005–2016 年，约 3,600 只美股，每边扣 0.25% 成本），做空形态每笔平均 −0.17R 至 −0.54R，空头闸门开时也没有改善。",
+  "日历：下一个交易日（12-18）是季度四巫日。 12-24 圣诞前夕，13:00 提早收盘。",
+  "突破成功率只有 24%：突破正在失败，规则暂停突破形态。",
+  "近 25 日有 7 个派发日，机构仍在卖。",
+  "有 10 只“堕落龙头”（过去一年升幅仍大，但已跌离高位 25% 以上、失守 50 日线）：旧强势不构成入选理由。",
+  "开盘：小幅高开：规则不追开盘第一口价；条件是首 30 分钟站在开盘区间上半，而且没有跌回前一日收盘之下。"
+ ],
+ "picks": [
+  {
+   "ticker": "HAE",
+   "name": "",
+   "side": "做多",
+   "tier": "A 级",
+   "setup": "VCP＋抗跌强势",
+   "sector": "医疗",
+   "close": 131.07,
+   "trigger": 129.49,
+   "stop": 121.76,
+   "dist": 1.2,
+   "risk": 6.0,
+   "earn": "02-04",
+   "missing": "",
+   "why": "VCP 3T 12→7→5%，量缩比 0.80，底部 28 日；指数见顶以来 +26.6%，RS 线创新高；RS 98，医疗板块排第 8，U/D 量比 1.21",
+   "fund": "",
+   "live": true,
+   "rs": 98.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "板块"
+   ],
+   "earn_td": 35
+  },
+  {
+   "ticker": "A",
+   "name": "",
+   "side": "做多",
+   "tier": "A 级",
+   "setup": "VCP＋抗跌强势",
+   "sector": "医疗",
+   "close": 183.41,
+   "trigger": 186.52,
+   "stop": 172.68,
+   "dist": -1.7,
+   "risk": 7.4,
+   "earn": "02-24",
+   "missing": "",
+   "why": "VCP 2T 7→7%，量缩比 0.78，底部 15 日；指数见顶以来 +8.3%，RS 线创新高；RS 97，医疗板块排第 8，U/D 量比 0.95",
+   "fund": "",
+   "live": true,
+   "rs": 97.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板块",
+    "资金"
+   ],
+   "earn_td": 49
+  },
+  {
+   "ticker": "SN",
+   "name": "",
+   "side": "做多",
+   "tier": "A 级",
+   "setup": "回调",
+   "sector": "非必需消费",
+   "close": 242.65,
+   "trigger": 248.8,
+   "stop": 236.08,
+   "dist": -2.5,
+   "risk": 5.1,
+   "earn": "02-10",
+   "missing": "",
+   "why": "回调到 21EMA，近 3 日成交低于平均；RS 99，非必需消费板块排第 4，U/D 量比 1.58",
+   "fund": "",
+   "live": true,
+   "rs": 99.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "收缩",
+    "成交"
+   ],
+   "earn_td": 39
+  },
+  {
+   "ticker": "VLTO",
+   "name": "",
+   "side": "做多",
+   "tier": "A 级",
+   "setup": "回调",
+   "sector": "工业",
+   "close": 114.6,
+   "trigger": 118.25,
+   "stop": 112.23,
+   "dist": -3.1,
+   "risk": 5.1,
+   "earn": "02-02",
+   "missing": "",
+   "why": "回调到 50 日线，近 3 日成交低于平均；RS 90，工业板块排第 3，U/D 量比 1.57",
+   "fund": "",
+   "live": true,
+   "rs": 90.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "收缩",
+    "成交"
+   ],
+   "earn_td": 33
+  },
+  {
+   "ticker": "SIGI",
+   "name": "",
+   "side": "做多",
+   "tier": "A 级",
+   "setup": "回调",
+   "sector": "金融",
+   "close": 99.41,
+   "trigger": 101.85,
+   "stop": 97.22,
+   "dist": -2.4,
+   "risk": 4.5,
+   "earn": "01-28",
+   "missing": "",
+   "why": "回调到 50 日线，近 3 日成交低于平均；RS 85，金融板块排第 10，U/D 量比 1.55",
+   "fund": "",
+   "live": true,
+   "rs": 85.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板块",
+    "收缩"
+   ],
+   "earn_td": 30
+  }
+ ],
+ "bgrade": [
+  {
+   "ticker": "LIVN",
+   "name": "",
+   "side": "做多",
+   "tier": "B 级",
+   "setup": "回调",
+   "sector": "医疗",
+   "close": 96.75,
+   "trigger": 99.44,
+   "stop": 95.79,
+   "dist": -2.7,
+   "risk": 3.7,
+   "earn": "02-24",
+   "missing": "同板块已有 2 只（医疗）",
+   "why": "回调到 21EMA，近 3 日成交低于平均；RS 97，医疗板块排第 8，U/D 量比 1.27",
+   "fund": "",
+   "live": false,
+   "rs": 97.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板块",
+    "成交"
+   ],
+   "earn_td": 49
+  },
+  {
+   "ticker": "ANF",
+   "name": "",
+   "side": "做多",
+   "tier": "B 级",
+   "setup": "收窄＋抗跌强势",
+   "sector": "非必需消费",
+   "close": 181.77,
+   "trigger": 186.7,
+   "stop": 171.76,
+   "dist": -2.6,
+   "risk": 8.0,
+   "earn": "03-03",
+   "missing": "10 日低位距入场价超过 8%：等形态再收窄",
+   "why": "10 日波动幅度收到 8.8%（半年内第 5 百分位），量缩比 0.82；指数见顶以来 +28.6%，RS 线创新高；RS 99，非必需消费板块排第 4，U/D 量比 1.66",
+   "fund": "",
+   "live": false,
+   "rs": 99.0,
+   "npass": 8,
+   "nck": 8,
+   "fails": [],
+   "earn_td": 54
+  },
+  {
+   "ticker": "WMG",
+   "name": "",
+   "side": "做多",
+   "tier": "B 级",
+   "setup": "收窄＋回调",
+   "sector": "通讯",
+   "close": 33.13,
+   "trigger": 34.5,
+   "stop": 32.0,
+   "dist": -4.0,
+   "risk": 7.2,
+   "earn": "02-04",
+   "missing": "距触发价还有 3.9%",
+   "why": "10 日波动幅度收到 7.0%（半年内第 14 百分位），量缩比 0.77；回调到 21EMA，近 3 日成交低于平均；RS 94，通讯板块排第 1，U/D 量比 1.86",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "距离"
+   ],
+   "earn_td": 35
+  },
+  {
+   "ticker": "THC",
+   "name": "",
+   "side": "做多",
+   "tier": "B 级",
+   "setup": "VCP＋抗跌强势",
+   "sector": "医疗",
+   "close": 287.87,
+   "trigger": 284.94,
+   "stop": 264.84,
+   "dist": 1.0,
+   "risk": 7.1,
+   "earn": "02-10",
+   "missing": "现价距形态低位 8.3%，超过 8%：等回到触发价附近",
+   "why": "VCP 4T 8→12→8→7%，量缩比 0.78，底部 28 日；指数见顶以来 +11.4%，RS 线创新高；RS 94，医疗板块排第 8，U/D 量比 1.15",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板块",
+    "资金"
+   ],
+   "earn_td": 39
+  },
+  {
+   "ticker": "RVTY",
+   "name": "",
+   "side": "做多",
+   "tier": "B 级",
+   "setup": "收窄",
+   "sector": "医疗",
+   "close": 156.16,
+   "trigger": 158.17,
+   "stop": 145.51,
+   "dist": -1.3,
+   "risk": 8.0,
+   "earn": "02-01",
+   "missing": "10 日低位距入场价超过 8%：等形态再收窄",
+   "why": "10 日波动幅度收到 8.7%（半年内第 23 百分位），量缩比 0.64；RS 96，医疗板块排第 8，U/D 量比 0.97",
+   "fund": "",
+   "live": false,
+   "rs": 96.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板块",
+    "资金"
+   ],
+   "earn_td": 32
+  },
+  {
+   "ticker": "VRSN",
+   "name": "",
+   "side": "做多",
+   "tier": "B 级",
+   "setup": "收窄＋回调＋抗跌强势",
+   "sector": "科技",
+   "close": 327.73,
+   "trigger": 344.22,
+   "stop": 318.4,
+   "dist": -4.8,
+   "risk": 7.5,
+   "earn": "02-04",
+   "missing": "距触发价还有 4.7%",
+   "why": "10 日波动幅度收到 7.3%（半年内第 17 百分位），量缩比 0.80；回调到 21EMA，近 3 日成交低于平均；指数见顶以来 +11.8%，RS 线创新高；RS 94，科技板块排第 6，U/D 量比 1.97",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板块",
+    "距离"
+   ],
+   "earn_td": 35
+  },
+  {
+   "ticker": "IDXX",
+   "name": "",
+   "side": "做多",
+   "tier": "B 级",
+   "setup": "收窄＋回调",
+   "sector": "医疗",
+   "close": 699.07,
+   "trigger": 730.58,
+   "stop": 680.58,
+   "dist": -4.3,
+   "risk": 6.8,
+   "earn": "02-01",
+   "missing": "距触发价还有 4.2%",
+   "why": "10 日波动幅度收到 6.6%（半年内第 25 百分位），量缩比 0.75；回调到 21EMA，近 3 日成交低于平均；RS 92，医疗板块排第 8，U/D 量比 1.37",
+   "fund": "",
+   "live": false,
+   "rs": 92.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板块",
+    "距离"
+   ],
+   "earn_td": 32
+  },
+  {
+   "ticker": "MOH",
+   "name": "",
+   "side": "做多",
+   "tier": "B 级",
+   "setup": "收窄",
+   "sector": "医疗",
+   "close": 221.4,
+   "trigger": 223.51,
+   "stop": 205.63,
+   "dist": -0.9,
+   "risk": 8.0,
+   "earn": "02-03",
+   "missing": "10 日低位距入场价超过 8%：等形态再收窄",
+   "why": "10 日波动幅度收到 9.2%（半年内第 15 百分位），量缩比 0.79；RS 85，医疗板块排第 8，U/D 量比 1.17",
+   "fund": "",
+   "live": false,
+   "rs": 85.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板块",
+    "资金"
+   ],
+   "earn_td": 34
+  },
+  {
+   "ticker": "CBOE",
+   "name": "",
+   "side": "做多",
+   "tier": "B 级",
+   "setup": "回调",
+   "sector": "金融",
+   "close": 363.55,
+   "trigger": 378.42,
+   "stop": 360.3,
+   "dist": -3.9,
+   "risk": 4.8,
+   "earn": "02-05",
+   "missing": "距触发价还有 3.8%",
+   "why": "回调到 21EMA，近 3 日成交低于平均；RS 95，金融板块排第 10，U/D 量比 1.66",
+   "fund": "",
+   "live": false,
+   "rs": 95.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板块",
+    "距离"
+   ],
+   "earn_td": 36
+  },
+  {
+   "ticker": "EXLS",
+   "name": "",
+   "side": "做多",
+   "tier": "B 级",
+   "setup": "回调",
+   "sector": "工业",
+   "close": 42.39,
+   "trigger": 44.73,
+   "stop": 41.47,
+   "dist": -5.2,
+   "risk": 7.3,
+   "earn": "02-23",
+   "missing": "距触发价还有 5.1%",
+   "why": "回调到 50 日线，近 3 日成交低于平均；RS 91，工业板块排第 3，U/D 量比 1.26",
+   "fund": "",
+   "live": false,
+   "rs": 91.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "收缩",
+    "距离"
+   ],
+   "earn_td": 48
+  }
+ ],
+ "timeline": [
+  {
+   "et": "07:30",
+   "hk": "20:30",
+   "next": false,
+   "what": "系统开盘前更新（盘前价格重算）",
+   "kind": "系统",
+   "code": "me"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★★ Initial Jobless Clm *",
+   "kind": "数据",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★★ Philly Fed Business Indx*",
+   "kind": "数据",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★ Build Permits: Change MM",
+   "kind": "数据",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★ Jobless Clm 4Wk Avg *",
+   "kind": "数据",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★ Housing Starts Number",
+   "kind": "数据",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★ Cont Jobless Clm *",
+   "kind": "数据",
+   "code": "data"
+  },
+  {
+   "et": "09:00",
+   "hk": "22:00",
+   "next": false,
+   "what": "ACN 公布业绩（开盘前；大型股）",
+   "kind": "财报",
+   "code": "earn"
+  },
+  {
+   "et": "09:30",
+   "hk": "22:30",
+   "next": false,
+   "what": "美股开盘",
+   "kind": "市场",
+   "code": "mkt"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "开盘首 30 分钟完结（开盘情景判定）",
+   "kind": "市场",
+   "code": "mkt"
+  },
+  {
+   "et": "16:00",
+   "hk": "05:00",
+   "next": true,
+   "what": "美股收盘",
+   "kind": "市场",
+   "code": "mkt"
+  },
+  {
+   "et": "16:05",
+   "hk": "05:05",
+   "next": true,
+   "what": "MU 公布业绩（收盘后；大型股）",
+   "kind": "财报",
+   "code": "earn"
+  },
+  {
+   "et": "16:05",
+   "hk": "05:05",
+   "next": true,
+   "what": "NKE 公布业绩（收盘后；大型股）",
+   "kind": "财报",
+   "code": "earn"
+  }
+ ],
+ "sectors": [
+  {
+   "code": "XLC",
+   "name": "通讯",
+   "r21": 1.9,
+   "r63": -2.8,
+   "ex21": 7.8,
+   "pct50": 65.0
+  },
+  {
+   "code": "XLRE",
+   "name": "房地产",
+   "r21": -1.1,
+   "r63": 2.8,
+   "ex21": 4.8,
+   "pct50": 47.0
+  },
+  {
+   "code": "XLI",
+   "name": "工业",
+   "r21": -3.3,
+   "r63": -5.0,
+   "ex21": 2.6,
+   "pct50": 32.0
+  },
+  {
+   "code": "XLY",
+   "name": "非必需消费",
+   "r21": -4.1,
+   "r63": 2.0,
+   "ex21": 1.8,
+   "pct50": 21.0
+  },
+  {
+   "code": "XLU",
+   "name": "公用",
+   "r21": -4.9,
+   "r63": 1.4,
+   "ex21": 1.0,
+   "pct50": 18.0
+  },
+  {
+   "code": "XLK",
+   "name": "科技",
+   "r21": -5.0,
+   "r63": -16.7,
+   "ex21": 0.9,
+   "pct50": 34.0
+  },
+  {
+   "code": "XLP",
+   "name": "必需消费",
+   "r21": -5.3,
+   "r63": 5.8,
+   "ex21": 0.6,
+   "pct50": 33.0
+  },
+  {
+   "code": "XLV",
+   "name": "医疗",
+   "r21": -6.1,
+   "r63": 4.9,
+   "ex21": -0.2,
+   "pct50": 44.0
+  },
+  {
+   "code": "XLB",
+   "name": "原材料",
+   "r21": -6.9,
+   "r63": -5.0,
+   "ex21": -0.9,
+   "pct50": 12.0
+  },
+  {
+   "code": "XLF",
+   "name": "金融",
+   "r21": -8.6,
+   "r63": -4.5,
+   "ex21": -2.7,
+   "pct50": 11.0
+  },
+  {
+   "code": "XLE",
+   "name": "能源",
+   "r21": -10.2,
+   "r63": -10.8,
+   "ex21": -4.3,
+   "pct50": 0.0
+  }
+ ],
+ "open_utc": "2026-12-17T14:30:00Z",
+ "open_hk": "22:30",
+ "trig": [
+  {
+   "dir": "up",
+   "what": "收盘重上 21EMA 650.83",
+   "dist": -0.0,
+   "mean": "试仓闸门的价格条件（另需分数 ≥ 40，现 23）"
+  },
+  {
+   "dir": "up",
+   "what": "收盘重上 50 日线 681.33",
+   "dist": 4.6,
+   "mean": "多头闸门的价格条件（另需 Regime A 或 B）"
+  },
+  {
+   "dir": "up",
+   "what": "收盘重上 200 日线 686.51",
+   "dist": 5.4,
+   "mean": "长线分界；重上之前，反弹先当阻力看"
+  }
+ ],
+ "short_watch_only": true,
+ "avoid": [
+  {
+   "src": "bt",
+   "text": "做空形态：只列作观察。做空形态每笔平均 −0.17R 至 −0.54R，空头闸门开时也没有改善。"
+  },
+  {
+   "src": "bt",
+   "text": "突破成功率只有 24%：不追新高突破的翌日开盘价。新高突破后翌日开盘追入，每笔平均 −0.13R 至 −0.29R。"
+  }
+ ],
+ "evidence_src": "Edge Lab 回测（2005–2016 年，约 3,600 只美股，每边扣 0.25% 成本）",
+ "ledger": {
+  "top": {
+   "n": 50,
+   "pending": 5,
+   "triggered": 25,
+   "open": 14,
+   "trigger_rate": 0.5555555555555556,
+   "hit2r_rate": 0.18181818181818182,
+   "avg_r": -0.8692727272727272,
+   "closed": 11
+  },
+  "top_gate_open": {
+   "n": 24,
+   "pending": 4,
+   "triggered": 13,
+   "open": 7,
+   "trigger_rate": 0.65,
+   "hit2r_rate": 0.16666666666666666,
+   "avg_r": -0.537,
+   "closed": 6
+  },
+  "top_gate_closed": {
+   "n": 26,
+   "pending": 1,
+   "triggered": 12,
+   "open": 7,
+   "trigger_rate": 0.48,
+   "hit2r_rate": 0.2,
+   "avg_r": -1.268,
+   "closed": 5
+  },
+  "other": {
+   "n": 504,
+   "pending": 58,
+   "triggered": 173,
+   "open": 60,
+   "trigger_rate": 0.38789237668161436,
+   "hit2r_rate": 0.1504424778761062,
+   "avg_r": -0.9857610619469027,
+   "closed": 113
+  },
+  "min_sample": 10
+ },
+ "last_session": {
+  "date": "2026-12-16",
+  "triggered": [
+   "HAE"
+  ],
+  "target": [
+   "FCX（空）"
+  ],
+  "invalidated": [
+   "LH",
+   "PCTY",
+   "SIGI"
+  ],
+  "expired": []
+ }
+}

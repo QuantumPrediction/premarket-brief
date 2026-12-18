@@ -1,0 +1,774 @@
+{
+ "run_id": "2026-12-15_run1215-0735ET",
+ "brief_date": "2026-12-15",
+ "asof": "2026-12-14",
+ "run_et": "2026-12-15 07:35",
+ "run_hk": "2026-12-15 20:35",
+ "regime": "E",
+ "regime_name": "Downtrend",
+ "side": "Short gate open, middle of range",
+ "verdict": "Model market framework (E grade): the rules’ illustrative exposure limit is zero, and every setup is listed for observation only. For research reference only.",
+ "cycle": "In correction; rally attempt day 1 5-day",
+ "short_timing": "Middle of range: new short setups need a bounce to resistance first",
+ "score": 23.7,
+ "score_prev": 30.2,
+ "score_5": 35.1,
+ "score_txt": "24",
+ "score_prev_txt": "30",
+ "score_5_txt": "35",
+ "regime_raw": "E",
+ "regime_held": false,
+ "gates": {
+  "long": false,
+  "pilot": false,
+  "short": true,
+  "oversold": false
+ },
+ "event_day": false,
+ "n_long": 0,
+ "n_short": 0,
+ "universe": 918,
+ "long_candidates": 76,
+ "pct50": 35.0,
+ "vix": 24.6,
+ "bo_follow": 33.0,
+ "anchor": "QQQ",
+ "anchor_close": 631.8,
+ "picks_live": false,
+ "long_ok": false,
+ "short_ok": false,
+ "play": [
+  "Longs: the long and pilot gates are both closed, so long setups are listed for observation only; the “relative strength” list often holds the next leaders.",
+  "Shorts: Middle of range: new short setups need a bounce to resistance first. Short setups are watch only: in the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way) they averaged −0.17R to −0.54R per trade, and did no better when the short gate was open.",
+  "Rally attempt: next session is day 16; the FTD window is open, watch for a gain ≥ 1.25% on rising volume.",
+  "Breakout success rate only 33%: breakouts are failing, so the rules pause breakout setups.",
+  "Last 25 sessions: 6 distribution days; institutions are still selling.",
+  "There are 10 “fallen leaders” (still up a lot over the year, but more than 25% off the high and below the 50-day MA): past strength is not a reason to list them.",
+  "Open: Small gap up: the rules do not chase the first print; the condition is holding the upper half of the opening range for 30 minutes without falling back below the prior close."
+ ],
+ "picks": [
+  {
+   "ticker": "WMG",
+   "name": "",
+   "side": "Long",
+   "tier": "Ready",
+   "setup": "VCP+Pullback+Relative strength",
+   "sector": "Communication",
+   "close": 33.3,
+   "trigger": 33.38,
+   "stop": 31.61,
+   "dist": -0.2,
+   "risk": 5.3,
+   "earn": "02-04",
+   "missing": "",
+   "why": "VCP 2T 5→5%, volume dry-up 0.78, base 16 days; Pulled back to 21EMA; volume below average for the last 3 days; Since the index top +20.6%; RS line at a new high; RS 93, Communication Sector rank 1, U/D volume ratio 1.88",
+   "fund": "",
+   "live": false,
+   "rs": 93.0,
+   "npass": 8,
+   "nck": 8,
+   "fails": [],
+   "earn_td": 37
+  },
+  {
+   "ticker": "CART",
+   "name": "",
+   "side": "Long",
+   "tier": "Ready",
+   "setup": "Tightening+Pullback",
+   "sector": "Consumer Staples",
+   "close": 56.44,
+   "trigger": 57.75,
+   "stop": 55.33,
+   "dist": -2.3,
+   "risk": 4.2,
+   "earn": "02-04",
+   "missing": "",
+   "why": "10-day range narrowed to 3.7% (percentile 5 in the last 6 months), volume dry-up 0.40; Pulled back to 50-day MA; volume below average for the last 3 days; RS 94, Consumer Staples Sector rank 3, U/D volume ratio 1.25",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 8,
+   "nck": 8,
+   "fails": [],
+   "earn_td": 37
+  },
+  {
+   "ticker": "V",
+   "name": "",
+   "side": "Long",
+   "tier": "Ready",
+   "setup": "Tightening+Relative strength",
+   "sector": "Financials",
+   "close": 428.69,
+   "trigger": 441.93,
+   "stop": 421.25,
+   "dist": -3.0,
+   "risk": 4.7,
+   "earn": "01-26",
+   "missing": "",
+   "why": "10-day range narrowed to 4.2% (percentile 13 in the last 6 months), volume dry-up 0.84; Since the index top +15.7%; RS line at a new high; RS 95, Financials Sector rank 9, U/D volume ratio 1.36",
+   "fund": "",
+   "live": false,
+   "rs": 95.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 30
+  },
+  {
+   "ticker": "HAE",
+   "name": "",
+   "side": "Long",
+   "tier": "Ready",
+   "setup": "VCP+Relative strength",
+   "sector": "Health Care",
+   "close": 127.0,
+   "trigger": 129.49,
+   "stop": 121.76,
+   "dist": -1.9,
+   "risk": 6.0,
+   "earn": "02-04",
+   "missing": "",
+   "why": "VCP 3T 12→7→5%, volume dry-up 0.75, base 26 days; Since the index top +22.7%; RS line at a new high; RS 98, Health Care Sector rank 7, U/D volume ratio 1.08",
+   "fund": "",
+   "live": false,
+   "rs": 98.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Money flow"
+   ],
+   "earn_td": 37
+  },
+  {
+   "ticker": "LH",
+   "name": "",
+   "side": "Long",
+   "tier": "Ready",
+   "setup": "Pullback+Relative strength",
+   "sector": "Health Care",
+   "close": 375.32,
+   "trigger": 385.04,
+   "stop": 372.65,
+   "dist": -2.5,
+   "risk": 3.2,
+   "earn": "02-23",
+   "missing": "",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; Since the index top +20.4%; RS line at a new high; RS 97, Health Care Sector rank 7, U/D volume ratio 1.72",
+   "fund": "",
+   "live": false,
+   "rs": 97.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Volume"
+   ],
+   "earn_td": 50
+  },
+  {
+   "ticker": "GLPI",
+   "name": "",
+   "side": "Short",
+   "tier": "Ready",
+   "setup": "Pullback to resistance",
+   "sector": "Real Estate",
+   "close": 37.36,
+   "trigger": 36.42,
+   "stop": 37.96,
+   "dist": 2.6,
+   "risk": 4.2,
+   "earn": "02-18",
+   "missing": "",
+   "why": "Stage 4, bounced to the falling 21EMA, RS 27, Real Estate Sector rank 2, U/D volume ratio 0.89",
+   "fund": "",
+   "live": false,
+   "rs": 27.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 47
+  },
+  {
+   "ticker": "F",
+   "name": "",
+   "side": "Short",
+   "tier": "Ready",
+   "setup": "Pullback to resistance",
+   "sector": "Consumer Discretionary",
+   "close": 11.58,
+   "trigger": 11.3,
+   "stop": 11.98,
+   "dist": 2.5,
+   "risk": 6.0,
+   "earn": "02-10",
+   "missing": "",
+   "why": "Stage 4, bounced to the falling 21EMA, RS 29, Consumer Discretionary Sector rank 5, U/D volume ratio 0.89",
+   "fund": "",
+   "live": false,
+   "rs": 29.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 41
+  }
+ ],
+ "bgrade": [
+  {
+   "ticker": "EW",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback+Relative strength",
+   "sector": "Health Care",
+   "close": 105.5,
+   "trigger": 108.28,
+   "stop": 104.36,
+   "dist": -2.6,
+   "risk": 3.6,
+   "earn": "02-09",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; Since the index top +22.0%; RS line at a new high; RS 94, Health Care Sector rank 7, U/D volume ratio 1.52",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Volume"
+   ],
+   "earn_td": 40
+  },
+  {
+   "ticker": "VRSN",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback+Relative strength",
+   "sector": "Technology",
+   "close": 328.19,
+   "trigger": 329.82,
+   "stop": 318.63,
+   "dist": -0.5,
+   "risk": 3.4,
+   "earn": "02-04",
+   "missing": "Ready slots full (5 names), ranked lower",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; Since the index top +12.0%; RS line at a new high; RS 94, Technology Sector rank 11, U/D volume ratio 2.13",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Volume"
+   ],
+   "earn_td": 37
+  },
+  {
+   "ticker": "MCK",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Health Care",
+   "close": 1054.81,
+   "trigger": 1084.12,
+   "stop": 1045.68,
+   "dist": -2.7,
+   "risk": 3.5,
+   "earn": "02-03",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 91, Health Care Sector rank 7, U/D volume ratio 1.48",
+   "fund": "",
+   "live": false,
+   "rs": 91.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Volume"
+   ],
+   "earn_td": 36
+  },
+  {
+   "ticker": "DIS",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Relative strength",
+   "sector": "Communication",
+   "close": 132.21,
+   "trigger": 134.02,
+   "stop": 130.0,
+   "dist": -1.4,
+   "risk": 3.0,
+   "earn": "02-01",
+   "missing": "Only on the relative-strength list; no contraction or breakout pattern yet",
+   "why": "Since the index top +27.1%; RS line at a new high; RS 97, Communication Sector rank 1, U/D volume ratio 2.14",
+   "fund": "",
+   "live": false,
+   "rs": 97.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Volume"
+   ],
+   "earn_td": 34
+  },
+  {
+   "ticker": "USFD",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Relative strength",
+   "sector": "Consumer Staples",
+   "close": 112.57,
+   "trigger": 115.95,
+   "stop": 112.17,
+   "dist": -2.9,
+   "risk": 3.3,
+   "earn": "02-11",
+   "missing": "Only on the relative-strength list; no contraction or breakout pattern yet",
+   "why": "Since the index top +16.6%; RS line at a new high; RS 97, Consumer Staples Sector rank 3, U/D volume ratio 1.33",
+   "fund": "",
+   "live": false,
+   "rs": 97.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Volume"
+   ],
+   "earn_td": 42
+  },
+  {
+   "ticker": "PFGC",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Relative strength",
+   "sector": "Consumer Staples",
+   "close": 112.64,
+   "trigger": 115.29,
+   "stop": 111.61,
+   "dist": -2.3,
+   "risk": 3.2,
+   "earn": "02-03",
+   "missing": "Only on the relative-strength list; no contraction or breakout pattern yet",
+   "why": "Since the index top +20.1%; RS line at a new high; RS 94, Consumer Staples Sector rank 3, U/D volume ratio 1.22",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Contraction"
+   ],
+   "earn_td": 36
+  },
+  {
+   "ticker": "MA",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Tightening+Pullback+Relative strength",
+   "sector": "Financials",
+   "close": 656.65,
+   "trigger": 682.84,
+   "stop": 651.73,
+   "dist": -3.8,
+   "risk": 4.6,
+   "earn": "01-28",
+   "missing": "Distance to trigger 3.7%",
+   "why": "10-day range narrowed to 4.1% (percentile 9 in the last 6 months), volume dry-up 0.81; Pulled back to 21EMA; volume below average for the last 3 days; Since the index top +15.9%; RS line at a new high; RS 93, Financials Sector rank 9, U/D volume ratio 1.47",
+   "fund": "",
+   "live": false,
+   "rs": 93.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Distance"
+   ],
+   "earn_td": 32
+  },
+  {
+   "ticker": "CBOE",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Financials",
+   "close": 367.36,
+   "trigger": 383.38,
+   "stop": 363.84,
+   "dist": -4.2,
+   "risk": 5.1,
+   "earn": "02-05",
+   "missing": "Distance to trigger 4.1%",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 96, Financials Sector rank 9, U/D volume ratio 1.83",
+   "fund": "",
+   "live": false,
+   "rs": 96.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Distance"
+   ],
+   "earn_td": 38
+  },
+  {
+   "ticker": "EXLS",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Industrials",
+   "close": 43.89,
+   "trigger": 45.35,
+   "stop": 43.62,
+   "dist": -3.2,
+   "risk": 3.8,
+   "earn": "02-23",
+   "missing": "Distance to trigger 3.1%",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 95, Industrials Sector rank 6, U/D volume ratio 1.41",
+   "fund": "",
+   "live": false,
+   "rs": 95.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Distance"
+   ],
+   "earn_td": 50
+  },
+  {
+   "ticker": "EXPO",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Relative strength",
+   "sector": "Industrials",
+   "close": 93.55,
+   "trigger": 95.23,
+   "stop": 92.14,
+   "dist": -1.8,
+   "risk": 3.2,
+   "earn": "02-04",
+   "missing": "Only on the relative-strength list; no contraction or breakout pattern yet",
+   "why": "Since the index top +35.2%; RS line at a new high; RS 98, Industrials Sector rank 6, U/D volume ratio 2.90",
+   "fund": "",
+   "live": false,
+   "rs": 98.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Volume"
+   ],
+   "earn_td": 37
+  }
+ ],
+ "timeline": [
+  {
+   "et": "07:30",
+   "hk": "20:30",
+   "next": false,
+   "what": "Automated Pre-Market Refresh (Gap & Level Recalculation)",
+   "kind": "System",
+   "code": "me"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★★ NY Fed Manufacturing*",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★★ PPI exFood/Energy YY",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★★ PPI exFood/Energy MM",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★★ PPI Final Demand MM",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★★ PPI ex Food/Energy/Tr YY",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★★ PPI ex Food/Energy/Tr MM",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "08:30",
+   "hk": "21:30",
+   "next": false,
+   "what": "★★ PPI Final Demand YY",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "09:30",
+   "hk": "22:30",
+   "next": false,
+   "what": "US open",
+   "kind": "Market",
+   "code": "mkt"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "First 30 minutes complete (opening scenario check)",
+   "kind": "Market",
+   "code": "mkt"
+  },
+  {
+   "et": "16:00",
+   "hk": "05:00",
+   "next": true,
+   "what": "US close",
+   "kind": "Market",
+   "code": "mkt"
+  },
+  {
+   "et": "16:05",
+   "hk": "05:05",
+   "next": true,
+   "what": "NDSN reports (after close; Large cap)",
+   "kind": "Earnings",
+   "code": "earn"
+  }
+ ],
+ "sectors": [
+  {
+   "code": "XLC",
+   "name": "Communication",
+   "r21": 1.2,
+   "r63": -4.2,
+   "ex21": 9.1,
+   "pct50": 70.0
+  },
+  {
+   "code": "XLRE",
+   "name": "Real Estate",
+   "r21": -1.8,
+   "r63": 1.9,
+   "ex21": 6.0,
+   "pct50": 58.0
+  },
+  {
+   "code": "XLP",
+   "name": "Consumer Staples",
+   "r21": -2.2,
+   "r63": 7.1,
+   "ex21": 5.7,
+   "pct50": 52.0
+  },
+  {
+   "code": "XLU",
+   "name": "Utilities",
+   "r21": -3.8,
+   "r63": 2.8,
+   "ex21": 4.1,
+   "pct50": 30.0
+  },
+  {
+   "code": "XLY",
+   "name": "Consumer Discretionary",
+   "r21": -4.2,
+   "r63": 4.3,
+   "ex21": 3.7,
+   "pct50": 40.0
+  },
+  {
+   "code": "XLI",
+   "name": "Industrials",
+   "r21": -4.3,
+   "r63": -3.7,
+   "ex21": 3.6,
+   "pct50": 46.0
+  },
+  {
+   "code": "XLV",
+   "name": "Health Care",
+   "r21": -5.0,
+   "r63": 6.8,
+   "ex21": 2.9,
+   "pct50": 44.0
+  },
+  {
+   "code": "XLB",
+   "name": "Materials",
+   "r21": -6.2,
+   "r63": -2.8,
+   "ex21": 1.7,
+   "pct50": 26.0
+  },
+  {
+   "code": "XLF",
+   "name": "Financials",
+   "r21": -7.8,
+   "r63": -5.3,
+   "ex21": 0.1,
+   "pct50": 15.0
+  },
+  {
+   "code": "XLE",
+   "name": "Energy",
+   "r21": -9.4,
+   "r63": -11.1,
+   "ex21": -1.5,
+   "pct50": 3.0
+  },
+  {
+   "code": "XLK",
+   "name": "Technology",
+   "r21": -11.8,
+   "r63": -16.5,
+   "ex21": -4.0,
+   "pct50": 22.0
+  }
+ ],
+ "open_utc": "2026-12-15T14:30:00Z",
+ "open_hk": "22:30",
+ "trig": [
+  {
+   "dir": "up",
+   "what": "Close back above 21EMA 654.57",
+   "dist": 2.5,
+   "mean": "Price condition for the pilot gate (also needs score ≥ 40, now 24)"
+  },
+  {
+   "dir": "up",
+   "what": "Close back above 200-day MA 686.23",
+   "dist": 7.5,
+   "mean": "long-term divide; until it is regained, treat bounces as hitting resistance"
+  },
+  {
+   "dir": "up",
+   "what": "Close back above 50-day MA 686.34",
+   "dist": 7.5,
+   "mean": "Price condition for the long gate (also needs Regime A or B)"
+  },
+  {
+   "dir": "up",
+   "what": "FTD: from rally day 4, a one-day gain ≥ 1.25% on higher volume than the prior day",
+   "dist": null,
+   "mean": "Pilot gate opens (25% of standard risk); Next session is day 16"
+  },
+  {
+   "dir": "down",
+   "what": "Break below the correction low 606.23",
+   "dist": -5.0,
+   "mean": "Rally attempt void, count restarts"
+  }
+ ],
+ "short_watch_only": true,
+ "avoid": [
+  {
+   "src": "bt",
+   "text": "Short setups: watch only. In the backtest they averaged −0.17R to −0.54R per trade, and did no better when the short gate was open."
+  },
+  {
+   "src": "bt",
+   "text": "Breakout success rate only 33%: don’t chase the next open after a new-high breakout. In the backtest that entry averaged −0.13R to −0.29R per trade."
+  }
+ ],
+ "evidence_src": "the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way)",
+ "ledger": {
+  "top": {
+   "n": 46,
+   "pending": 7,
+   "triggered": 24,
+   "open": 17,
+   "trigger_rate": 0.6153846153846154,
+   "hit2r_rate": 0.14285714285714285,
+   "avg_r": -1.1940000000000002,
+   "closed": 7
+  },
+  "top_gate_open": {
+   "n": 20,
+   "pending": 0,
+   "triggered": 13,
+   "open": 11,
+   "trigger_rate": 0.65,
+   "hit2r_rate": 0.0,
+   "avg_r": -1.009,
+   "closed": 2
+  },
+  "top_gate_closed": {
+   "n": 26,
+   "pending": 7,
+   "triggered": 11,
+   "open": 6,
+   "trigger_rate": 0.5789473684210527,
+   "hit2r_rate": 0.2,
+   "avg_r": -1.268,
+   "closed": 5
+  },
+  "other": {
+   "n": 454,
+   "pending": 68,
+   "triggered": 162,
+   "open": 73,
+   "trigger_rate": 0.41968911917098445,
+   "hit2r_rate": 0.15730337078651685,
+   "avg_r": -1.049179775280899,
+   "closed": 89
+  },
+  "min_sample": 10
+ },
+ "last_session": {
+  "date": "2026-12-14",
+  "triggered": [
+   "AA (short)"
+  ],
+  "target": [],
+  "invalidated": [
+   "EHC",
+   "GLPI (short)",
+   "KTOS (short)",
+   "MCK"
+  ],
+  "expired": []
+ }
+}

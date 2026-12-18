@@ -1,0 +1,167 @@
+盤前簡報 2026-12-04（數據截至 2026-12-03 收市，執行 12-03 22:32 ET）
+Regime C 震盪｜只有試單閘門開｜分數 48（昨 48，5 日前 29）｜調整中，反彈嘗試第 8 日
+【結論】模型市況框架（C 級）：規則示範敞口上限為多頭 1 單位／空頭 0 單位，僅供研究參考。
+【一、模型市況框架】Regime C 震盪｜只有試單閘門開｜規則示範新倉上限：多頭 1 單位（Regime C 每日最多 1 單位）｜示範每單位風險 多頭 $188｜未平倉風險 0.00%／上限 2%｜多倉市值 0%／上限 30%
+【二、符合規則的技術形態】股票池 918 隻 → 做多候選 59 隻 → A 級 5、B 級 10、觀察 42、剔除 2（未有形態 17、清單太弱 13、距離太遠 6、失效位太遠 4、疑似收購鎖價 2、名額已滿 2）
+  做多 A 級：USFD（收窄＋新高突破，清單 8/8）｜ALLE（VCP，清單 7/8，不通過：板塊）｜PCTY（收窄，清單 7/8，不通過：板塊）｜EXEL（收窄＋回調，清單 7/8，不通過：板塊）｜HLT（回調，清單 7/8，不通過：成交）
+  做多 B 級：HAE（VCP＋回調；尚欠：A名額已滿（5 隻），排序在後）｜FDS（VCP；尚欠：A名額已滿（5 隻），排序在後）｜CVLT（新高突破＋抗跌強勢；尚欠：A名額已滿（5 隻），排序在後）｜ELF（新高突破＋抗跌強勢；尚欠：A名額已滿（5 隻），排序在後）｜PG（新高突破；尚欠：A名額已滿（5 隻），排序在後）｜CCEP（新高突破；尚欠：A名額已滿（5 隻），排序在後）｜WTRG（新高突破；尚欠：A名額已滿（5 隻），排序在後）｜CACI（新高突破；尚欠：同板塊已有 2 隻（工業））｜BDX（回調；尚欠：A名額已滿（5 隻），排序在後）｜VTRS（回調；尚欠：A名額已滿（5 隻），排序在後）
+  分散：A 級和持倉合共 5 隻，分佈在 4 個板塊：工業 2 隻（ALLE、PCTY）；必需消費 1 隻（USFD）；醫療 1 隻（EXEL）；非必需消費 1 隻（HLT）。
+  分散：名單和持倉之間沒有相關係數高於 0.75 的組合。
+  注意：2 隻股票今日沒有收市價，未列入掃描：TECH、VAL
+  與上一份名單（12-02）比較：新入選 EXEL、HLT；留在名單 USFD、ALLE、PCTY；跌出 RYAN（已不在任何做多名單）、SIGI（現在是觀察：A名額已滿（5 隻），排序在後；B 級名額已滿）
+  跟進：SIGI（12-02 列出，做多 A 級，觸發位 105.05，失效位 97.95）未觸發，現價距觸發價 -2.6%
+  跟進：RYAN（12-02 列出，做多 A 級，觸發位 48.76，失效位 45.79）12-03 觸發，持有第 1 日，+0.1R
+  跟進：PCTY（12-02 列出，做多 A 級，觸發位 184.04，失效位 170.01）12-03 觸發，持有第 1 日，-0.1R
+  跟進：XYL（11-25 列出，做空 A 級，觸發位 93.82，失效位 97.34）未觸發，12-01 先穿形態失效位，計劃作廢
+  跟進：PLD（11-25 列出，做空 A 級，觸發位 123.50，失效位 128.67）未觸發，現價距觸發價 +3.6%
+  跟進：HOG（11-25 列出，做多預備，觸發位 34.43，失效位 32.00）11-27 觸發，持有第 5 日，-0.4R
+  跟進：HBAN（11-25 列出，做空 A 級，觸發位 14.48，失效位 15.04）未觸發，11-27 先穿形態失效位，計劃作廢
+  跟進：AHR（11-25 列出，做多預備，觸發位 60.75，失效位 56.80）12-03 觸發，持有第 1 日，+0.0R
+  跟進：USFD（11-24 列出，做多預備，觸發位 110.79，失效位 104.97）11-25 觸發，持有第 6 日，+0.5R
+  跟進：SBAC（11-24 列出，做空 A 級，觸發位 169.83，失效位 176.26）未觸發，11-25 先穿形態失效位，計劃作廢
+  跟進：MRSH（11-24 列出，做多預備，觸發位 213.73，失效位 201.13）11-25 觸發，持有第 6 日，+0.0R
+  跟進：LH（11-24 列出，做多預備，觸發位 379.26，失效位 361.19）12-02 觸發，持有第 2 日，-0.1R
+  成績（3 個名單日）：做多首選（A 級或預備） 10 個，已觸發 8 個，其中失效 1 個，平均 -0.15R
+  成績（3 個名單日）：做多 B 級 27 個，已觸發 19 個，其中失效 4 個，平均 -0.03R
+  成績（3 個名單日）：做多全部候選（對照） 136 個，已觸發 91 個，其中失效 20 個，平均 -0.03R
+  成績（3 個名單日）：做空首選 4 個，已觸發 0 個，其中失效 0 個，平均 —
+  成績（3 個名單日）：做空全部候選（對照） 93 個，已觸發 7 個，其中失效 1 個，平均 +0.21R
+【三、每隻怎樣做】
+  USFD｜觸發位 113.57｜規則追價上限 119.13｜失效位 105.90（6.8%，10 日低位）｜24 股（倉位 2.7%）｜2R 128.92｜3R 136.60｜財報 02-11
+  ALLE｜觸發位 193.99｜規則追價上限 203.49｜失效位 182.34（6.0%，形態低位）｜16 股（倉位 3.1%）｜2R 217.29｜3R 228.94｜財報 02-16
+  PCTY｜觸發位 184.31｜規則追價上限 193.34｜失效位 170.01（7.8%，10 日低位）｜13 股（倉位 2.4%）｜2R 212.92｜3R 227.22｜財報 02-04
+  EXEL｜觸發位 69.07｜規則追價上限 72.45｜失效位 64.13（7.2%，10 日低位）｜37 股（倉位 2.6%）｜2R 78.95｜3R 83.89｜財報 02-09
+  HLT｜觸發位 374.99｜規則追價上限 393.35｜失效位 365.40（2.6%，3 日低位）｜19 股（倉位 7.1%）｜2R 394.18｜3R 403.77｜財報 —
+【近 10 日回顧】新到舊；同一日跑了幾次只列最後一次
+  12-04（五）｜分數 48｜Regime C｜閘門 試單開｜A 級：USFD、ALLE、PCTY、EXEL、HLT｜新入選 EXEL、HLT｜跌出 RYAN、SIGI（今次）
+  12-03（四）｜分數 49｜Regime C｜閘門 試單開｜A 級：USFD、RYAN、SIGI、ALLE、PCTY｜新入選 RYAN、SIGI、PCTY｜跌出 AHR、HOG、AIZ
+  12-02（三）｜分數 47｜Regime C｜沒有執行紀錄（分數按今日數據回算）
+  12-01（二）｜分數 44｜Regime D｜沒有執行紀錄（分數按今日數據回算）
+  11-30（一）｜分數 39｜Regime D｜沒有執行紀錄（分數按今日數據回算）
+  11-27（五）｜分數 29｜Regime E｜閘門 空頭開｜預備：USFD、AHR、HOG、AIZ、ALLE｜新入選 AHR、HOG｜跌出 LH、MRSH｜當日跑了 2 次
+  11-25（三）｜分數 24｜Regime E｜閘門 空頭開｜預備：LH、USFD、AIZ、ALLE、MRSH｜當日跑了 8 次
+  11-24（二）｜分數 18｜Regime E｜沒有執行紀錄（分數按今日數據回算）
+  11-23（一）｜分數 20｜Regime E｜沒有執行紀錄（分數按今日數據回算）
+  11-20（五）｜分數 18｜Regime E｜沒有執行紀錄（分數按今日數據回算）
+【模擬參數摘要（僅供參考，非交易指令）】簡報日 2026-12-04；規則示範上限：多頭 1 單位；系統開市前更新（盤前價格重算）會按盤前價重新判斷每組參數
+  上限內｜USFD｜買入｜止損限價單｜觸發價 113.58｜價格 114.10｜數量 22｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 105.89，子單期限 撤單前有效
+  後備　｜ALLE｜買入｜止損限價單｜觸發價 194.00｜價格 194.81｜數量 14｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 182.34，子單期限 撤單前有效
+  後備　｜PCTY｜買入｜止損限價單｜觸發價 184.32｜價格 185.50｜數量 12｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 170.01，子單期限 撤單前有效
+  後備　｜EXEL｜買入｜止損限價單｜觸發價 69.07｜價格 69.46｜數量 34｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 64.12，子單期限 撤單前有效
+  後備　｜HLT｜買入｜止損限價單｜觸發價 375.00｜價格 376.47｜數量 16｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 365.40，子單期限 撤單前有效
+【今晚時間表】香港時間（美東）；美股開市是香港時間 22:30
+  21:30（08:30）★★★ Private Payrolls
+  21:30（08:30）★★ Unemployment Rate
+  21:30（08:30）★★★ Government Payrolls
+  21:30（08:30）★★★ Manufacturing Payrolls
+  21:30（08:30）★★★ Non-Farm Payrolls
+  21:30（08:30）★ Continuing Jobless Claims
+  21:30（08:30）★★ Initial Jobless Claims
+  21:30（08:30）★★ Jobless Claims 4-Week Avg.
+  21:47（08:47）系統開市前更新（盤前價格重算）
+  22:30（09:30）美股開市
+  23:00（10:00）開市首 30 分鐘完結（開市情景判定）
+  23:00（10:00）★★ ISM Non-Manufacturing New Orders
+  23:00（10:00）★★ ISM Non-Manufacturing Employment
+  23:00（10:00）★★ ISM Non-Manufacturing Business Activity
+  23:00（10:00）★★ Durables Excluding Transport
+  23:00（10:00）★★ Durables Excluding Defense
+  23:00（10:00）★★ U Mich Sentiment Prelim
+  23:00（10:00）★★ U Mich 5-Yr Inf Prelim
+  23:00（10:00）★★ U Mich 1Yr Inf Prelim
+  23:00（10:00）★★ U Mich Conditions Prelim
+  23:00（10:00）★★ U Mich Expectations Prelim
+  23:00（10:00）★★ ISM Non-Manufacturing PMI
+  23:00（10:00）★★ ISM Non-Manufacturing Prices
+  05:00（翌日）（16:00）美股收市
+閘門：多頭 關，試單 開，空頭 關，超賣 否；空頭時機：不適用
+支柱：趨勢 29（5 日 +13），寬度 73（5 日 +18），風險偏好 50（5 日 +25），波動率 62（5 日 +62），利率與信貸 17（5 日 -33）
+QQQ 672.16；21EMA 665.94；50 日線 700.03；200 日線 684.97；上日高低 675.47/663.42；20 日低 606.23；52 週高 762.86（-11.9%）；ATR 21.02；派發日 6
+調整低位 606.23（11-20，距之前高位 -20.5%）；數據日是反彈第 8 日，未有 FTD。
+開市參考：參考價 659.26（按 Nasdaq 100 期貨自收市以來的變動推算），缺口 -1.92%，相當於 -0.61 ATR。
+寬度：>50 日線 61%，>200 日線 55%，>20 日線 60%（5 日前 45%）；新高 31 / 新低 15；突破成功率 47%（55 個）
+波動與利率：VIX 18.5；VXN 26.5；VIX/VIX3M 0.91；10 年期 5.08%；短端利率（13 週國庫券）三個月 +47bp，市場正在消化加息。
+自收市以來：Nasdaq 100 期貨 -1.92%；S&P 500 期貨 -0.97%；Russell 2000 期貨 -0.44%；VIX —；10 年期孳息 —；美元指數 -0.01%；原油 -0.56%；黃金 -1.34%；Bitcoin +0.01%
+板塊 1 個月：XLC +7.1%，XLP +3.1%，XLY +2.9%，XLU +2.8%，XLI +0.6%，XLRE +0.5%，XLB -0.7%，XLV -0.8%，XLF -1.0%，XLK -5.3%，XLE -5.8%
+最強行業組別：Industrial Conglomerates；Air Freight & Logistics；Household Products；Insurance Brokers；Data Processing & Outsourced Services｜最弱：Oil & Gas Equipment & Services；Consumer Finance；Agricultural Products & Services；Regional Banks；Technology Hardware, Storage & Peripherals
+龍頭：NVDA(S4,RS3)，MU(S3,RS32)，AMD(S3,RS77)，AAPL(S2,RS80)，SPCX(S—,RS28)，TSLA(S2,RS69)，META(S3,RS45)，MSFT(S3,RS33)，SNDK(S4,RS21)，AMZN(S2,RS60)，GOOGL(S4,RS25)，INTC(S4,RS39)，AVGO(S1,RS37)，MRVL(S3,RS31)，ORCL(S4,RS2)，PLTR(S3,RS70)，LITE(S4,RS15)，NBIS(S4,RS13)，BE(S1,RS65)，LLY(S2,RS88)
+做多觀察｜VCP: CRL, HAE, AVNT, ALLE, RVTY, CART, FDS｜High Tight Flag: APP｜收窄: PCTY, USFD, HOG, PTC, EXEL, DAL, PAG｜新高突破: PANW, BIIB, CVLT, QLYS, SAIC, CACI, ELF, CDW｜抗跌強勢: OKTA, SAIC, ELF, CVLT, LIVN, MSI, CDW, CHYM, R, SIRI, WAT, AMG｜回調: BDX, HAE, VTRS, COLM, SWK, HOG, RVTY, EXEL｜向上缺口: PANW, CRWD, FTNT, FFIV, BIIB, SAIC, IBM
+做空與迴避｜回抽阻力: KTOS, ALB, AA, APTV, TPL, SFM, CDE, ENS｜新跌破: RH, WAL, HWC, COO, HRL, FFIN, IBOC, FHN｜墮落龍頭: SNDK, MRVL, MU, DELL, HPE, PBF, ILMN, DINO, HALO, NTAP｜向下缺口: DXCM, MSTR, COIN
+昨日回顧：指數：Nasdaq 100 +0.9%，S&P 500 +0.0%，道指 -0.2%，Russell 2000 -0.1%，S&P 500 等權 +0.1%，半導體 +3.0%。 板塊：最強 科技 +1.8%、原材料 +1.2%、工業 +0.8%；最弱 通訊 -1.8%、能源 -1.3%、金融 -1.1%。 寬度：上升 501 隻，下跌 409 隻；52 週新高 31，新低 15；Stage 2 股票佔 34%（5 日前 29%，20 日前 35%）。 龍頭：升幅最大 SNDK +12.3%、NBIS +12.2%、AMD +7.1%；跌幅最大 META -2.9%、MSFT -2.0%、AMZN -1.4%。
+財報反應：KR +1.2%（勝預期，升）；DG +0.5%（反應平淡）；HRL -11.6%（遜預期，跌）；BF-B +1.7%（勝預期，升）；PVH +6.1%（勝預期，升）；SAIC +12.8%（勝預期，升）；VEEV -8.6%（勝預期但跌：弱）；PATH -12.5%（勝預期但跌：弱）；ULTA +0.4%（反應平淡）；COO +1.2%（反應平淡）
+12-04 財報：
+重點數據：★★★08:30 Private Payrolls；★★08:30 Unemployment Rate；★★★08:30 Government Payrolls；★★★08:30 Manufacturing Payrolls；★★★08:30 Non-Farm Payrolls；★08:30 Continuing Jobless Claims；★★08:30 Initial Jobless Claims；★★08:30 Jobless Claims 4-Week Avg.；★★10:00 ISM Non-Manufacturing New Orders；★★10:00 ISM Non-Manufacturing Employment；★★10:00 ISM Non-Manufacturing Business Activity；★★10:00 Durables Excluding Transport；★★10:00 Durables Excluding Defense；★★10:00 U Mich Sentiment Prelim；★★10:00 U Mich 5-Yr Inf Prelim；★★10:00 U Mich 1Yr Inf Prelim；★★10:00 U Mich Conditions Prelim；★★10:00 U Mich Expectations Prelim；★★10:00 ISM Non-Manufacturing PMI；★★10:00 ISM Non-Manufacturing Prices
+日曆因素：今日是事件日：08:30 Private Payrolls、08:30 Government Payrolls、08:30 Manufacturing Payrolls、08:30 Non-Farm Payrolls。規則把公佈前的示範注碼減半。
+財報風險（3 日內）：無
+標題：Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys / OpenAI Revenue Stalling? WSJ Report Revives AI Fears / Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear / Nasdaq futures slide 1.6% on OpenAI funding questions; nonfarm payrolls awaited / Anthropic to join Nasdaq-100 under Fast Entry rule, a month after record IPO / After Losing Nearly A Third In Value This Year, PATH Tumbles More On Soft Forecast – Retail Turns Bullish / Everything Investors Need to Know About Compass Pathways Before the FDA Decides on COMP360 in early 2027. / Why Science Applications International Stock Triumphed on Thursday
+今日劇本：做多：只有試單閘門開，規則示範注碼為標準風險的 25%。 / 日曆：今日是事件日：08:30 Private Payrolls、08:30 Government Payrolls、08:30 Manufacturing Payrolls、08:30 Non-Farm Payrolls。規則把公佈前的示範注碼減半。 / 反彈嘗試：下一個交易日是第 9 日，FTD 窗口已開，留意升幅 ≥ 1.25% 且成交放大的日子。 / 突破成功率 47%，未達 60%：即使閘門打開，突破形態只按試單規模。 / 近 25 日有 6 個派發日，機構仍在賣。 / 有 10 隻「墮落龍頭」（過去一年升幅仍大，但已跌離高位 25% 以上、失守 50 日線）：舊強勢不構成入選理由。 / 開市：小幅低開：條件是守住上日低位，並重上開市區間高位。
+補充數據層（只供參考，不計入分數）：波動結構：VIX 18.5，VIX3M 20.3，比率 0.91（正價差）；VIX9D 18.0，低於 VIX。期限結構正常，期權市場沒有為恐慌定價。 QQQ 引伸波幅：到 12-04（1 日）的平價跨式成本 1.2%，打和位 664.11 至 679.89。 隔夜缺口 -1.9% 已用掉期權為今日定價波幅的 164%：開市後追低的風險回報差，等回調或首 30 分鐘區間確立。 財報引伸波幅：RH ±13.9%（財報 12-10 時間不明，期權 12-11 到期）。 做空候選中回補日數 5 日以上的：TPL（7.5 日），軋空風險高。
+
+===== 消息面（文字版）2026-12-04 =====
+【昨日市場回顧】
+  指數：Nasdaq 100 +0.9%，S&P 500 +0.0%，道指 -0.2%，Russell 2000 -0.1%，S&P 500 等權 +0.1%，半導體 +3.0%。
+  板塊：最強 科技 +1.8%、原材料 +1.2%、工業 +0.8%；最弱 通訊 -1.8%、能源 -1.3%、金融 -1.1%。
+  寬度：上升 501 隻，下跌 409 隻；52 週新高 31，新低 15；Stage 2 股票佔 34%（5 日前 29%，20 日前 35%）。
+  龍頭：升幅最大 SNDK +12.3%、NBIS +12.2%、AMD +7.1%；跌幅最大 META -2.9%、MSFT -2.0%、AMZN -1.4%。
+【日曆因素】
+  今日是事件日：08:30 Private Payrolls、08:30 Government Payrolls、08:30 Manufacturing Payrolls、08:30 Non-Farm Payrolls。規則把公佈前的示範注碼減半。
+【財報反應】
+  KR    12-03 開市前｜盈利驚喜 +5.7%｜股價 +1.2%（數據日全日）｜勝預期，升
+  DG    12-03 開市前｜盈利驚喜 +5.3%｜股價 +0.5%（數據日全日）｜反應平淡
+  HRL   12-03 開市前｜盈利驚喜 -8.7%｜股價 -11.6%（數據日全日）｜遜預期，跌
+  BF-B  12-03 開市前｜盈利驚喜 +3.8%｜股價 +1.7%（數據日全日）｜勝預期，升
+  PVH   12-03 開市前｜盈利驚喜 +9.6%｜股價 +6.1%（數據日全日）｜勝預期，升
+  SAIC  12-03 開市前｜盈利驚喜 +31.1%｜股價 +12.8%（數據日全日）｜勝預期，升
+  VEEV  12-03 收市後｜盈利驚喜 +2.4%｜股價 -8.6%（盤後／盤前）｜勝預期但跌：弱
+  PATH  12-03 收市後｜盈利驚喜 +9.6%｜股價 -12.5%（盤後／盤前）｜勝預期但跌：弱
+  ULTA  12-03 收市後｜盈利驚喜 +4.0%｜股價 +0.4%（盤後／盤前）｜反應平淡
+  COO   12-03 收市後｜盈利驚喜 +1.1%｜股價 +1.2%（盤後／盤前）｜反應平淡
+  DOCU  12-03 收市後｜盈利驚喜 +6.0%｜股價 +4.1%（盤後／盤前）｜勝預期，升
+  GWRE  12-03 收市後｜盈利驚喜 +24.6%｜股價 -11.7%（盤後／盤前）｜勝預期但跌：弱
+  CRM   12-02 收市後｜盈利驚喜 +20.1%｜股價 -4.9%（數據日全日）｜勝預期但跌：弱
+  FIVE  12-02 收市後｜盈利驚喜 +27.5%｜股價 +3.2%（數據日全日）｜勝預期，升
+【12-04 及下一個交易日的財報】
+  TOL   12-07 收市後｜Toll Brothers, Inc.
+【重點經濟數據（美東時間）】
+  ★★★ 12-04 08:30　Private Payrolls｜前值 159.0
+  ★★  12-04 08:30　Unemployment Rate｜前值 4.1
+  ★★★ 12-04 08:30　Government Payrolls｜前值 6.0
+  ★★★ 12-04 08:30　Manufacturing Payrolls｜前值 19.0
+  ★★★ 12-04 08:30　Non-Farm Payrolls｜前值 165.0
+  ★   12-04 08:30　Continuing Jobless Claims｜預期 1,720K｜前值 1,686K
+  ★★  12-04 08:30　Initial Jobless Claims｜預期 192K｜前值 191K
+  ★★  12-04 08:30　Jobless Claims 4-Week Avg.｜前值 196.50K
+  ★★  12-04 10:00　ISM Non-Manufacturing New Orders｜預期 56.1｜前值 55.9
+  ★★  12-04 10:00　ISM Non-Manufacturing Employment｜預期 51.4｜前值 51.4
+  ★★  12-04 10:00　ISM Non-Manufacturing Business Activity｜前值 53.8
+  ★★  12-04 10:00　Durables Excluding Transport｜預期 0.5%｜前值 0.5%
+  ★★  12-04 10:00　Durables Excluding Defense｜前值 0.4%
+  ★★  12-04 10:00　U Mich Sentiment Prelim｜前值 51.5
+  ★★  12-04 10:00　U Mich 5-Yr Inf Prelim｜前值 3.3
+【名單與持倉的財報風險（3 個交易日內）】
+  沒有。
+【市場要聞（美東時間）】
+  12-03 22:24 [SPX] Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys（Investor's Business Daily）
+  12-03 22:20 [SNDK] OpenAI Revenue Stalling? WSJ Report Revives AI Fears（Investor's Business Daily）
+  12-03 22:09 [IXIC] Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear（Reuters）
+  12-03 21:31 [SPX] Nasdaq futures slide 1.6% on OpenAI funding questions; nonfarm payrolls awaited（Investing.com）
+  12-03 21:18 [IXIC] Anthropic to join Nasdaq-100 under Fast Entry rule, a month after record IPO（Investing.com）
+  12-03 21:12 [PATH] After Losing Nearly A Third In Value This Year, PATH Tumbles More On Soft Forecast – Retail Turns Bullish（Stocktwits）
+  12-03 20:25 [IXIC] Everything Investors Need to Know About Compass Pathways Before the FDA Decides on COMP360 in early 2027.（Motley Fool）
+  12-03 20:14 [SAIC] Why Science Applications International Stock Triumphed on Thursday（Motley Fool）
+  12-03 20:14 [PATH] UiPath Q3 Earnings Call Highlights（MarketBeat）
+  12-03 20:14 [GWRE] What Guidewire Software (GWRE) Said on Its Q1 Earnings Call（MarketBeat）
+  12-03 19:55 [SPX] Review & Preview: Jensen’s Jarring Day（Barrons.com）
+  12-03 19:37 [SPX] Citi sees ExxonMobil's growth spurt fading after 2030（TheStreet）
+  12-03 19:20 [PATH] UiPath Inc (PATH) (Q3 2027) Earnings Call Highlights: Strong Margins and Large-Deal Momentum ...（GuruFocus.com）
+  12-03 19:20 [GWRE] Guidewire Software Inc (GWRE) (Q1 2027) Earnings Call Highlights: ARR Jumps 19% to $1. ...（GuruFocus.com）
+  12-03 18:31 [SPX] Timeline: The deals that defined Berkshire under Warren Buffett（Pitchbook）
+  12-03 18:25 [SPX] Why Salesforce Stock Fell Today（Motley Fool）
+  12-03 18:08 [QQQ] S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus（Stocktwits）
+  12-03 18:00 [SNDK] 5 Undervalued Stocks With Massive Upside Potential Right Now（Insider Monkey）
+  12-03 17:54 [NBIS] Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis’ Dylan Patel Says It “Struck Gold”（TIKR）
+  12-03 17:45 [AMD] AI Threatens to Swallow the Crypto Trade（The Wall Street Journal）
+  12-03 17:36 [SNDK] Seagate Soars 23% in a Week on Morgan Stanley’s Buy List. It’s Still Nearly Half Off Its High（TIKR）
+  12-03 17:30 [PATH] UiPath stock sinks as revenue guidance disappoints（Investing.com）
+  12-03 17:30 [GWRE] Compared to Estimates, Guidewire Software (GWRE) Q1 Earnings: A Look at Key Metrics（Zacks）
+  12-03 17:14 [GWRE] Guidewire stock drops 15% on weak Q2 revenue guidance（Investing.com）

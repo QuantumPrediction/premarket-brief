@@ -1,0 +1,7 @@
+symbol,name,price,chg,pct,List,Ticker,Px,Chg%,InPool,InList,RS,Stage,Name,Earn
+PANW,"Palo Alto Networks, Inc.",$461.965,+57.385,,成交額榜,PANW,461.965,0.012,True,True,99.0,2 上升,"Palo Alto Networks, Inc.",02-16
+CRWD,"CrowdStrike Holdings, Inc.",$271.58,+32.33,,成交額榜,CRWD,271.58,-0.015,True,True,98.0,2 上升,"CrowdStrike Holdings, Inc.",03-02
+CCTG,CCSC Technology International Holdings Limited,$12.29,+7.18,+140.5088%,升幅榜,CCTG,12.29,140.509,False,False,,,CCSC Technology Internatio,
+AI,"C3.ai, Inc.",$7.1821,-3.7879,-34.5296%,跌幅榜,AI,7.182,-34.53,False,False,,,"C3.ai, Inc.",
+BNAI,Brand Engagement Network Inc.,$10.36,-5.83,-36.0099%,跌幅榜,BNAI,10.36,-36.01,False,False,,,Brand Engagement Network I,
+RETO,"ReTo Eco-Solutions, Inc.",$10.34,-20.65,-66.6344%,跌幅榜,RETO,10.34,-66.634,False,False,,,"ReTo Eco-Solutions, Inc.",

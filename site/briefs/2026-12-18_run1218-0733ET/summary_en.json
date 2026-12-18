@@ -1,0 +1,733 @@
+{
+ "run_id": "2026-12-18_run1218-0733ET",
+ "brief_date": "2026-12-18",
+ "asof": "2026-12-17",
+ "run_et": "2026-12-18 07:33",
+ "run_hk": "2026-12-18 20:33",
+ "regime": "E",
+ "regime_name": "Downtrend",
+ "side": "Only the pilot gate open",
+ "verdict": "Model market framework (E grade): the rules’ illustrative exposure limit is long 1 unit / short 0 units. For research reference only.",
+ "cycle": "FTD after the correction (12-17); pilot stage",
+ "short_timing": "Resistance zone: QQQ has bounced to near its falling 21EMA; the rules allow failed-bounce short setups",
+ "score": 36.6,
+ "score_prev": 23.1,
+ "score_5": 22.7,
+ "score_txt": "37",
+ "score_prev_txt": "23",
+ "score_5_txt": "23",
+ "regime_raw": "D",
+ "regime_held": true,
+ "gates": {
+  "long": false,
+  "pilot": true,
+  "short": true,
+  "oversold": false
+ },
+ "event_day": false,
+ "n_long": 1,
+ "n_short": 0,
+ "universe": 918,
+ "long_candidates": 36,
+ "pct50": 33.0,
+ "vix": 20.4,
+ "bo_follow": 25.0,
+ "anchor": "QQQ",
+ "anchor_close": 667.39,
+ "picks_live": true,
+ "long_ok": true,
+ "short_ok": false,
+ "play": [
+  "Longs: only the pilot gate is open; the illustrative size is 25% of standard risk.",
+  "Shorts: Resistance zone: QQQ has bounced to near its falling 21EMA; the rules allow failed-bounce short setups. Short setups are watch only: in the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way) they averaged −0.17R to −0.54R per trade, and did no better when the short gate was open.",
+  "Calendar: 12-18 is Quarterly quad witching; volume is distorted, so discount volume confirmation of breakouts and FTDs. 12-24 Christmas Eve; early close at 13:00. 12-25 Christmas market closed.",
+  "Earnings reactions: MU 勝 Forecast但 down (-5.1%),弱 signals.",
+  "Breakout success rate only 25%: breakouts are failing, so the rules pause breakout setups.",
+  "There are 9 “fallen leaders” (still up a lot over the year, but more than 25% off the high and below the 50-day MA): past strength is not a reason to list them.",
+  "Open: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes."
+ ],
+ "picks": [
+  {
+   "ticker": "CART",
+   "name": "",
+   "side": "Long",
+   "tier": "A grade",
+   "setup": "Tightening+Pullback",
+   "sector": "Consumer Staples",
+   "close": 56.28,
+   "trigger": 57.29,
+   "stop": 55.31,
+   "dist": -1.8,
+   "risk": 3.5,
+   "earn": "02-04",
+   "missing": "",
+   "why": "10-day range narrowed to 2.9% (percentile 3 in the last 6 months), volume dry-up 0.43; Pulled back to 50-day MA; volume below average for the last 3 days; RS 92, Consumer Staples Sector rank 7, U/D volume ratio 1.26",
+   "fund": "",
+   "live": true,
+   "rs": 92.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 34
+  },
+  {
+   "ticker": "AHR",
+   "name": "",
+   "side": "Long",
+   "tier": "A grade",
+   "setup": "New-high breakout",
+   "sector": "Real Estate",
+   "close": 63.39,
+   "trigger": 63.31,
+   "stop": 61.03,
+   "dist": 0.1,
+   "risk": 3.6,
+   "earn": "02-25",
+   "missing": "",
+   "why": "First close at a 52-week high yesterday, volume 1.0 ×; RS 97, Real Estate Sector rank 2, U/D volume ratio 1.96",
+   "fund": "",
+   "live": true,
+   "rs": 97.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Volume"
+   ],
+   "earn_td": 49
+  },
+  {
+   "ticker": "CBOE",
+   "name": "",
+   "side": "Long",
+   "tier": "A grade",
+   "setup": "Pullback",
+   "sector": "Financials",
+   "close": 364.22,
+   "trigger": 374.2,
+   "stop": 358.31,
+   "dist": -2.7,
+   "risk": 4.2,
+   "earn": "02-05",
+   "missing": "",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 95, Financials Sector rank 10, U/D volume ratio 1.66",
+   "fund": "",
+   "live": true,
+   "rs": 95.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 35
+  },
+  {
+   "ticker": "PCTY",
+   "name": "",
+   "side": "Long",
+   "tier": "A grade",
+   "setup": "Pullback",
+   "sector": "Industrials",
+   "close": 174.13,
+   "trigger": 178.28,
+   "stop": 165.86,
+   "dist": -2.3,
+   "risk": 7.0,
+   "earn": "02-04",
+   "missing": "",
+   "why": "Pulled back to 50-day MA; volume below average for the last 3 days; RS 93, Industrials Sector rank 4, U/D volume ratio 1.23",
+   "fund": "",
+   "live": true,
+   "rs": 93.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Contraction"
+   ],
+   "earn_td": 34
+  },
+  {
+   "ticker": "EXPD",
+   "name": "",
+   "side": "Long",
+   "tier": "A grade",
+   "setup": "Pullback",
+   "sector": "Industrials",
+   "close": 199.37,
+   "trigger": 201.36,
+   "stop": 192.11,
+   "dist": -1.0,
+   "risk": 4.6,
+   "earn": "02-16",
+   "missing": "",
+   "why": "Pulled back to 50-day MA; volume below average for the last 3 days; RS 89, Industrials Sector rank 4, U/D volume ratio 1.31",
+   "fund": "",
+   "live": true,
+   "rs": 89.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Contraction"
+   ],
+   "earn_td": 42
+  },
+  {
+   "ticker": "BG",
+   "name": "",
+   "side": "Short",
+   "tier": "Ready",
+   "setup": "Pullback to resistance",
+   "sector": "Consumer Staples",
+   "close": 87.87,
+   "trigger": 85.47,
+   "stop": 88.74,
+   "dist": 2.8,
+   "risk": 3.8,
+   "earn": "02-03",
+   "missing": "",
+   "why": "Stage 4, bounced to the falling 21EMA, RS 7, Consumer Staples Sector rank 7, U/D volume ratio 0.84",
+   "fund": "",
+   "live": false,
+   "rs": 7.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 33
+  }
+ ],
+ "bgrade": [
+  {
+   "ticker": "MMM",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Industrials",
+   "close": 181.65,
+   "trigger": 182.98,
+   "stop": 174.85,
+   "dist": -0.7,
+   "risk": 4.4,
+   "earn": "01-19",
+   "missing": "Same sector already has 2 names (Industrials)",
+   "why": "Pulled back to 50-day MA; volume below average for the last 3 days; RS 83, Industrials Sector rank 4, U/D volume ratio 1.24",
+   "fund": "",
+   "live": false,
+   "rs": 83.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Contraction"
+   ],
+   "earn_td": 22
+  },
+  {
+   "ticker": "A",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "VCP",
+   "sector": "Health Care",
+   "close": 185.19,
+   "trigger": 186.52,
+   "stop": 172.68,
+   "dist": -0.7,
+   "risk": 7.4,
+   "earn": "02-24",
+   "missing": "A slots full (5 names), ranked lower",
+   "why": "VCP 2T 7→7%, volume dry-up 0.79, base 16 days; RS 97, Health Care Sector rank 8, U/D volume ratio 1.03",
+   "fund": "",
+   "live": false,
+   "rs": 97.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Money flow"
+   ],
+   "earn_td": 48
+  },
+  {
+   "ticker": "MSI",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Technology",
+   "close": 552.97,
+   "trigger": 555.08,
+   "stop": 530.35,
+   "dist": -0.4,
+   "risk": 4.5,
+   "earn": "02-09",
+   "missing": "A slots full (5 names), ranked lower",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 96, Technology Sector rank 3, U/D volume ratio 1.60",
+   "fund": "",
+   "live": false,
+   "rs": 96.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Contraction",
+    "Volume"
+   ],
+   "earn_td": 37
+  },
+  {
+   "ticker": "PFGC",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Consumer Staples",
+   "close": 111.01,
+   "trigger": 113.61,
+   "stop": 108.85,
+   "dist": -2.3,
+   "risk": 4.2,
+   "earn": "02-03",
+   "missing": "A slots full (5 names), ranked lower",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 90, Consumer Staples Sector rank 7, U/D volume ratio 1.24",
+   "fund": "",
+   "live": false,
+   "rs": 90.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Contraction"
+   ],
+   "earn_td": 33
+  },
+  {
+   "ticker": "GEN",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Technology",
+   "close": 30.85,
+   "trigger": 31.49,
+   "stop": 29.89,
+   "dist": -2.0,
+   "risk": 5.1,
+   "earn": "02-04",
+   "missing": "A slots full (5 names), ranked lower",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 89, Technology Sector rank 3, U/D volume ratio 0.90",
+   "fund": "",
+   "live": false,
+   "rs": 89.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Volume",
+    "Money flow"
+   ],
+   "earn_td": 34
+  },
+  {
+   "ticker": "CCEP",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "",
+   "close": 116.86,
+   "trigger": 118.4,
+   "stop": 115.24,
+   "dist": -1.3,
+   "risk": 2.7,
+   "earn": "02-18",
+   "missing": "A slots full (5 names), ranked lower",
+   "why": "Pulled back to 50-day MA; volume below average for the last 3 days; RS 89, U/D volume ratio 1.55",
+   "fund": "",
+   "live": false,
+   "rs": 89.0,
+   "npass": 5,
+   "nck": 8,
+   "fails": [
+    "Contraction",
+    "Volume"
+   ],
+   "earn_td": 44
+  },
+  {
+   "ticker": "PLTR",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "VCP",
+   "sector": "Technology",
+   "close": 194.8,
+   "trigger": 192.41,
+   "stop": 179.22,
+   "dist": 1.2,
+   "risk": 6.9,
+   "earn": "02-01",
+   "missing": "Pattern low from entry, more than 8%: wait for the pattern to tighten further",
+   "why": "VCP 4T 13→25→19→10%, volume dry-up 0.72, base 47 days; RS 93, Technology Sector rank 3, U/D volume ratio 0.66",
+   "fund": "",
+   "live": false,
+   "rs": 93.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Money flow"
+   ],
+   "earn_td": 31
+  },
+  {
+   "ticker": "ANF",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Tightening",
+   "sector": "Consumer Discretionary",
+   "close": 182.29,
+   "trigger": 186.1,
+   "stop": 171.21,
+   "dist": -2.0,
+   "risk": 8.0,
+   "earn": "03-03",
+   "missing": "10-day low from entry, more than 8%: wait for the pattern to tighten further",
+   "why": "10-day range narrowed to 8.4% (percentile 3 in the last 6 months), volume dry-up 0.78; RS 99, Consumer Discretionary Sector rank 5, U/D volume ratio 1.79",
+   "fund": "",
+   "live": false,
+   "rs": 99.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 53
+  },
+  {
+   "ticker": "VRSN",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Tightening+Pullback",
+   "sector": "Technology",
+   "close": 323.93,
+   "trigger": 344.22,
+   "stop": 318.4,
+   "dist": -5.9,
+   "risk": 7.5,
+   "earn": "02-04",
+   "missing": "Distance to trigger 5.8%",
+   "why": "10-day range narrowed to 7.4% (percentile 21 in the last 6 months), volume dry-up 0.80; Pulled back to 21EMA; volume below average for the last 3 days; RS 92, Technology Sector rank 3, U/D volume ratio 1.80",
+   "fund": "",
+   "live": false,
+   "rs": 92.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Distance"
+   ],
+   "earn_td": 34
+  },
+  {
+   "ticker": "WMG",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Tightening+Pullback",
+   "sector": "Communication",
+   "close": 32.53,
+   "trigger": 34.5,
+   "stop": 32.18,
+   "dist": -5.7,
+   "risk": 6.7,
+   "earn": "02-04",
+   "missing": "Distance to trigger 5.6%",
+   "why": "10-day range narrowed to 6.5% (percentile 5 in the last 6 months), volume dry-up 0.79; Pulled back to 21EMA; volume below average for the last 3 days; RS 89, Communication Sector rank 1, U/D volume ratio 1.70",
+   "fund": "",
+   "live": false,
+   "rs": 89.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Distance"
+   ],
+   "earn_td": 34
+  }
+ ],
+ "timeline": [
+  {
+   "et": "07:30",
+   "hk": "20:30",
+   "next": false,
+   "what": "Automated Pre-Market Refresh (Gap & Level Recalculation)",
+   "kind": "System",
+   "code": "me"
+  },
+  {
+   "et": "09:00",
+   "hk": "22:00",
+   "next": false,
+   "what": "CCL reports (before open; Large cap)",
+   "kind": "Earnings",
+   "code": "earn"
+  },
+  {
+   "et": "09:00",
+   "hk": "22:00",
+   "next": false,
+   "what": "DRI reports (before open; Large cap)",
+   "kind": "Earnings",
+   "code": "earn"
+  },
+  {
+   "et": "09:30",
+   "hk": "22:30",
+   "next": false,
+   "what": "US open",
+   "kind": "Market",
+   "code": "mkt"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "First 30 minutes complete (opening scenario check)",
+   "kind": "Market",
+   "code": "mkt"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "★ Leading Index Chg MM",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "★★ U Mich 1Yr Inf Final*",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "★★ U Mich Expectations Final*",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "★★ U Mich Conditions Final*",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "★★ U Mich 5-Yr Inf Final*",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "★★ U Mich Sentiment Final*",
+   "kind": "Data",
+   "code": "data"
+  },
+  {
+   "et": "16:00",
+   "hk": "05:00",
+   "next": true,
+   "what": "US close",
+   "kind": "Market",
+   "code": "mkt"
+  }
+ ],
+ "sectors": [
+  {
+   "code": "XLC",
+   "name": "Communication",
+   "r21": 5.6,
+   "r63": 0.6,
+   "ex21": 7.4,
+   "pct50": 65.0
+  },
+  {
+   "code": "XLRE",
+   "name": "Real Estate",
+   "r21": 1.4,
+   "r63": 4.8,
+   "ex21": 3.2,
+   "pct50": 56.0
+  },
+  {
+   "code": "XLK",
+   "name": "Technology",
+   "r21": 1.4,
+   "r63": -12.6,
+   "ex21": 3.2,
+   "pct50": 48.0
+  },
+  {
+   "code": "XLI",
+   "name": "Industrials",
+   "r21": -0.7,
+   "r63": -3.3,
+   "ex21": 1.1,
+   "pct50": 36.0
+  },
+  {
+   "code": "XLY",
+   "name": "Consumer Discretionary",
+   "r21": -1.5,
+   "r63": 4.1,
+   "ex21": 0.3,
+   "pct50": 26.0
+  },
+  {
+   "code": "XLU",
+   "name": "Utilities",
+   "r21": -1.6,
+   "r63": 4.7,
+   "ex21": 0.2,
+   "pct50": 20.0
+  },
+  {
+   "code": "XLP",
+   "name": "Consumer Staples",
+   "r21": -3.8,
+   "r63": 7.0,
+   "ex21": -1.9,
+   "pct50": 32.0
+  },
+  {
+   "code": "XLV",
+   "name": "Health Care",
+   "r21": -4.0,
+   "r63": 6.0,
+   "ex21": -2.2,
+   "pct50": 49.0
+  },
+  {
+   "code": "XLB",
+   "name": "Materials",
+   "r21": -4.7,
+   "r63": -2.6,
+   "ex21": -2.8,
+   "pct50": 12.0
+  },
+  {
+   "code": "XLF",
+   "name": "Financials",
+   "r21": -4.9,
+   "r63": -2.5,
+   "ex21": -3.1,
+   "pct50": 14.0
+  },
+  {
+   "code": "XLE",
+   "name": "Energy",
+   "r21": -7.4,
+   "r63": -8.2,
+   "ex21": -5.6,
+   "pct50": 5.0
+  }
+ ],
+ "open_utc": "2026-12-18T14:30:00Z",
+ "open_hk": "22:30",
+ "trig": [
+  {
+   "dir": "up",
+   "what": "Close back above 50-day MA 679.53",
+   "dist": 2.2,
+   "mean": "Price condition for the long gate (also needs Regime A or B)"
+  },
+  {
+   "dir": "up",
+   "what": "Close back above 200-day MA 686.80",
+   "dist": 3.3,
+   "mean": "long-term divide; until it is regained, treat bounces as hitting resistance"
+  },
+  {
+   "dir": "down",
+   "what": "Close below 21EMA 652.34",
+   "dist": -1.9,
+   "mean": "short-term weakness, smaller size on new positions"
+  }
+ ],
+ "short_watch_only": true,
+ "avoid": [
+  {
+   "src": "bt",
+   "text": "Short setups: watch only. In the backtest they averaged −0.17R to −0.54R per trade, and did no better when the short gate was open."
+  },
+  {
+   "src": "bt",
+   "text": "Breakout success rate only 25%: don’t chase the next open after a new-high breakout. In the backtest that entry averaged −0.13R to −0.29R per trade."
+  }
+ ],
+ "evidence_src": "the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way)",
+ "ledger": {
+  "top": {
+   "n": 55,
+   "pending": 8,
+   "triggered": 27,
+   "open": 16,
+   "trigger_rate": 0.574468085106383,
+   "hit2r_rate": 0.18181818181818182,
+   "avg_r": -0.8692727272727272,
+   "closed": 11
+  },
+  "top_gate_open": {
+   "n": 28,
+   "pending": 6,
+   "triggered": 15,
+   "open": 9,
+   "trigger_rate": 0.6818181818181818,
+   "hit2r_rate": 0.16666666666666666,
+   "avg_r": -0.537,
+   "closed": 6
+  },
+  "top_gate_closed": {
+   "n": 27,
+   "pending": 2,
+   "triggered": 12,
+   "open": 7,
+   "trigger_rate": 0.48,
+   "hit2r_rate": 0.2,
+   "avg_r": -1.268,
+   "closed": 5
+  },
+  "other": {
+   "n": 551,
+   "pending": 69,
+   "triggered": 181,
+   "open": 62,
+   "trigger_rate": 0.3755186721991701,
+   "hit2r_rate": 0.15126050420168066,
+   "avg_r": -1.0284789915966386,
+   "closed": 119
+  },
+  "min_sample": 10
+ },
+ "last_session": {
+  "date": "2026-12-17",
+  "triggered": [
+   "A",
+   "SN"
+  ],
+  "target": [],
+  "invalidated": [],
+  "expired": []
+ }
+}

@@ -1,0 +1,5 @@
+symbol,name,price,chg,pct,List,Ticker,Px,Chg%,InPool,InList,RS,Stage,Name,Earn
+RPGL,Republic Power Group Limited Class A Ordinary Shares,$16.5,+5.67,+52.3546%,升幅榜,RPGL,16.5,52.355,False,False,,,Republic Power Group Limit,
+SPWR,SunPower Inc. Common Stock,$5.29,+1.71,+47.7654%,升幅榜,SPWR,5.29,47.765,False,False,,,SunPower Inc. Common Stock,
+TANH,Tantech Holdings Ltd.,$17.5,-13.7,-43.9103%,跌幅榜,TANH,17.5,-43.91,False,False,,,Tantech Holdings Ltd.,
+FVN,Future Vision II Acquisition Corporation,$10.55,-11.16,-51.4049%,跌幅榜,FVN,10.55,-51.405,False,False,,,Future Vision II Acquisiti,

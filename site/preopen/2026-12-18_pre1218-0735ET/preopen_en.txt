@@ -1,0 +1,26 @@
+Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-18 | ET 07:35 · HK 20:35 | to the open 115 min
+Full brief: 2026-12-18 07:33 ET; Regime E, score 36.6, pilot, short open; Model market framework (E grade): the rules’ illustrative exposure limit is long 1 unit / short 0 units. For research reference only.
+Market: Nasdaq 100 futures -0.10%; S&P 500 futures -0.06%; Russell 2000 futures +0.10%; VIX 20.70 (+0.43); QQQ Pre-market 664.86 (-0.38%,-0.17 ATR; 07:30 ET)
+Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.
+[Position & order parameter simulator (recalculated at pre-market prices)]
+  CART | Parameters valid · Within limit | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 57.29 cannot be confirmed
+    CART | Buy | stop-limit order | trigger price 57.29 | price 57.45 | quantity 86 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 55.31; child order good till cancelled
+  AHR | Checked after the open · Backup | No pre-market quote: for the first 30 minutes after the open the rules require holding pivot 63.25 (from above), with a limit of no more than 66.41
+  CBOE | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 374.21 cannot be confirmed
+  PCTY | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 178.29 cannot be confirmed
+  EXPD | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 201.37 cannot be confirmed
+  BG | gates closed | Gate closed: observation only
+[B-grade alerts] PLTR: pre-market 194.76 is past the trigger 192.41 (B grade: observation only)
+[Tonight’s timeline] Hong Kong time (ET)
+  22:00 (09:00) CCL reports (before open; Large cap) | 85 minutes later
+  22:00 (09:00) DRI reports (before open; Large cap) | 85 minutes later
+  22:30 (09:30) US open | 115 minutes later
+  23:00 (10:00) First 30 minutes complete (opening scenario check) | 145 minutes later
+  23:00 (10:00) ★ Leading Index Chg MM | 145 minutes later
+  23:00 (10:00) ★★ U Mich 1Yr Inf Final* | 145 minutes later
+  23:00 (10:00) ★★ U Mich Expectations Final* | 145 minutes later
+  23:00 (10:00) ★★ U Mich Conditions Final* | 145 minutes later
+  23:00 (10:00) ★★ U Mich 5-Yr Inf Final* | 145 minutes later
+  23:00 (10:00) ★★ U Mich Sentiment Final* | 145 minutes later
+  05:00 (next day) (16:00) US close
+Pre-market quotes are delayed data and can lag. Research disclosure: this report is an automatically generated market-regime, breadth and technical screening tool. Everything in it is calculated by fixed rules and is the same for every reader; it does not take anyone’s financial situation, objectives or risk tolerance into account. Position sizes on this page are arithmetic from the figures each reader enters. The content is for research and education only; it is not investment advice, an offer or a solicitation, and it is not guaranteed to be accurate, complete or timely. Past results, including the follow-up record, do not indicate future results.
