@@ -1,0 +1,17 @@
+Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-22 | ET 07:37 · HK 20:37 | to the open 112 min
+Full brief: 2026-12-22 07:36 ET; Regime C, score 54.5, pilot open; Model market framework (C grade): the rules’ illustrative exposure limit is long 1 unit / short 0 units. For research reference only.
+Market: Nasdaq 100 futures -1.24%; S&P 500 futures -0.41%; Russell 2000 futures -0.34%; VIX 17.74 (+0.80); QQQ Pre-market 669.22 (-1.29%,-0.57 ATR; 07:30 ET)
+Open scenario: Small gap down: the condition is holding the prior low and regaining the opening-range high.
+[Position & order parameter simulator (recalculated at pre-market prices)]
+  FOXA | Parameters valid · Within limit | Parameters valid (pre-market 71.50, distance to trigger 0.4 ATR)
+    FOXA | Buy | stop-limit order | trigger price 72.32 | price 72.72 | quantity 35 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 67.49; child order good till cancelled
+  CART | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 57.08 cannot be confirmed
+  MMM | Parameters valid · Backup | Parameters valid (pre-market 184.11, distance to trigger 0.9 ATR)
+[Tonight’s timeline] Hong Kong time (ET)
+  22:00 (09:00) PAYX reports (before open; Large cap) | 82 minutes later
+  22:30 (09:30) US open | 112 minutes later
+  23:00 (10:00) First 30 minutes complete (opening scenario check) | 142 minutes later
+  23:00 (10:00) ★★ Consumer Confidence* | 142 minutes later
+  05:00 (next day) (16:00) US close
+  05:05 (next day) (16:05) KBH reports (after close; Large cap)
+Pre-market quotes are delayed data and can lag. Research disclosure: this report is an automatically generated market-regime, breadth and technical screening tool. Everything in it is calculated by fixed rules and is the same for every reader; it does not take anyone’s financial situation, objectives or risk tolerance into account. Position sizes on this page are arithmetic from the figures each reader enters. The content is for research and education only; it is not investment advice, an offer or a solicitation, and it is not guaranteed to be accurate, complete or timely. Past results, including the follow-up record, do not indicate future results.

@@ -1,0 +1,2 @@
+Symbol,Company,Marketcap,Event Name,Event Start Date,Timing,EPS Estimate,Reported EPS,Surprise(%),index,Company Name,Market Cap (Intraday),Surprise (%),_t,_d,Slot,ReactDay,When,DV50,RS,Stage,Chg%,VolX,Gap%,Surp,Move,Src,Verdict,IsLead
+ORCL,Oracle Corporation,307406008578.355,,2026-12-14 21:05:00+00:00,TAS,1.89,2.04,7.96,,,,,2026-12-14 16:05:00-05:00,2026-12-14,收市後,2026-12-15,12-14 收市後,4281967028.319,2.0,4 下跌,1.461,1.931,2.459,7.96,4.057,盤後／盤前,勝預期，升,True

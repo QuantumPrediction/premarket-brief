@@ -1,0 +1,28 @@
+{
+ "stem": "2026-12-18_pre1218-0735ET",
+ "brief_date": "2026-12-18",
+ "run_et": "2026-12-18 07:35",
+ "head": [
+  "Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-18 | ET 07:35 · HK 20:35 | to the open 115 min",
+  "Full brief: 2026-12-18 07:33 ET; Regime E, score 36.6, pilot, short open; Model market framework (E grade): the rules’ illustrative exposure limit is long 1 unit / short 0 units. For research reference only.",
+  "Market: Nasdaq 100 futures -0.10%; S&P 500 futures -0.06%; Russell 2000 futures +0.10%; VIX 20.70 (+0.43); QQQ Pre-market 664.86 (-0.38%,-0.17 ATR; 07:30 ET)",
+  "Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.",
+  "[Position & order parameter simulator (recalculated at pre-market prices)]",
+  "  CART | Parameters valid · Within limit | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 57.29 cannot be confirmed",
+  "    CART | Buy | stop-limit order | trigger price 57.29 | price 57.45 | quantity 86 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 55.31; child order good till cancelled",
+  "  AHR | Checked after the open · Backup | No pre-market quote: for the first 30 minutes after the open the rules require holding pivot 63.25 (from above), with a limit of no more than 66.41",
+  "  CBOE | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 374.21 cannot be confirmed",
+  "  PCTY | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 178.29 cannot be confirmed",
+  "  EXPD | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 201.37 cannot be confirmed",
+  "  BG | gates closed | Gate closed: observation only",
+  "[B-grade alerts] PLTR: pre-market 194.76 is past the trigger 192.41 (B grade: observation only)",
+  "[Tonight’s timeline] Hong Kong time (ET)"
+ ],
+ "qqq_premarket": {
+  "symbol": "QQQ",
+  "price": 664.86,
+  "bar_start_et": "2026-12-18T07:30:00-05:00",
+  "stem": "2026-12-18_pre1218-0735ET",
+  "interval_minutes": 5
+ }
+}

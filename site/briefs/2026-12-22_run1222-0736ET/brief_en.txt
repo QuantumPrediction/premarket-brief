@@ -1,0 +1,119 @@
+Pre-market brief 2026-12-22 (data as of 2026-12-21 close, run 12-22 07:36 ET)
+Regime C Choppy | Only the pilot gate open | score 54 (prev 46, 5 days ago 24) | Uptrend under pressure
+[Bottom line] Model market framework (C grade): the rules’ illustrative exposure limit is long 1 unit / short 0 units. For research reference only.
+[1. Model market framework] Regime C Choppy | Only the pilot gate open | Rule exposure limit: long 1 unit (Regime C daily maximum of 1 unit) | Illustrative risk per unit: long $188 | Open risk 0.00% / cap 2% | Long exposure 0% / cap 30%
+[2. Rule-matched setups] Universe 918 names → long candidates 12 names → A grade 3, B grade 7, watch 0, excluded 2 (Possible takeover pin 2)
+  Long A: FOXA (Tightening, checklist 7/8, fails: Money flow) | CART (Tightening+Pullback, checklist 7/8, fails: Sector) | MMM (Pullback, checklist 6/8, fails: Contraction, Volume)
+  Long B grade: MOH (Tightening; still needs: 10-day low from entry, more than 8%: wait for the pattern to tighten further) | THC (New-high breakout+Relative strength; still needs: Checklist: 3 items fail (Sector, Contraction, Volume)) | URI (Pullback; still needs: Checklist: 3 items fail (Contraction, Volume, Money flow)) | ANF (Tightening; still needs: Distance to trigger 3.1%; 10-day low from entry, more than 8%: wait for the pattern to tighten further) | CBOE (Tightening+Pullback; still needs: Distance to trigger 5.9%; 10-day low from entry, more than 8%: wait for the pattern to tighten further) | BAX (Tightening+Pullback; still needs: Distance to trigger 4.5%; Checklist: 3 items fail (Sector, Money flow, Distance)) | PLTR (Relative strength; still needs: Only on the relative-strength list; no contraction or breakout pattern yet; Checklist: 3 items fail (Contraction, Volume, Money flow))
+  Diversification: A grade with positions, total 3 names, across 3 sectors: Communication 1 name (FOXA); Consumer Staples 1 name (CART); Industrials 1 name (MMM).
+  Diversification: No pair among watchlist and positions has a correlation above 0.75.
+  Compared with the previous list (12-18): new FOXA, CART; stayed MMM; dropped PANW (No longer on any long list), CSCO (No longer on any long list)
+  Follow-up: PANW (12-18 listed, Long A, Trigger 481.72, invalidation 467.06) 12-21 Triggered, holding day 1, +0.8R
+  Follow-up: MMM (12-18 listed, Long A, Trigger 188.01, invalidation 174.85) Not triggered, price to trigger -1.5%
+  Follow-up: CSCO (12-18 listed, Long A, Trigger 130.50, invalidation 125.05) 12-21 Triggered, holding day 1, +0.2R
+  Follow-up: PCTY (12-17 listed, Long A, Trigger 178.28, invalidation 165.86) Not triggered, price to trigger -2.4%
+  Follow-up: EXPD (12-17 listed, Long A, Trigger 201.36, invalidation 192.11) 12-18 Triggered, holding day 2, -0.2R
+  Follow-up: CBOE (12-17 listed, Long A, Trigger 374.20, invalidation 358.31) 12-18 Triggered, holding day 2, -0.4R
+  Follow-up: CART (12-17 listed, Long A, Trigger 57.29, invalidation 55.31) Not triggered, price to trigger -1.8%
+  Follow-up: BG (12-17 listed, Short ready, Trigger 85.47, invalidation 88.74) Not triggered, 12-18 invalidation reached first, plan void
+  Follow-up: AHR (12-17 listed, Long A, Trigger 63.31, invalidation 61.03) 12-18 Triggered, holding day 2, +0.1R
+  Follow-up: VLTO (12-16 listed, Long A, Trigger 118.25, invalidation 112.23) Not triggered, price to trigger -2.2%
+  Follow-up: SN (12-16 listed, Long A, Trigger 248.80, invalidation 236.08) 12-17 Triggered, holding day 3, +0.4R
+  Follow-up: SIGI (12-16 listed, Long A, Trigger 101.85, invalidation 97.22) Not triggered, price to trigger -0.4%
+  Results (14 list days): Long top picks (A or ready) 45, triggered 29, invalidated 11, average -0.38R
+  Results (14 list days): Long B 110, triggered 72, invalidated 50, average -0.57R
+  Results (14 list days): All long candidates (for comparison) 514, triggered 266, invalidated 178, average -0.49R
+  Results (14 list days): Short top picks 20, triggered 9, invalidated 2, average -0.34R
+  Results (14 list days): All short candidates (for comparison) 296, triggered 71, invalidated 18, average +0.00R
+[3. How to trade each]
+  FOXA | Trigger 72.31 | rule chase limit 75.85 | invalidation 67.49 (6.7%, 10-day low) | 38 shares (size 2.7%) | 2R 81.96 | 3R 86.78 | earnings 02-04
+  CART | Trigger 57.08 | rule chase limit 59.87 | invalidation 55.31 (3.1%, 10-day low) | 106 shares (size 6.1%) | 2R 60.61 | 3R 62.37 | earnings 02-04
+  MMM | Trigger 188.01 | rule chase limit 197.21 | invalidation 176.20 (6.3%, 3-day low) | 15 shares (size 2.8%) | 2R 211.61 | 3R 223.42 | earnings 01-19
+[Last 10 days] newest first; for several runs on one day, only the last is listed
+  12-22 (Tue) | score 54 | Regime C | gates pilot open | A grade: FOXA, CART, MMM | new FOXA, CART | dropped CSCO, PANW (this run)
+  12-21 (Mon) | score 46 | Regime D | gates pilot, short open | A grade: CSCO, PANW, MMM | new CSCO, PANW, MMM | dropped CART, AHR, CBOE, PCTY, EXPD
+  12-18 (Fri) | score 37 | Regime E | gates pilot, short open | A grade: CART, AHR, CBOE, PCTY, EXPD | new CART, AHR, CBOE, PCTY, EXPD | dropped HAE, A, SN, VLTO, SIGI
+  12-17 (Thu) | score 23 | Regime E | gates pilot, short open | A grade: HAE, A, SN, VLTO, SIGI | new A, SN, VLTO, SIGI | dropped WMG, CART, V, LH
+  12-16 (Wed) | score 19 | Regime E | no run record (score recomputed from today’s data)
+  12-15 (Tue) | score 24 | Regime E | gates Downtrend open | Ready: WMG, CART, V, HAE, LH | new V, LH | dropped EHC, MA
+  12-14 (Mon) | score 30 | Regime E | gates Downtrend open | Ready: WMG, CART, EHC, HAE, MA | new WMG, CART, EHC, HAE | dropped ADP, EW, MCK | ran 2 runs
+  12-11 (Fri) | score 25 | Regime E | gates Downtrend open | Ready: MA, ADP, EW, MCK | new MA, ADP, EW, MCK | dropped WMG, CART, PFGC, EXPO, MANH
+  12-10 (Thu) | score 38 | Regime D | gates Downtrend open | Ready: WMG, CART, PFGC, EXPO, MANH | new PFGC, MANH | dropped ROP, SIGI
+  12-09 (Wed) | score 34 | Regime D | gates Downtrend open | Ready: EXPO, WMG, CART, ROP, SIGI
+[Simulated parameter summary (reference only, not a trading instruction)] Brief date 2026-12-22; rule limit: long 1 unit; the automated pre-market refresh (gap & level recalculation) re-checks each parameter set against pre-market prices
+  Within limit | FOXA | Buy | stop-limit order | trigger price 72.32 | price 72.72 | quantity 35 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 67.49; child order good till cancelled
+  Backup | CART | Buy | stop-limit order | trigger price 57.08 | price 57.24 | quantity 96 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 55.31; child order good till cancelled
+  Backup | MMM | Buy | stop-limit order | trigger price 188.01 | price 188.84 | quantity 14 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 176.20; child order good till cancelled
+[Tonight’s timeline] Hong Kong time (ET); the US opens at Hong Kong time 22:30
+  20:30 (07:30) Automated Pre-Market Refresh (Gap & Level Recalculation)
+  22:00 (09:00) PAYX reports (before open; Large cap)
+  22:30 (09:30) US open
+  23:00 (10:00) First 30 minutes complete (opening scenario check)
+  23:00 (10:00) ★★ Consumer Confidence*
+  05:00 (next day) (16:00) US close
+  05:05 (next day) (16:05) KBH reports (after close; Large cap)
+Gates: long closed, pilot open, short closed, oversold no; short timing: n/a
+Pillars: Trend 42 (5-day +25), Breadth 45 (5-day +36), Risk appetite 62 (5-day +25), Volatility 88 (5-day +50), Rates and credit 50 (5-day +17)
+QQQ 677.99; 21EMA 656.78; 50-day MA 676.67; 200-day MA 687.53; prior high/low 681.60/672.93; 20-day low 607.74; 52-week high 762.86 (-11.1%); ATR 15.26; distribution days 3
+Correction low 606.23 (11-20, from the prior high -20.5%); FTD on 12-18, still valid.
+Open reference: Ref. price 669.30 (QQQ Pre-market (12-22 07:35 ET)), gap -1.28%, equal to -0.57 ATR.
+Breadth: >50-day MA 40%, >200-day MA 46%, >20-day MA 40% (5 days ago 25%); new highs 7 / new lows 11; breakout success rate 31% (51)
+Volatility and rates: VIX 17.0; VXN 22.7; VIX/VIX3M 0.85; 10-year 5.01%; Short rates (13-week T-bill), 3 months +30bp; the market is pricing in hikes.
+Since the close: Nasdaq 100 futures -1.24%; S&P 500 futures -0.35%; Russell 2000 futures -0.29%; VIX +4.60%; 10-year yield —; Dollar index -0.08%; Crude oil +1.51%; Gold -0.81%; Bitcoin +1.67%
+Sectors 1 month: XLC +12.5%, XLK +5.1%, XLI +3.7%, XLRE +3.5%, XLY +1.7%, XLV +0.7%, XLU +0.4%, XLE +0.1%, XLB -0.3%, XLF -0.7%, XLP -1.9%
+Strongest industry groups: Movies & Entertainment; Data Processing & Outsourced Services; Aerospace & Defense; Diversified Support Services; Health Care Facilities | weakest: Homebuilding; Regional Banks; Agricultural Products & Services; Life & Health Insurance; Diversified Banks
+Leaders: NVDA(S4,RS5), MU(S1,RS53), AAPL(S3,RS70), AMD(S2,RS57), SPCX(S—,RS60), TSLA(S2,RS53), MSFT(S3,RS40), META(S2,RS78), AMZN(S2,RS82), SNDK(S4,RS21), GOOGL(S4,RS27), AVGO(S1,RS87), INTC(S4,RS37), MRVL(S4,RS50), ORCL(S1,RS16), LLY(S3,RS82), PLTR(S2,RS94), LITE(S1,RS41), NBIS(S4,RS19), BE(S1,RS52)
+Long watch | VCP: none | High Tight Flag: APP, LSCC | Tight: ANF, CBOE, MOH, FOXA, CART, BILL, BAX, PAG | New-high breakout: THC | Relative strength: THC, PLTR | Pullback: CBOE, CART, BAX, URI, MMM | Gap up: none
+Short and avoid | Pullback to resistance: DY, AMKR, ARE, MP, STWD, LEA, NVDA, LRCX | New breakdown: BBWI, KBH, WY, DHI, NEU | Fallen leaders: MRVL, DELL, PBF, HPE, DINO, MPC | Gap down: none
+Yesterday’s review: Indexes: Nasdaq 100 +0.0%, S&P 500 +0.6%, Dow +0.4%, Russell 2000 +0.3%, S&P 500 equal-weight -0.1%, Semiconductors -1.0%. Sectors: strongest Energy +1.5%, Communication +1.4%, Industrials +0.8%; weakest Consumer Staples -1.1%, Consumer Discretionary +0.1%, Real Estate +0.2%. Breadth: advancers 559, decliners 354; 52-week highs 7, lows 11; Stage 2 share 24% (5 days ago 22%, 20 days ago 20%). Leaders: biggest gain GOOGL +2.7%, AVGO +2.2%, AMZN +2.0%; biggest drop NBIS -6.4%, AMD -1.5%, SPCX -1.4%.
+Earnings reactions: none
+12-22 Earnings: PAYX (before open), KBH (after close)
+Key data: ★★10:00 Consumer Confidence*
+Calendar factors: 12-24 Christmas Eve; early close at 13:00. 12-25 Christmas market closed.
+Earnings risk (within 3 days): KBH (new breakdown, 12-22 ⚠today)
+Headlines: Stocks Just Flashed a Signal Seen Before the Dot-Com Crash and the 2022 Bear Market. Here's What Investors Should Know / 2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980 / The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now / Santa Rally on hold? U.S. equity bears refuse to back down / Coatue and Tiger Global Own $3 Billion of Broadcom. After a 6-Month Downturn, Baird Says 76% Returns Are Coming / Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here / BofA’s 2026 Santa Rally playbook: Signals and S&P 500 levels to watch / Alphabet's Search Still Pays For Its AI Build-Out
+Today’s playbook: Longs: only the pilot gate is open; the illustrative size is 25% of standard risk. / Calendar: 12-24 Christmas Eve; early close at 13:00. 12-25 Christmas market closed. / Earnings risk: KBH (new breakdown, 12-22 ⚠today). The rules list no new setups in stocks reporting within 3 sessions. / Breakout success rate only 31%: breakouts are failing, so the rules pause breakout setups. / Regime moved from D up to C (confirmed two days in a row). / There are 6 “fallen leaders” (still up a lot over the year, but more than 25% off the high and below the 50-day MA): past strength is not a reason to list them. / Open: Small gap down: the condition is holding the prior low and regaining the opening-range high.
+
+===== News (text) 2026-12-22 =====
+[Yesterday’s market review]
+  Indexes: Nasdaq 100 +0.0%, S&P 500 +0.6%, Dow +0.4%, Russell 2000 +0.3%, S&P 500 equal-weight -0.1%, Semiconductors -1.0%.
+  Sectors: strongest Energy +1.5%, Communication +1.4%, Industrials +0.8%; weakest Consumer Staples -1.1%, Consumer Discretionary +0.1%, Real Estate +0.2%.
+  Breadth: advancers 559, decliners 354; 52-week highs 7, lows 11; Stage 2 share 24% (5 days ago 22%, 20 days ago 20%).
+  Leaders: biggest gain GOOGL +2.7%, AVGO +2.2%, AMZN +2.0%; biggest drop NBIS -6.4%, AMD -1.5%, SPCX -1.4%.
+[Calendar factors]
+  12-24 Christmas Eve; early close at 13:00.
+  12-25 Christmas market closed.
+[Earnings reactions]
+  No universe companies reported in these two days.
+[12-22 and next-session earnings]
+  PAYX  12-22 before open | Paychex, Inc.
+  KBH   12-22 after close | KB Home | on watchlist or held
+[Key economic data (ET)]
+  ★★  12-22 10:00 Consumer Confidence* | previous 103.3
+[Earnings risk for watchlist and positions (within 3 sessions)]
+  KBH (new breakdown, 12-22 ⚠today)
+[Market Headlines (ET)]
+  12-22 07:24 [SPX] Stocks Just Flashed a Signal Seen Before the Dot-Com Crash and the 2022 Bear Market. Here's What Investors Should Know (Motley Fool)
+  12-22 07:20 [SPX] 2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980 (Motley Fool)
+  12-22 07:20 [SPX] The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now (Motley Fool)
+  12-22 07:19 [SPX] Santa Rally on hold? U.S. equity bears refuse to back down (Investing.com)
+  12-22 07:19 [AVGO] Coatue and Tiger Global Own $3 Billion of Broadcom. After a 6-Month Downturn, Baird Says 76% Returns Are Coming (24/7 Wall St.)
+  12-22 07:07 [GOOGL] Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here (24/7 Wall St.)
+  12-22 07:05 [SPX] BofA’s 2026 Santa Rally playbook: Signals and S&P 500 levels to watch (Investing.com)
+  12-22 07:00 [GOOGL] Alphabet's Search Still Pays For Its AI Build-Out (Trefis)
+  12-22 07:00 [GOOGL] Anthropic blocks AI research on Claude, but not for itself
+  12-22 06:39 [GOOGL] Goldman Sachs Expects Big Tech to Sell $440 Billion of Bonds in 2027. Here's What Investors Should Do Now (Motley Fool)
+  12-22 06:23 [IXIC] Citi’s Chew says bearish exposure remains elevated despite short covering (Investing.com)
+  12-22 06:20 [AVGO] Morgan Stanley Sees a $15.7 Billion Catalyst for Broadcom Stock (GuruFocus.com)
+  12-22 06:16 [GOOGL] Market Chatter: Spotify, Google, TikTok Under Investigation in Italy Over Unpaid VAT (MT Newswires)
+  12-22 06:13 [GOOGL] Analysis-Chastened by the US midterms, data center industry tries to win over wary Americans (Reuters)
+  12-22 05:57 [IXIC] Stock Market News for Dec 22, 2026 (Zacks)
+  12-22 05:53 [IXIC] Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus (Stocktwits)
+  12-22 05:12 [AVGO] S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters (Reuters)
+  12-22 05:10 [NBIS] Demand From “Southeast Asia and Neoclouds” Was Hit, Says Micron’s CEO. Micron’s Weak Spot Isn’t the Hyperscalers (TIKR)
+  12-22 05:08 [AVGO] Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan (Motley Fool)
+  12-22 04:04 [SPX] Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses
+  12-22 01:20 [AVGO] Is Broadcom a Millionaire-Maker Stock? (Motley Fool)
+  12-21 16:36 [NBIS] Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner (TIKR)
+  12-21 16:21 [NBIS] Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor (Investing.com)
+  12-21 16:09 [IXIC] Stocks close higher to start the holiday week

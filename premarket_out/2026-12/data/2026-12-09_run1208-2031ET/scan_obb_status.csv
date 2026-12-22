@@ -1,0 +1,8 @@
+Feed,Status,Rows,Sec,Note
+財報日曆（Nasdaq 直連）,成功,230,12.767,18/18 日
+波動指數快照（Cboe，經 OpenBB）,失敗,0,0.08,"OpenBBError: [Unexpected Error] -> ContentTypeError -> 403, message='Attempt to decode JSON with unexpected mimetype: text/html; charset=utf-8', url='https://cdn-a"
+波動指數（Yahoo 後備）,成功,7,0.394,
+VIX 期貨曲線（Cboe，經 OpenBB）,失敗,0,4.118,"OpenBBError: [Unexpected Error] -> ContentTypeError -> 403, message='Attempt to decode JSON with unexpected mimetype: text/html; charset=utf-8', url='https://cdn-a"
+期權引伸波幅（Yahoo 後備，Cboe 取不到）,成功,3,5.539,2/2 隻
+盤後異動榜（Nasdaq 直連）,成功,60,3.755,
+沽空數據（FINRA，經 OpenBB）,成功,6401,10.352,

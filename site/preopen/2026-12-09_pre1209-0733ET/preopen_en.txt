@@ -1,0 +1,26 @@
+Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-09 | ET 07:33 · HK 20:33 | to the open 116 min
+Full brief: 2026-12-08 20:31 ET; Regime D, score 34.3, short open; Model market framework (D grade): the rules’ illustrative exposure limit is long 0 units / short 1 unit. For research reference only.
+⚠ Today is an event day: FOMC Decision Fed Funds Tgt Rate (HK 03:00) 目前列 for Intraday公布; 公布前 trigger參數, 規 then Qty減半.
+Market: Nasdaq 100 futures -1.00%; S&P 500 futures -0.53%; Russell 2000 futures -0.32%; VIX 22.66 (+0.95); QQQ Pre-market 643.12 (-1.02%,-0.33 ATR; 07:25 ET)
+Open scenario: Small gap down: the condition is holding the prior low and regaining the opening-range high.
+[Position & order parameter simulator (recalculated at pre-market prices)]
+  EXPO | gates closed | Gate closed: observation only
+  WMG | gates closed | Gate closed: observation only
+  CART | gates closed | Gate closed: observation only
+  ROP | gates closed | Gate closed: observation only
+  SIGI | gates closed | Gate closed: observation only
+  BKNG | Parameters valid · Within limit | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 148.04 cannot be confirmed
+    BKNG | Sell (short) | stop-limit order | trigger price 148.04 | price 147.02 | quantity 43 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 155.41; child order good till cancelled | shorting needs a margin account; confirm shares are available to borrow
+  F | Parameters valid · Backup | Parameters valid (pre-market 11.78, distance to trigger 0.6 ATR)
+  ALLY | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 36.32 cannot be confirmed
+[B-grade alerts] MTD: pre-market 1,714.10, to trigger 1,725.61 only 0.3 ATR; CDE: pre-market 13.30, to trigger 12.99 only 0.4 ATR
+[Tonight’s timeline] Hong Kong time (ET)
+  22:00 (09:00) CHWY reports (before open; Large cap) | 86 minutes later
+  22:30 (09:30) US open | 116 minutes later
+  23:00 (10:00) First 30 minutes complete (opening scenario check) | 146 minutes later
+  23:00 (10:00) ★ Existing Home Sales | 146 minutes later
+  03:00 (next day) (14:00) ★★★ FOMC Decision Fed Funds Tgt Rate
+  05:00 (next day) (16:00) US close
+  05:05 (next day) (16:05) AVGO reports (after close; Large cap)
+  05:05 (next day) (16:05) ADBE reports (after close; Large cap)
+Pre-market quotes are delayed data and can lag. Research disclosure: this report is an automatically generated market-regime, breadth and technical screening tool. Everything in it is calculated by fixed rules and is the same for every reader; it does not take anyone’s financial situation, objectives or risk tolerance into account. Position sizes on this page are arithmetic from the figures each reader enters. The content is for research and education only; it is not investment advice, an offer or a solicitation, and it is not guaranteed to be accurate, complete or timely. Past results, including the follow-up record, do not indicate future results.

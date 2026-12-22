@@ -1,0 +1,125 @@
+盤前簡報 2026-12-11（數據截至 2026-12-10 收市，執行 12-11 07:33 ET）
+Regime E 空頭｜空頭閘門開，中間位置｜分數 25（昨 40，5 日前 50）｜調整中，反彈嘗試第 13 日
+【結論】模型市況框架（E 級）：規則示範敞口上限為多頭 0 單位／空頭 1 單位，僅供研究參考。
+【一、模型市況框架】Regime E 空頭｜空頭閘門開，中間位置｜規則示範新倉上限：多頭 0 單位（多頭與試單閘門都未開）、空頭 1 單位（Regime E 每日最多 1 單位）｜示範每單位風險 多頭 $188、空頭 $375｜未平倉風險 0.00%／上限 1%｜多倉市值 0%／上限 10%
+【二、符合規則的技術形態】股票池 518 隻 → 做多候選 59 隻 → 預備 4、B 級 10、觀察 44、剔除 1（距離太遠 27、未有形態 13、清單太弱 2、財報在即或未確認 2、疑似收購鎖價 1）
+  做多預備：MA（收窄＋抗跌強勢，清單 7/8，不通過：板塊）｜ADP（回調＋抗跌強勢，清單 6/8，不通過：板塊、成交）｜EW（回調＋抗跌強勢，清單 6/8，不通過：板塊、成交）｜MCK（回調，清單 6/8，不通過：板塊、成交）
+  做多 B 級：ABBV（回調＋抗跌強勢；尚欠：同板塊已有 2 隻（醫療））｜PG（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）｜KO（回調；尚欠：財報日未能確認）｜HLT（收窄＋回調＋抗跌強勢；尚欠：距觸發價還有 3.3%）｜ROP（回調；尚欠：距觸發價還有 5.1%）｜LH（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）｜DIS（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）｜V（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）｜AWK（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）｜ICE（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）
+  做空 A 級：LVS（清單 7/7）｜BKNG（清單 7/7）｜NFLX（清單 5/7，不通過：板塊、資金）｜B 級：EXE（尚欠：A名額已滿（3 隻），排序在後）｜BG（尚欠：現價高於觸發價 3.7%，未到位）｜AVGO（尚欠：現價高於觸發價 5.7%，未到位；3 日高位距觸發價 13.8%，超過 8%）｜RKLB（尚欠：現價高於觸發價 5.7%，未到位；3 日高位距觸發價 12.2%，超過 8%）｜VST（尚欠：現價高於觸發價 3.7%，未到位；3 日高位距觸發價 9.5%，超過 8%）
+  分散：預備和持倉合共 4 隻，分佈在 3 個板塊：醫療 2 隻（EW、MCK）；金融 1 隻（MA）；工業 1 隻（ADP）。
+  分散：名單和持倉之間沒有相關係數高於 0.75 的組合。
+  與上一份名單（12-09）比較：新入選 MA、ADP、EW、MCK；留在名單 沒有；跌出 EXPO（已不在任何做多名單）、MANH（已不在任何做多名單）、WMG（已不在任何做多名單）、CART（已不在任何做多名單）、PFGC（已不在任何做多名單）
+  跟進：PFGC（12-09 列出，做多預備，觸發位 113.55，失效位 107.75）沒有日線數據
+  跟進：MANH（12-09 列出，做多預備，觸發位 264.26，失效位 244.52）沒有日線數據
+  跟進：LVS（12-09 列出，做空 A 級，觸發位 36.27，失效位 37.79）未觸發，現價距觸發價 +1.8%
+  跟進：EXE（12-09 列出，做空 A 級，觸發位 83.15，失效位 86.46）未觸發，現價距觸發價 +1.8%
+  跟進：F（12-08 列出，做空 A 級，觸發位 11.53，失效位 12.28）12-09 觸發，持有第 2 日，+0.2R
+  跟進：EXPO（12-08 列出，做多預備，觸發位 95.23，失效位 89.34）沒有日線數據
+  跟進：CART（12-08 列出，做多預備，觸發位 58.11，失效位 55.33）沒有日線數據
+  跟進：BKNG（12-08 列出，做空 A 級，觸發位 148.04，失效位 155.40）未觸發，12-09 先穿形態失效位，計劃作廢
+  跟進：ALLY（12-08 列出，做空 A 級，觸發位 36.32，失效位 37.60）沒有日線數據
+  跟進：XYL（12-07 列出，做空 A 級，觸發位 96.45，失效位 102.95）12-10 觸發，持有第 1 日，+0.1R
+  跟進：WMG（12-07 列出，做多預備，觸發位 34.03，失效位 31.61）沒有日線數據
+  跟進：SIGI（12-07 列出，做多預備，觸發位 105.90，失效位 100.79）沒有日線數據
+  成績（8 個名單日）：做多首選（A 級或預備） 23 個，已觸發 7 個，其中失效 3 個，平均 -0.70R
+  成績（8 個名單日）：做多 B 級 65 個，已觸發 33 個，其中失效 12 個，平均 -0.48R
+  成績（8 個名單日）：做多全部候選（對照） 337 個，已觸發 121 個，其中失效 53 個，平均 -0.53R
+  成績（8 個名單日）：做空首選 13 個，已觸發 4 個，其中失效 0 個，平均 +0.44R
+  成績（8 個名單日）：做空全部候選（對照） 166 個，已觸發 14 個，其中失效 1 個，平均 +0.27R
+【三、每隻怎樣做】
+  MA｜觸發位 682.84｜規則追價上限 716.27｜失效位 653.87（4.2%，10 日低位）｜6 股（倉位 4.1%）｜2R 740.78｜3R 769.75｜財報 01-28
+  ADP｜觸發位 324.17｜規則追價上限 340.04｜失效位 313.63（3.3%，3 日低位）｜17 股（倉位 5.5%）｜2R 345.25｜3R 355.79｜財報 01-27
+  EW｜觸發位 108.37｜規則追價上限 113.67｜失效位 104.36（3.7%，3 日低位）｜46 股（倉位 5.0%）｜2R 116.39｜3R 120.41｜財報 02-09
+  MCK｜觸發位 1096.18｜規則追價上限 1149.83｜失效位 1059.01（3.4%，3 日低位）｜5 股（倉位 5.5%）｜2R 1170.51｜3R 1207.68｜財報 02-03
+  做空 LVS｜跌穿 36.26｜規則追空下限 35.18｜失效位 37.79（4.2%）｜246 股｜2R 33.22｜3R 31.69｜財報 01-27
+  做空 BKNG｜跌穿 148.70｜規則追空下限 144.24｜失效位 157.50（5.9%）｜42 股｜2R 131.10｜3R 122.29｜財報 02-24
+  做空 NFLX｜跌穿 58.73｜規則追空下限 56.97｜失效位 61.57（4.8%）｜132 股｜2R 53.06｜3R 50.23｜財報 01-19
+【近 10 日回顧】新到舊；同一日跑了幾次只列最後一次
+  12-11（五）｜分數 25｜Regime E｜閘門 空頭開｜預備：MA、ADP、EW、MCK｜新入選 MA、ADP、EW、MCK｜跌出 WMG、CART、PFGC、EXPO、MANH（今次）
+  12-10（四）｜分數 38｜Regime D｜閘門 空頭開｜預備：WMG、CART、PFGC、EXPO、MANH｜新入選 PFGC、MANH｜跌出 ROP、SIGI
+  12-09（三）｜分數 34｜Regime D｜閘門 空頭開｜預備：EXPO、WMG、CART、ROP、SIGI｜新入選 EXPO、CART｜跌出 ALLE、EHC
+  12-08（二）｜分數 35｜Regime D｜閘門 空頭開｜預備：ALLE、WMG、ROP、EHC、SIGI｜新入選 WMG、ROP、SIGI｜跌出 EXPO、FDS、DOCU
+  12-07（一）｜分數 40｜Regime D｜閘門 空頭開｜預備：ALLE、EXPO、EHC、FDS、DOCU｜新入選 EXPO、EHC、FDS、DOCU｜跌出 USFD、PCTY、EXEL、HLT
+  12-04（五）｜分數 48｜Regime C｜閘門 試單開｜A 級：USFD、ALLE、PCTY、EXEL、HLT｜新入選 EXEL、HLT｜跌出 RYAN、SIGI
+  12-03（四）｜分數 49｜Regime C｜閘門 試單開｜A 級：USFD、RYAN、SIGI、ALLE、PCTY
+  12-02（三）｜分數 47｜Regime C｜沒有執行紀錄（分數按今日數據回算）
+  12-01（二）｜分數 44｜Regime D｜沒有執行紀錄（分數按今日數據回算）
+  11-30（一）｜分數 39｜Regime D｜沒有執行紀錄（分數按今日數據回算）
+【模擬參數摘要（僅供參考，非交易指令）】簡報日 2026-12-11；規則示範上限：多頭 0 單位、空頭 1 單位；系統開市前更新（盤前價格重算）會按盤前價重新判斷每組參數
+  多頭閘門未開：以下多頭參數只作試算，規則上不適用
+  後備　｜MA｜買入｜止損限價單｜觸發價 682.85｜價格 685.44｜數量 5｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 653.87，子單期限 撤單前有效
+  後備　｜ADP｜買入｜止損限價單｜觸發價 324.18｜價格 325.45｜數量 15｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 313.63，子單期限 撤單前有效
+  後備　｜EW｜買入｜止損限價單｜觸發價 108.37｜價格 108.85｜數量 41｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 104.35，子單期限 撤單前有效
+  後備　｜MCK｜買入｜止損限價單｜觸發價 1,096.18｜價格 1,100.47｜數量 4｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 1,059.00，子單期限 撤單前有效
+  上限內｜LVS｜賣出（沽空）｜止損限價單｜觸發價 36.26｜價格 36.02｜數量 211｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 37.79，子單期限 撤單前有效｜沽空要融資戶口，並確認有貨可借
+  後備　｜BKNG｜賣出（沽空）｜止損限價單｜觸發價 148.70｜價格 147.68｜數量 37｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 157.51，子單期限 撤單前有效｜沽空要融資戶口，並確認有貨可借
+  後備　｜NFLX｜賣出（沽空）｜止損限價單｜觸發價 58.73｜價格 58.35｜數量 116｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 61.57，子單期限 撤單前有效｜沽空要融資戶口，並確認有貨可借
+【今晚時間表】香港時間（美東）；美股開市是香港時間 22:30
+  20:30（07:30）系統開市前更新（盤前價格重算）
+  22:30（09:30）美股開市
+  23:00（10:00）開市首 30 分鐘完結（開市情景判定）
+  05:00（翌日）（16:00）美股收市
+閘門：多頭 關，試單 關，空頭 開，超賣 否；空頭時機：中間位置：規則要求反彈到阻力才有新空頭形態
+支柱：趨勢 17（5 日 -13），寬度 36（5 日 -45），風險偏好 38（5 日 -12），波動率 0（5 日 -62），利率與信貸 33（5 日 +17）
+QQQ 632.60；21EMA 658.47；50 日線 690.73；200 日線 685.95；上日高低 657.43/631.66；20 日低 606.23；52 週高 762.86（-17.1%）；ATR 20.03；派發日 6
+調整低位 606.23（11-20，距之前高位 -20.5%）；數據日是反彈第 13 日，未有 FTD。
+開市參考：參考價 634.79（QQQ 盤前價（12-11 07:30 ET）），缺口 +0.35%，相當於 +0.11 ATR。
+寬度：>50 日線 41%，>200 日線 50%，>20 日線 23%（5 日前 61%）；新高 0 / 新低 11；突破成功率 39%（33 個）
+波動與利率：VIX 26.2；VXN 34.1；VIX/VIX3M 1.02；10 年期 4.93%；短端利率（13 週國庫券）三個月 +33bp，市場正在消化加息。
+自收市以來：Nasdaq 100 期貨 +0.45%；S&P 500 期貨 +0.24%；Russell 2000 期貨 +0.15%；VIX -4.68%；10 年期孳息 —；美元指數 -0.60%；原油 -5.23%；黃金 +1.00%；Bitcoin -1.06%
+板塊 1 個月：XLC +1.6%，XLE -0.7%，XLP -1.2%，XLU -1.9%，XLRE -2.7%，XLI -3.7%，XLV -4.9%，XLY -5.5%，XLB -5.9%，XLF -6.2%，XLK -8.7%
+最強行業組別：Consumer Staples Merchandise Retail；Restaurants；Movies & Entertainment；Environmental & Facilities Services；Insurance Brokers｜最弱：Semiconductor Materials & Equipment；Regional Banks；Investment Banking & Brokerage；Diversified Banks；Life & Health Insurance
+龍頭：NVDA(S4,RS2)，MU(S3,RS44)，AMD(S3,RS31)，AAPL(S3,RS78)，SPCX(S—,RS37)，TSLA(S3,RS19)，MSFT(S3,RS30)，META(S3,RS61)，SNDK(S4,RS17)，AMZN(S3,RS47)，GOOGL(S4,RS12)，AVGO(S4,RS23)，INTC(S4,RS20)，MRVL(S3,RS31)，ORCL(S4,RS2)，PLTR(S3,RS85)，LITE(S4,RS19)，LLY(S2,RS90)，NBIS(S4,RS3)，CRWV(S4,RS3)
+做多觀察｜VCP: HUM｜High Tight Flag: APP｜收窄: A, MA, PTC, TYL, HLT｜新高突破: 無｜抗跌強勢: BIIB, REGN, LH, DIS, ADP, AMGN, NDAQ, DGX, V, EW, MA, HAS｜回調: AMGN, ADP, MRNA, A, DGX, EW, MCK, DLTR｜向上缺口: 無
+做空與迴避｜回抽阻力: NFLX, LVS, BG, RKLB, BKNG, EXE, AVGO, VST｜新跌破: FICO, FIS, NOW, ARE, HBAN, DECK, BAC, NVR｜墮落龍頭: DELL, MU, HPE, AMD, ILMN, NTAP, MPC, VLO｜向下缺口: CIEN
+昨日回顧：指數：Nasdaq 100 -3.2%，S&P 500 -2.9%，道指 -3.2%，Russell 2000 -3.1%，S&P 500 等權 -2.8%，半導體 -5.1%。 板塊：最強 必需消費 -1.6%、通訊 -1.6%、能源 -1.6%；最弱 科技 -4.1%、原材料 -3.9%、工業 -3.6%。 寬度：上升 30 隻，下跌 488 隻；52 週新高 0，新低 11；Stage 2 股票佔 26%（5 日前 37%，20 日前 38%）。 龍頭：升幅最大 AVGO +2.0%、SPCX +0.9%、META -0.3%；跌幅最大 NBIS -9.9%、SNDK -8.6%、INTC -7.4%。
+財報反應：AVGO +2.0%（勝預期，升）；ADBE -2.0%（反應平淡）；CIEN -11.6%（遜預期，跌）；COST +0.7%（反應平淡）
+12-11 財報：無
+重點數據：這兩日沒有列出重點數據。
+日曆因素：無
+財報風險（3 日內）：無
+標題：Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows / Gold price today, Friday, December 11, 2026: Gold prices fall hard at open as rate increase makes presence felt across markets / Wall Street futures edge higher as AI sector recovers ground / Taiwan Semiconductor Is Set Up to Double to $700 in 2027—One Valuation Clue Tells Why / US futures bounce but AI selloff knocks Asia and Europe / Tesla Stock Is Down 18% in a Week, and Cybercab Couldn’t Stop the Slide / Broadcom Gains as Nvidia Faces New AI Risks / Are These 11 Cheap Stocks Value Traps?
+今日劇本：做多：多頭與試單閘門均關閉，做多形態只列作觀察；「抗跌強勢」名單通常是下一輪的領先股。 / 做空：中間位置：規則要求反彈到阻力才有新空頭形態。規則只容許「回抽阻力」名單內的弱股，標示「已超跌」的除外。 / 反彈嘗試：下一個交易日是第 14 日，FTD 窗口已開，留意升幅 ≥ 1.25% 且成交放大的日子。 / 突破成功率只有 39%：突破正在失敗，規則暫停突破形態。 / 近 25 日有 6 個派發日，機構仍在賣。 / Regime 由 D 降至 E：規則先減最弱的持倉。 / 有 8 隻「墮落龍頭」（過去一年升幅仍大，但已跌離高位 25% 以上、失守 50 日線）：舊強勢不構成入選理由。 / 開市：大致平開：條件是首 30 分鐘企在開市區間上半和上日收市之上。
+
+===== 消息面（文字版）2026-12-11 =====
+【昨日市場回顧】
+  指數：Nasdaq 100 -3.2%，S&P 500 -2.9%，道指 -3.2%，Russell 2000 -3.1%，S&P 500 等權 -2.8%，半導體 -5.1%。
+  板塊：最強 必需消費 -1.6%、通訊 -1.6%、能源 -1.6%；最弱 科技 -4.1%、原材料 -3.9%、工業 -3.6%。
+  寬度：上升 30 隻，下跌 488 隻；52 週新高 0，新低 11；Stage 2 股票佔 26%（5 日前 37%，20 日前 38%）。
+  龍頭：升幅最大 AVGO +2.0%、SPCX +0.9%、META -0.3%；跌幅最大 NBIS -9.9%、SNDK -8.6%、INTC -7.4%。
+【財報反應】
+  AVGO  12-09 收市後｜盈利驚喜 +2.1%｜股價 +2.0%（數據日全日）｜勝預期，升
+  ADBE  12-09 收市後｜盈利驚喜 +0.8%｜股價 -2.0%（數據日全日）｜反應平淡
+  CIEN  12-10 開市前｜盈利驚喜 -9.0%｜股價 -11.6%（數據日全日）｜遜預期，跌
+  COST  12-10 收市後｜盈利驚喜 +14.5%｜股價 +0.7%（盤後／盤前）｜反應平淡
+【12-11 及下一個交易日的財報】
+  沒有列出。
+【重點經濟數據（美東時間）】
+  這兩日沒有列出重點數據。
+【名單與持倉的財報風險（3 個交易日內）】
+  沒有。
+【市場要聞（美東時間）】
+  12-11 07:27 [SPX] Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows（Investor's Business Daily）
+  12-11 07:24 [SPX] Gold price today, Friday, December 11, 2026: Gold prices fall hard at open as rate increase makes presence felt across markets
+  12-11 07:24 [NBIS] Wall Street futures edge higher as AI sector recovers ground（Reuters）
+  12-11 07:15 [SPX] Taiwan Semiconductor Is Set Up to Double to $700 in 2027—One Valuation Clue Tells Why（24/7 Wall St.）
+  12-11 07:12 [SPX] US futures bounce but AI selloff knocks Asia and Europe（Reuters）
+  12-11 07:12 [QQQ] Tesla Stock Is Down 18% in a Week, and Cybercab Couldn’t Stop the Slide（24/7 Wall St.）
+  12-11 07:12 [AVGO] Broadcom Gains as Nvidia Faces New AI Risks（GuruFocus.com）
+  12-11 07:09 [SNDK] Are These 11 Cheap Stocks Value Traps?（Trefis）
+  12-11 07:06 [IXIC] Online travel giant to revive £1bn stock market listing in London（The Telegraph）
+  12-11 06:22 [CIEN] CIEN's Fiscal 2026 Revenues Grow 36%: Can the Momentum Continue?（Zacks）
+  12-11 06:20 [SNDK] 3 Tech Stocks to Buy Before Year-End（Motley Fool）
+  12-11 06:19 [SNDK] Is SanDisk Stock Riskier Than It Looks?（Trefis）
+  12-11 06:19 [AVGO] Are Broadcom's $50 Billion Guarantees An AI Bubble Risk?（Trefis）
+  12-11 06:17 [INTC] What Is The Biggest Threat To Intel Stock?（Trefis）
+  12-11 06:13 [INTC] Intel Stock And Two AI Chip Names Facing Export Control Pressure（Simply Wall St.）
+  12-11 06:07 [SNDK] SpaceX Stock Is a Haven In This Brutal AI Selloff（Barrons.com）
+  12-11 06:05 [NBIS] AI Could See “a Lot of Failure in the Sector, Probably Up to CoreWeave,” Without Systemic Damage, per CNBC’s Peterson（TIKR）
+  12-11 06:00 [SPX] The Fed just hiked into stocks' worst December start since 1980: Chart of the Day
+  12-11 06:00 [NBIS] CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?（Trefis）
+  12-11 06:00 [NBIS] Fed rate hike lands at the worst possible moment for the anxious AI trade
+  12-11 05:54 [CIEN] Ciena: 3 Key Takeaways for Long-Term Investors（Motley Fool）
+  12-11 05:30 [INTC] What Past CEO Scandals Say About Nvidia’s Future（The Wall Street Journal）
+  12-11 04:32 [MA] These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett（Investing.com）
+  12-11 04:18 [IXIC] Stock market today: Dow, S&P 500, Nasdaq futures rise as investors go risk-off amid AI, Fed worries

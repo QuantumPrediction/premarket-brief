@@ -1,0 +1,8 @@
+Feed,Status,Rows,Sec,Note
+財報日曆（Nasdaq 直連）,失敗,0,100.168,"0/18 日；ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+波動指數快照（Cboe，經 OpenBB）,失敗,0,0.11,"OpenBBError: [Unexpected Error] -> ContentTypeError -> 403, message='Attempt to decode JSON with unexpected mimetype: text/html; charset=utf-8', url='https://cdn-a"
+波動指數（Yahoo 後備）,成功,7,0.508,
+VIX 期貨曲線（Cboe，經 OpenBB）,失敗,0,2.222,"OpenBBError: [Unexpected Error] -> ContentTypeError -> 403, message='Attempt to decode JSON with unexpected mimetype: text/html; charset=utf-8', url='https://cdn-a"
+期權引伸波幅（Yahoo 後備，Cboe 取不到）,成功,2,2.672,1/1 隻
+盤後異動榜（Nasdaq 直連）,失敗,0,20.037,"ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+沽空數據（FINRA，經 OpenBB）,成功,5846,9.524,

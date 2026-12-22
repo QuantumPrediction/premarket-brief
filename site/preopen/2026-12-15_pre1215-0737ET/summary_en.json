@@ -1,0 +1,28 @@
+{
+ "stem": "2026-12-15_pre1215-0737ET",
+ "brief_date": "2026-12-15",
+ "run_et": "2026-12-15 07:37",
+ "head": [
+  "Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-15 | ET 07:37 · HK 20:37 | to the open 113 min",
+  "Full brief: 2026-12-15 07:35 ET; Regime E, score 23.7, short open; Model market framework (E grade): the rules’ illustrative exposure limit is zero, and every setup is listed for observation only. For research reference only.",
+  "Market: Nasdaq 100 futures +0.77%; S&P 500 futures +0.63%; Russell 2000 futures +0.48%; VIX 23.75 (-1.18); QQQ Pre-market 638.44 (+1.05%, +0.41 ATR; 07:30 ET)",
+  "Open scenario: Small gap up: the rules do not chase the first print; the condition is holding the upper half of the opening range for 30 minutes without falling back below the prior close.",
+  "[Position & order parameter simulator (recalculated at pre-market prices)]",
+  "  WMG | gates closed | Gate closed: observation only",
+  "  CART | gates closed | Gate closed: observation only",
+  "  V | gates closed | Gate closed: observation only",
+  "  HAE | gates closed | Gate closed: observation only",
+  "  LH | gates closed | Gate closed: observation only",
+  "  GLPI | gates closed | Gate closed: observation only",
+  "  F | gates closed | Gate closed: observation only",
+  "[B-grade alerts] DIS: pre-market 133.84, to trigger 134.02 only 0.1 ATR",
+  "[Tonight’s timeline] Hong Kong time (ET)"
+ ],
+ "qqq_premarket": {
+  "symbol": "QQQ",
+  "price": 638.4414,
+  "bar_start_et": "2026-12-15T07:30:00-05:00",
+  "stem": "2026-12-15_pre1215-0737ET",
+  "interval_minutes": 5
+ }
+}

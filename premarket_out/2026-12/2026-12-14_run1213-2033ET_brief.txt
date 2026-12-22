@@ -1,0 +1,137 @@
+盤前簡報 2026-12-14（數據截至 2026-12-11 收市，執行 12-13 20:33 ET）
+Regime E 空頭｜空頭閘門開，中間位置｜分數 30（昨 23，5 日前 40）｜調整中，反彈嘗試第 14 日
+【結論】模型市況框架（E 級）：規則示範敞口上限為多頭 0 單位／空頭 1 單位，僅供研究參考。
+【一、模型市況框架】Regime E 空頭｜空頭閘門開，中間位置｜規則示範新倉上限：多頭 0 單位（多頭與試單閘門都未開）、空頭 1 單位（Regime E 每日最多 1 單位）｜示範每單位風險 多頭 $188、空頭 $375｜未平倉風險 0.00%／上限 1%｜多倉市值 0%／上限 10%
+【二、符合規則的技術形態】股票池 918 隻 → 做多候選 75 隻 → 預備 5、B 級 10、觀察 58、剔除 2（距離太遠 31、未有形態 22、清單太弱 5、疑似收購鎖價 2）
+  做多預備：WMG（VCP＋抗跌強勢，清單 8/8）｜CART（收窄，清單 8/8）｜EHC（回調，清單 7/8，不通過：板塊）｜HAE（VCP＋抗跌強勢，清單 6/8，不通過：板塊、資金）｜MA（回調，清單 6/8，不通過：板塊、成交）
+  做多 B 級：MCK（回調；尚欠：同板塊已有 2 隻（醫療））｜ABBV（回調；尚欠：同板塊已有 2 隻（醫療））｜CXT（回調；尚欠：預備名額已滿（5 隻），排序在後）｜ZBH（回調；尚欠：同板塊已有 2 隻（醫療））｜EXLS（收窄＋回調；尚欠：距觸發價還有 5.7%）｜FCN（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）｜EXPO（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）｜USFD（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）｜PFGC（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）｜MTD（收窄＋回調；尚欠：距觸發價還有 4.6%）
+  做空 A 級：AA（清單 8/8）｜KTOS（清單 7/8，不通過：板塊）｜GLPI（清單 7/8，不通過：板塊）｜B 級：NVT（尚欠：A名額已滿（3 隻），排序在後）｜BKNG（尚欠：A名額已滿（3 隻），排序在後）｜AEIS（尚欠：現價高於觸發價 4.2%，未到位）｜NLY（尚欠：現價高於觸發價 4.2%，未到位）｜MKSI（尚欠：現價高於觸發價 4.2%，未到位）
+  分散：預備和持倉合共 5 隻，分佈在 4 個板塊：醫療 2 隻（EHC、HAE）；通訊 1 隻（WMG）；必需消費 1 隻（CART）；金融 1 隻（MA）。
+  分散：名單和持倉之間沒有相關係數高於 0.75 的組合。
+  與上一份名單（12-10）比較：新入選 WMG、CART、EHC、HAE；留在名單 MA；跌出 ADP（現在是觀察：距觸發價還有 3.9%；B 級名額已滿）、EW（現在是觀察：只在抗跌強勢名單，未有收縮或突破形態；B 級名額已滿）、MCK（現在是B：同板塊已有 2 隻（醫療））
+  跟進：NFLX（12-10 列出，做空 A 級，觸發位 58.73，失效位 61.57）未觸發，12-11 先穿形態失效位，計劃作廢
+  跟進：MCK（12-10 列出，做多預備，觸發位 1096.17，失效位 1059.01）未觸發，現價距觸發價 -2.3%
+  跟進：MA（12-10 列出，做多預備，觸發位 682.84，失效位 653.87）未觸發，現價距觸發價 -3.2%
+  跟進：EW（12-10 列出，做多預備，觸發位 108.37，失效位 104.36）未觸發，現價距觸發價 -2.3%
+  跟進：BKNG（12-10 列出，做空 A 級，觸發位 148.70，失效位 157.50）未觸發，12-11 先穿形態失效位，計劃作廢
+  跟進：ADP（12-10 列出，做多預備，觸發位 324.17，失效位 313.63）未觸發，12-11 先穿形態失效位，計劃作廢
+  跟進：PFGC（12-09 列出，做多預備，觸發位 113.55，失效位 107.75）12-11 觸發，持有第 1 日，-0.1R
+  跟進：MANH（12-09 列出，做多預備，觸發位 264.26，失效位 244.52）未觸發，12-11 先穿形態失效位，計劃作廢
+  跟進：LVS（12-09 列出，做空 A 級，觸發位 36.27，失效位 37.79）未觸發，12-11 先穿形態失效位，計劃作廢
+  跟進：EXE（12-09 列出，做空 A 級，觸發位 83.15，失效位 86.46）12-11 觸發，持有第 1 日，+0.5R
+  跟進：F（12-08 列出，做空 A 級，觸發位 11.53，失效位 12.28）12-09 觸發，持有第 3 日，-0.2R
+  跟進：EXPO（12-08 列出，做多預備，觸發位 95.23，失效位 89.34）未觸發，現價距觸發價 -2.0%
+  成績（9 個名單日）：做多首選（A 級或預備） 27 個，已觸發 19 個，其中失效 8 個，平均 -0.52R
+  成績（9 個名單日）：做多 B 級 73 個，已觸發 54 個，其中失效 26 個，平均 -0.55R
+  成績（9 個名單日）：做多全部候選（對照） 370 個，已觸發 211 個，其中失效 116 個，平均 -0.56R
+  成績（9 個名單日）：做空首選 15 個，已觸發 7 個，其中失效 0 個，平均 +0.32R
+  成績（9 個名單日）：做空全部候選（對照） 173 個，已觸發 55 個，其中失效 5 個，平均 +0.27R
+【三、每隻怎樣做】
+  WMG｜已升穿，觸發位 33.38｜規則追價上限 35.02｜失效位 31.61（6.2%，形態低位）｜89 股（倉位 3.0%）｜2R 37.91｜3R 40.01｜財報 02-04
+  CART｜觸發位 57.75｜規則追價上限 60.57｜失效位 55.33（4.2%，10 日低位）｜77 股（倉位 4.4%）｜2R 62.58｜3R 64.99｜財報 02-04
+  EHC｜觸發位 136.19｜規則追價上限 142.85｜失效位 130.89（3.9%，3 日低位）｜35 股（倉位 4.8%）｜2R 146.77｜3R 152.07｜財報 —
+  HAE｜觸發位 129.49｜規則追價上限 135.83｜失效位 121.76（6.0%，形態低位）｜24 股（倉位 3.1%）｜2R 144.95｜3R 152.68｜財報 02-04
+  MA｜觸發位 682.22｜規則追價上限 715.62｜失效位 653.28（4.2%，3 日低位）｜6 股（倉位 4.1%）｜2R 740.11｜3R 769.05｜財報 —
+  做空 AA｜跌穿 34.87｜規則追空下限 33.82｜失效位 36.98（6.1%）｜176 股｜2R 30.63｜3R 28.51｜回補日數 3.4｜財報 01-21
+  做空 KTOS｜跌穿 31.50｜規則追空下限 30.55｜失效位 33.54（6.5%）｜183 股｜2R 27.42｜3R 25.38｜回補日數 2.2｜財報 02-23
+  做空 GLPI｜跌穿 36.11｜規則追空下限 35.03｜失效位 37.76（4.5%）｜228 股｜2R 32.83｜3R 31.19｜回補日數 4.2｜財報 —
+【基本面（公司報表數據，只列事實）】
+  WMG｜營收按年 +7.1%、+10%、+17%｜淨利按年 +63%、轉盈、+408%｜留意：營收增長連續兩季放緩（季度截至 2026-09-30）
+  CART｜營收按年 +17%、+14%、+14%｜淨利按年 +2.1%、-4.3%、+36%｜留意：沒有（季度截至 2026-09-30）
+  EHC｜營收按年 +8.9%、+9.6%、+9.0%｜淨利按年 +18%、+8.3%、+28%｜留意：沒有（季度截至 2026-09-30）
+  HAE｜營收按年 +9.3%、+5.6%、+4.8%｜淨利按年 +20%、-3.0%、轉虧｜留意：沒有（季度截至 2026-09-26）
+  MA｜營收按年 +14%、+14%、+16%｜淨利按年 +18%、+19%、+18%｜留意：營收增長連續兩季放緩（季度截至 2026-09-30）
+  AA｜營收按年 +24%、+31%、-5.2%｜淨利按年 +108%、+148%、-22%｜留意：沒有（季度截至 2026-09-30）
+  KTOS｜營收按年 +36%、+31%、+23%｜淨利按年 轉虧、+52%、+164%｜留意：最新季虧損；自由現金流為負；股數按年 +9%（季度截至 2026-09-27）
+  GLPI｜營收按年 +9.5%、+9.0%、+6.3%｜淨利按年 -14%、+51%、+40%｜留意：沒有（季度截至 2026-09-30）
+【近 10 日回顧】新到舊；同一日跑了幾次只列最後一次
+  12-14（一）｜分數 30｜Regime E｜閘門 空頭開｜預備：WMG、CART、EHC、HAE、MA｜新入選 WMG、CART、EHC、HAE｜跌出 ADP、EW、MCK（今次）
+  12-11（五）｜分數 25｜Regime E｜閘門 空頭開｜預備：MA、ADP、EW、MCK｜新入選 MA、ADP、EW、MCK｜跌出 WMG、CART、PFGC、EXPO、MANH
+  12-10（四）｜分數 38｜Regime D｜閘門 空頭開｜預備：WMG、CART、PFGC、EXPO、MANH｜新入選 PFGC、MANH｜跌出 ROP、SIGI
+  12-09（三）｜分數 34｜Regime D｜閘門 空頭開｜預備：EXPO、WMG、CART、ROP、SIGI｜新入選 EXPO、CART｜跌出 ALLE、EHC
+  12-08（二）｜分數 35｜Regime D｜閘門 空頭開｜預備：ALLE、WMG、ROP、EHC、SIGI｜新入選 WMG、ROP、SIGI｜跌出 EXPO、FDS、DOCU
+  12-07（一）｜分數 40｜Regime D｜閘門 空頭開｜預備：ALLE、EXPO、EHC、FDS、DOCU｜新入選 EXPO、EHC、FDS、DOCU｜跌出 USFD、PCTY、EXEL、HLT
+  12-04（五）｜分數 48｜Regime C｜閘門 試單開｜A 級：USFD、ALLE、PCTY、EXEL、HLT｜新入選 EXEL、HLT｜跌出 RYAN、SIGI
+  12-03（四）｜分數 49｜Regime C｜閘門 試單開｜A 級：USFD、RYAN、SIGI、ALLE、PCTY
+  12-02（三）｜分數 47｜Regime C｜沒有執行紀錄（分數按今日數據回算）
+  12-01（二）｜分數 44｜Regime D｜沒有執行紀錄（分數按今日數據回算）
+【模擬參數摘要（僅供參考，非交易指令）】簡報日 2026-12-14；規則示範上限：多頭 0 單位、空頭 1 單位；系統開市前更新（盤前價格重算）會按盤前價重新判斷每組參數
+  多頭閘門未開：以下多頭參數只作試算，規則上不適用
+  後備　｜WMG｜開市後判定：首 30 分鐘企在 pivot 33.35 之上，限價買入，價格不高於 35.01，數量 54；成交後設賣出止損單，止損價 31.61
+  後備　｜CART｜買入｜止損限價單｜觸發價 57.75｜價格 57.92｜數量 71｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 55.33，子單期限 撤單前有效
+  後備　｜EHC｜買入｜止損限價單｜觸發價 136.19｜價格 136.82｜數量 31｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 130.89，子單期限 撤單前有效
+  後備　｜HAE｜買入｜止損限價單｜觸發價 129.49｜價格 130.15｜數量 22｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 121.75，子單期限 撤單前有效
+  後備　｜MA｜買入｜止損限價單｜觸發價 682.23｜價格 684.79｜數量 5｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 653.27，子單期限 撤單前有效
+  上限內｜AA｜賣出（沽空）｜止損限價單｜觸發價 34.86｜價格 34.58｜數量 154｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 36.99，子單期限 撤單前有效｜沽空要融資戶口，並確認有貨可借
+  後備　｜KTOS｜賣出（沽空）｜止損限價單｜觸發價 31.49｜價格 31.18｜數量 158｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 33.54，子單期限 撤單前有效｜沽空要融資戶口，並確認有貨可借
+  後備　｜GLPI｜賣出（沽空）｜止損限價單｜觸發價 36.11｜價格 35.95｜數量 206｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 37.76，子單期限 撤單前有效｜沽空要融資戶口，並確認有貨可借
+【今晚時間表】香港時間（美東）；美股開市是香港時間 22:30
+  20:30（07:30）系統開市前更新（盤前價格重算）
+  22:30（09:30）美股開市
+  23:00（10:00）開市首 30 分鐘完結（開市情景判定）
+  05:00（翌日）（16:00）美股收市
+  05:05（翌日）（16:05）ORCL 公佈業績（收市後；大型股）
+閘門：多頭 關，試單 關，空頭 開，超賣 否；空頭時機：中間位置：規則要求反彈到阻力才有新空頭形態
+支柱：趨勢 17（5 日 +0），寬度 27（5 日 -55），風險偏好 38（5 日 +12），波動率 50（5 日 +0），利率與信貸 33（5 日 +17）
+QQQ 640.57；21EMA 656.85；50 日線 688.70；200 日線 686.11；上日高低 645.28/631.68；20 日低 606.23；52 週高 762.86（-16.0%）；ATR 18.23；派發日 6
+調整低位 606.23（11-20，距之前高位 -20.5%）；數據日是反彈第 14 日，未有 FTD。
+開市參考：參考價 645.59（按 Nasdaq 100 期貨自收市以來的變動推算），缺口 +0.78%，相當於 +0.28 ATR。
+寬度：>50 日線 40%，>200 日線 45%，>20 日線 29%（5 日前 62%）；新高 4 / 新低 40；突破成功率 37%（70 個）
+波動與利率：VIX 23.2；VXN 31.0；VIX/VIX3M 0.96；10 年期 4.88%；短端利率（13 週國庫券）三個月 +31bp，市場正在消化加息。
+自收市以來：Nasdaq 100 期貨 +0.78%；S&P 500 期貨 +0.76%；Russell 2000 期貨 +0.68%；VIX —；10 年期孳息 —；美元指數 +0.01%；原油 +0.82%；黃金 +0.19%；Bitcoin +2.14%
+板塊 1 個月：XLC +2.2%，XLRE -2.3%，XLP -2.4%，XLI -4.4%，XLU -4.6%，XLY -4.7%，XLV -5.0%，XLB -6.0%，XLE -7.2%，XLF -7.4%，XLK -10.5%
+最強行業組別：Research & Consulting Services；Data Processing & Outsourced Services；Diversified Support Services；Movies & Entertainment；Health Care Distributors｜最弱：Semiconductor Materials & Equipment；Agricultural Products & Services；Regional Banks；Oil & Gas Equipment & Services；Diversified Banks
+龍頭：NVDA(S4,RS3)，MU(S3,RS44)，AMD(S3,RS40)，AAPL(S3,RS73)，SPCX(S—,RS58)，TSLA(S3,RS25)，MSFT(S3,RS35)，META(S2,RS81)，SNDK(S4,RS16)，AMZN(S3,RS61)，GOOGL(S4,RS11)，AVGO(S1,RS55)，INTC(S4,RS22)，MRVL(S4,RS29)，ORCL(S4,RS2)，PLTR(S3,RS82)，LLY(S2,RS91)，LITE(S4,RS19)，NBIS(S4,RS3)，CRWV(S4,RS2)
+做多觀察｜VCP: HAE, WMG, MOH｜High Tight Flag: APP｜收窄: A, PTC, EXLS, MTD, CART, TYL, PAG｜新高突破: 無｜抗跌強勢: BIIB, FCN, REGN, EXPO, LIVN, HAE, CHH, LH, ABNB, AMGN, ELAN, AHR｜回調: AMGN, DOCU, PCTY, PVH, MRNA, A, ELF, MSI｜向上缺口: 無
+做空與迴避｜回抽阻力: KTOS, AA, FN, AEIS, NFLX, LEA, LVS, NLY｜新跌破: MSTR, MUR, HUBS, CYTK, WAL, MTDR, HAL, CEG｜墮落龍頭: DELL, HPE, MU, PBF, DINO, AMD, ILMN, NTAP, MPC, VLO, HALO｜向下缺口: GME, RH, PR, FANG
+昨日回顧：指數：Nasdaq 100 +1.3%，S&P 500 +0.3%，道指 -0.3%，Russell 2000 -0.3%，S&P 500 等權 -0.2%，半導體 +3.3%。 板塊：最強 通訊 +1.3%、科技 +1.2%、非必需消費 +0.8%；最弱 能源 -4.8%、公用 -2.5%、必需消費 -0.7%。 寬度：上升 477 隻，下跌 437 隻；52 週新高 4，新低 40；Stage 2 股票佔 26%（5 日前 35%，20 日前 34%）。 龍頭：升幅最大 AVGO +8.7%、MU +6.6%、META +5.9%；跌幅最大 CRWV -7.2%、NBIS -6.6%、GOOGL -1.2%。
+財報反應：COST -1.6%（勝預期但跌：弱）；RH -22.6%（遜預期，跌）
+12-14 財報：ORCL（收市後）
+重點數據：這兩日沒有列出重點數據。
+日曆因素：無
+財報風險（3 日內）：無
+標題：Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead / ‘Buy and Hold Is Not a Strategy,’ Jim Cramer Just Warned Investors Who Never Check Their Stocks. Here’s What $100,000 Left Alone in an S&P 500 Index Fund Did Since ‘Mad Money’ Began / Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test / Could Nvidia Really Go to $0? My Honest Answer. / Goldman Sachs reveals its ‘up and over’ stock strategy for 2027 / Asia stocks bounce, eyes on central banks and Nvidia / Nikkei Rises 2.0%; Tech Stocks Advance / Opinion: “We’re in a Bubble and We’re Going to Have a Bigger Bubble,” per Mike Novogratz. Then a Nasdaq Plunge
+今日劇本：做多：多頭與試單閘門均關閉，做多形態只列作觀察；「抗跌強勢」名單通常是下一輪的領先股。 / 做空：中間位置：規則要求反彈到阻力才有新空頭形態。規則只容許「回抽阻力」名單內的弱股，標示「已超跌」的除外。 / 反彈嘗試：下一個交易日是第 15 日，FTD 窗口已開，留意升幅 ≥ 1.25% 且成交放大的日子。 / 突破成功率只有 37%：突破正在失敗，規則暫停突破形態。 / 近 25 日有 6 個派發日，機構仍在賣。 / 有 11 隻「墮落龍頭」（過去一年升幅仍大，但已跌離高位 25% 以上、失守 50 日線）：舊強勢不構成入選理由。 / 開市：小幅高開：規則不追開市第一口價；條件是首 30 分鐘企在開市區間上半，而且沒有跌回上日收市之下。
+補充數據層（只供參考，不計入分數）：波動結構：VIX 23.2，VIX3M 24.2，比率 0.96（接近持平）；VIX9D 23.3，高於 VIX。市場仍然緊張，但未到恐慌定價；比率回落到 0.95 以下才算回復正常。 QQQ 引伸波幅：到 12-14（3 日）的平價跨式成本 1.6%，打和位 630.67 至 651.33。 做空候選中回補日數 5 日以上的：LEA（7.7 日）、DVA（6.3 日），軋空風險高。
+
+===== 消息面（文字版）2026-12-14 =====
+【昨日市場回顧】
+  指數：Nasdaq 100 +1.3%，S&P 500 +0.3%，道指 -0.3%，Russell 2000 -0.3%，S&P 500 等權 -0.2%，半導體 +3.3%。
+  板塊：最強 通訊 +1.3%、科技 +1.2%、非必需消費 +0.8%；最弱 能源 -4.8%、公用 -2.5%、必需消費 -0.7%。
+  寬度：上升 477 隻，下跌 437 隻；52 週新高 4，新低 40；Stage 2 股票佔 26%（5 日前 35%，20 日前 34%）。
+  龍頭：升幅最大 AVGO +8.7%、MU +6.6%、META +5.9%；跌幅最大 CRWV -7.2%、NBIS -6.6%、GOOGL -1.2%。
+【財報反應】
+  COST  12-10 收市後｜盈利驚喜 +14.5%｜股價 -1.6%（數據日全日）｜勝預期但跌：弱
+  RH    12-10 收市後｜盈利驚喜 -124.5%｜股價 -22.6%（數據日全日）｜遜預期，跌
+【12-14 及下一個交易日的財報】
+  ORCL  12-14 收市後｜Oracle Corporation
+  NDSN  12-15 收市後｜Nordson Corporation
+【重點經濟數據（美東時間）】
+  這兩日沒有列出重點數據。
+【名單與持倉的財報風險（3 個交易日內）】
+  沒有。
+【市場要聞（美東時間）】
+  12-13 20:25 [SPX] Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead（Investor's Business Daily）
+  12-13 20:17 [SPX] ‘Buy and Hold Is Not a Strategy,’ Jim Cramer Just Warned Investors Who Never Check Their Stocks. Here’s What $100,000 Left Alone in an S&P 500 Index Fund Did Since ‘Mad Money’ Began（24/7 Wall St.）
+  12-13 20:13 [SPX] Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test（BeInCrypto）
+  12-13 20:07 [SPX] Could Nvidia Really Go to $0? My Honest Answer.（Motley Fool）
+  12-13 20:03 [SPX] Goldman Sachs reveals its ‘up and over’ stock strategy for 2027（TheStreet）
+  12-13 19:42 [MU] Asia stocks bounce, eyes on central banks and Nvidia（Reuters）
+  12-13 19:30 [IXIC] Nikkei Rises 2.0%; Tech Stocks Advance（The Wall Street Journal）
+  12-13 18:50 [IXIC] Opinion: “We’re in a Bubble and We’re Going to Have a Bigger Bubble,” per Mike Novogratz. Then a Nasdaq Plunge（TIKR）
+  12-13 18:05 [MU] Stock Futures Are Rising Ahead of Oracle, Micron Earnings（Barrons.com）
+  12-13 17:30 [AVGO] Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.（Motley Fool）
+  12-13 16:35 [CRWV] “No AI Company Is Too Big to Fail,” Says Sen. Adam Schiff. CoreWeave and Oracle Shouldn’t Count on Washington（TIKR）
+  12-13 16:33 [MU] Elon Musk and JPMorgan send blunt signal to Micron stock investors（TheStreet）
+  12-13 15:23 [AVGO] If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy（Motley Fool）
+  12-13 15:21 [MU] A Korean Memory Maker Will “Reduce NAND Equipment Orders”, per FundaAI. Less Supply Helps Sandisk. The Reason Doesn’t（TIKR）
+  12-13 14:47 [COST] UBS stays bullish on Costco as tariff refunds cut members' prices（TheStreet）
+  12-13 14:05 [COST] $10,000 Invested in Costco Stock 5 Years Ago Beat Amazon. Here’s the Better Buy for 2027.（Motley Fool）
+  12-13 14:00 [IXIC] Inflation, Home Sales, Oracle, Micron, Nike, and More to Watch This Week（Barrons.com）
+  12-13 12:20 [IXIC] The 3 Best Healthcare Stocks to Own if the AI Bubble Keeps Deflating（Motley Fool）
+  12-13 12:20 [CRWV] Opinion: AI Borrowers Will Pay “11%, 12%, 13%, 14%, 15%,” per Chamath Palihapitiya. CoreWeave’s Bonds Already Do（TIKR）
+  12-13 12:20 [CRWV] If You Bought Jim Cramer’s Picks 1 Year Ago Today, Here’s What You’d Have（Insider Monkey）
+  12-13 12:00 [AVGO] Nvidia investors may be walking into a dangerous trap
+  12-13 11:52 [AVGO] Is Broadcom Stock a Buy Right Now?（Motley Fool）
+  12-13 11:07 [COST] Costco is making a big change to the shopping experience（TheStreet）
+  12-13 10:49 [AVGO] No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom（TIKR）

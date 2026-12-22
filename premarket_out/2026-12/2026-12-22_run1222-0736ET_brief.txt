@@ -1,0 +1,119 @@
+盤前簡報 2026-12-22（數據截至 2026-12-21 收市，執行 12-22 07:36 ET）
+Regime C 震盪｜只有試單閘門開｜分數 54（昨 46，5 日前 24）｜升勢受壓
+【結論】模型市況框架（C 級）：規則示範敞口上限為多頭 1 單位／空頭 0 單位，僅供研究參考。
+【一、模型市況框架】Regime C 震盪｜只有試單閘門開｜規則示範新倉上限：多頭 1 單位（Regime C 每日最多 1 單位）｜示範每單位風險 多頭 $188｜未平倉風險 0.00%／上限 2%｜多倉市值 0%／上限 30%
+【二、符合規則的技術形態】股票池 918 隻 → 做多候選 12 隻 → A 級 3、B 級 7、觀察 0、剔除 2（疑似收購鎖價 2）
+  做多 A 級：FOXA（收窄，清單 7/8，不通過：資金）｜CART（收窄＋回調，清單 7/8，不通過：板塊）｜MMM（回調，清單 6/8，不通過：收縮、成交）
+  做多 B 級：MOH（收窄；尚欠：10 日低位距入場價超過 8%：等形態再收窄）｜THC（新高突破＋抗跌強勢；尚欠：清單有 3 項不通過（板塊、收縮、成交））｜URI（回調；尚欠：清單有 3 項不通過（收縮、成交、資金））｜ANF（收窄；尚欠：距觸發價還有 3.1%；10 日低位距入場價超過 8%：等形態再收窄）｜CBOE（收窄＋回調；尚欠：距觸發價還有 5.9%；10 日低位距入場價超過 8%：等形態再收窄）｜BAX（收窄＋回調；尚欠：距觸發價還有 4.5%；清單有 3 項不通過（板塊、資金、距離））｜PLTR（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態；清單有 3 項不通過（收縮、成交、資金））
+  分散：A 級和持倉合共 3 隻，分佈在 3 個板塊：通訊 1 隻（FOXA）；必需消費 1 隻（CART）；工業 1 隻（MMM）。
+  分散：名單和持倉之間沒有相關係數高於 0.75 的組合。
+  與上一份名單（12-18）比較：新入選 FOXA、CART；留在名單 MMM；跌出 PANW（已不在任何做多名單）、CSCO（已不在任何做多名單）
+  跟進：PANW（12-18 列出，做多 A 級，觸發位 481.72，失效位 467.06）12-21 觸發，持有第 1 日，+0.8R
+  跟進：MMM（12-18 列出，做多 A 級，觸發位 188.01，失效位 174.85）未觸發，現價距觸發價 -1.5%
+  跟進：CSCO（12-18 列出，做多 A 級，觸發位 130.50，失效位 125.05）12-21 觸發，持有第 1 日，+0.2R
+  跟進：PCTY（12-17 列出，做多 A 級，觸發位 178.28，失效位 165.86）未觸發，現價距觸發價 -2.4%
+  跟進：EXPD（12-17 列出，做多 A 級，觸發位 201.36，失效位 192.11）12-18 觸發，持有第 2 日，-0.2R
+  跟進：CBOE（12-17 列出，做多 A 級，觸發位 374.20，失效位 358.31）12-18 觸發，持有第 2 日，-0.4R
+  跟進：CART（12-17 列出，做多 A 級，觸發位 57.29，失效位 55.31）未觸發，現價距觸發價 -1.8%
+  跟進：BG（12-17 列出，做空預備，觸發位 85.47，失效位 88.74）未觸發，12-18 先穿形態失效位，計劃作廢
+  跟進：AHR（12-17 列出，做多 A 級，觸發位 63.31，失效位 61.03）12-18 觸發，持有第 2 日，+0.1R
+  跟進：VLTO（12-16 列出，做多 A 級，觸發位 118.25，失效位 112.23）未觸發，現價距觸發價 -2.2%
+  跟進：SN（12-16 列出，做多 A 級，觸發位 248.80，失效位 236.08）12-17 觸發，持有第 3 日，+0.4R
+  跟進：SIGI（12-16 列出，做多 A 級，觸發位 101.85，失效位 97.22）未觸發，現價距觸發價 -0.4%
+  成績（14 個名單日）：做多首選（A 級或預備） 45 個，已觸發 29 個，其中失效 11 個，平均 -0.38R
+  成績（14 個名單日）：做多 B 級 110 個，已觸發 72 個，其中失效 50 個，平均 -0.57R
+  成績（14 個名單日）：做多全部候選（對照） 514 個，已觸發 266 個，其中失效 178 個，平均 -0.49R
+  成績（14 個名單日）：做空首選 20 個，已觸發 9 個，其中失效 2 個，平均 -0.34R
+  成績（14 個名單日）：做空全部候選（對照） 296 個，已觸發 71 個，其中失效 18 個，平均 +0.00R
+【三、每隻怎樣做】
+  FOXA｜觸發位 72.31｜規則追價上限 75.85｜失效位 67.49（6.7%，10 日低位）｜38 股（倉位 2.7%）｜2R 81.96｜3R 86.78｜財報 02-04
+  CART｜觸發位 57.08｜規則追價上限 59.87｜失效位 55.31（3.1%，10 日低位）｜106 股（倉位 6.1%）｜2R 60.61｜3R 62.37｜財報 02-04
+  MMM｜觸發位 188.01｜規則追價上限 197.21｜失效位 176.20（6.3%，3 日低位）｜15 股（倉位 2.8%）｜2R 211.61｜3R 223.42｜財報 01-19
+【近 10 日回顧】新到舊；同一日跑了幾次只列最後一次
+  12-22（二）｜分數 54｜Regime C｜閘門 試單開｜A 級：FOXA、CART、MMM｜新入選 FOXA、CART｜跌出 CSCO、PANW（今次）
+  12-21（一）｜分數 46｜Regime D｜閘門 試單、空頭開｜A 級：CSCO、PANW、MMM｜新入選 CSCO、PANW、MMM｜跌出 CART、AHR、CBOE、PCTY、EXPD
+  12-18（五）｜分數 37｜Regime E｜閘門 試單、空頭開｜A 級：CART、AHR、CBOE、PCTY、EXPD｜新入選 CART、AHR、CBOE、PCTY、EXPD｜跌出 HAE、A、SN、VLTO、SIGI
+  12-17（四）｜分數 23｜Regime E｜閘門 試單、空頭開｜A 級：HAE、A、SN、VLTO、SIGI｜新入選 A、SN、VLTO、SIGI｜跌出 WMG、CART、V、LH
+  12-16（三）｜分數 19｜Regime E｜沒有執行紀錄（分數按今日數據回算）
+  12-15（二）｜分數 24｜Regime E｜閘門 空頭開｜預備：WMG、CART、V、HAE、LH｜新入選 V、LH｜跌出 EHC、MA
+  12-14（一）｜分數 30｜Regime E｜閘門 空頭開｜預備：WMG、CART、EHC、HAE、MA｜新入選 WMG、CART、EHC、HAE｜跌出 ADP、EW、MCK｜當日跑了 2 次
+  12-11（五）｜分數 25｜Regime E｜閘門 空頭開｜預備：MA、ADP、EW、MCK｜新入選 MA、ADP、EW、MCK｜跌出 WMG、CART、PFGC、EXPO、MANH
+  12-10（四）｜分數 38｜Regime D｜閘門 空頭開｜預備：WMG、CART、PFGC、EXPO、MANH｜新入選 PFGC、MANH｜跌出 ROP、SIGI
+  12-09（三）｜分數 34｜Regime D｜閘門 空頭開｜預備：EXPO、WMG、CART、ROP、SIGI
+【模擬參數摘要（僅供參考，非交易指令）】簡報日 2026-12-22；規則示範上限：多頭 1 單位；系統開市前更新（盤前價格重算）會按盤前價重新判斷每組參數
+  上限內｜FOXA｜買入｜止損限價單｜觸發價 72.32｜價格 72.72｜數量 35｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 67.49，子單期限 撤單前有效
+  後備　｜CART｜買入｜止損限價單｜觸發價 57.08｜價格 57.24｜數量 96｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 55.31，子單期限 撤單前有效
+  後備　｜MMM｜買入｜止損限價單｜觸發價 188.01｜價格 188.84｜數量 14｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 176.20，子單期限 撤單前有效
+【今晚時間表】香港時間（美東）；美股開市是香港時間 22:30
+  20:30（07:30）系統開市前更新（盤前價格重算）
+  22:00（09:00）PAYX 公佈業績（開市前；大型股）
+  22:30（09:30）美股開市
+  23:00（10:00）開市首 30 分鐘完結（開市情景判定）
+  23:00（10:00）★★ Consumer Confidence*
+  05:00（翌日）（16:00）美股收市
+  05:05（翌日）（16:05）KBH 公佈業績（收市後；大型股）
+閘門：多頭 關，試單 開，空頭 關，超賣 否；空頭時機：不適用
+支柱：趨勢 42（5 日 +25），寬度 45（5 日 +36），風險偏好 62（5 日 +25），波動率 88（5 日 +50），利率與信貸 50（5 日 +17）
+QQQ 677.99；21EMA 656.78；50 日線 676.67；200 日線 687.53；上日高低 681.60/672.93；20 日低 607.74；52 週高 762.86（-11.1%）；ATR 15.26；派發日 3
+調整低位 606.23（11-20，距之前高位 -20.5%）；FTD 出現於 12-18，仍然有效。
+開市參考：參考價 669.30（QQQ 盤前價（12-22 07:35 ET）），缺口 -1.28%，相當於 -0.57 ATR。
+寬度：>50 日線 40%，>200 日線 46%，>20 日線 40%（5 日前 25%）；新高 7 / 新低 11；突破成功率 31%（51 個）
+波動與利率：VIX 17.0；VXN 22.7；VIX/VIX3M 0.85；10 年期 5.01%；短端利率（13 週國庫券）三個月 +30bp，市場正在消化加息。
+自收市以來：Nasdaq 100 期貨 -1.24%；S&P 500 期貨 -0.35%；Russell 2000 期貨 -0.29%；VIX +4.60%；10 年期孳息 —；美元指數 -0.08%；原油 +1.51%；黃金 -0.81%；Bitcoin +1.67%
+板塊 1 個月：XLC +12.5%，XLK +5.1%，XLI +3.7%，XLRE +3.5%，XLY +1.7%，XLV +0.7%，XLU +0.4%，XLE +0.1%，XLB -0.3%，XLF -0.7%，XLP -1.9%
+最強行業組別：Movies & Entertainment；Data Processing & Outsourced Services；Aerospace & Defense；Diversified Support Services；Health Care Facilities｜最弱：Homebuilding；Regional Banks；Agricultural Products & Services；Life & Health Insurance；Diversified Banks
+龍頭：NVDA(S4,RS5)，MU(S1,RS53)，AAPL(S3,RS70)，AMD(S2,RS57)，SPCX(S—,RS60)，TSLA(S2,RS53)，MSFT(S3,RS40)，META(S2,RS78)，AMZN(S2,RS82)，SNDK(S4,RS21)，GOOGL(S4,RS27)，AVGO(S1,RS87)，INTC(S4,RS37)，MRVL(S4,RS50)，ORCL(S1,RS16)，LLY(S3,RS82)，PLTR(S2,RS94)，LITE(S1,RS41)，NBIS(S4,RS19)，BE(S1,RS52)
+做多觀察｜VCP: 無｜High Tight Flag: APP, LSCC｜收窄: ANF, CBOE, MOH, FOXA, CART, BILL, BAX, PAG｜新高突破: THC｜抗跌強勢: THC, PLTR｜回調: CBOE, CART, BAX, URI, MMM｜向上缺口: 無
+做空與迴避｜回抽阻力: DY, AMKR, ARE, MP, STWD, LEA, NVDA, LRCX｜新跌破: BBWI, KBH, WY, DHI, NEU｜墮落龍頭: MRVL, DELL, PBF, HPE, DINO, MPC｜向下缺口: 無
+昨日回顧：指數：Nasdaq 100 +0.0%，S&P 500 +0.6%，道指 +0.4%，Russell 2000 +0.3%，S&P 500 等權 -0.1%，半導體 -1.0%。 板塊：最強 能源 +1.5%、通訊 +1.4%、工業 +0.8%；最弱 必需消費 -1.1%、非必需消費 +0.1%、房地產 +0.2%。 寬度：上升 559 隻，下跌 354 隻；52 週新高 7，新低 11；Stage 2 股票佔 24%（5 日前 22%，20 日前 20%）。 龍頭：升幅最大 GOOGL +2.7%、AVGO +2.2%、AMZN +2.0%；跌幅最大 NBIS -6.4%、AMD -1.5%、SPCX -1.4%。
+財報反應：無
+12-22 財報：PAYX（開市前），KBH（收市後）
+重點數據：★★10:00 Consumer Confidence*
+日曆因素：12-24 聖誕前夕，13:00 提早收市。 12-25 聖誕節休市。
+財報風險（3 日內）：KBH（新跌破，12-22 ⚠今日）
+標題：Stocks Just Flashed a Signal Seen Before the Dot-Com Crash and the 2022 Bear Market. Here's What Investors Should Know / 2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980 / The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now / Santa Rally on hold? U.S. equity bears refuse to back down / Coatue and Tiger Global Own $3 Billion of Broadcom. After a 6-Month Downturn, Baird Says 76% Returns Are Coming / Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here / BofA’s 2026 Santa Rally playbook: Signals and S&P 500 levels to watch / Alphabet's Search Still Pays For Its AI Build-Out
+今日劇本：做多：只有試單閘門開，規則示範注碼為標準風險的 25%。 / 日曆：12-24 聖誕前夕，13:00 提早收市。 12-25 聖誕節休市。 / 財報風險：KBH（新跌破，12-22 ⚠今日）。規則不對 3 個交易日內有財報的股票列出新形態。 / 突破成功率只有 31%：突破正在失敗，規則暫停突破形態。 / Regime 由 D 升至 C（已連續兩日確認）。 / 有 6 隻「墮落龍頭」（過去一年升幅仍大，但已跌離高位 25% 以上、失守 50 日線）：舊強勢不構成入選理由。 / 開市：小幅低開：條件是守住上日低位，並重上開市區間高位。
+
+===== 消息面（文字版）2026-12-22 =====
+【昨日市場回顧】
+  指數：Nasdaq 100 +0.0%，S&P 500 +0.6%，道指 +0.4%，Russell 2000 +0.3%，S&P 500 等權 -0.1%，半導體 -1.0%。
+  板塊：最強 能源 +1.5%、通訊 +1.4%、工業 +0.8%；最弱 必需消費 -1.1%、非必需消費 +0.1%、房地產 +0.2%。
+  寬度：上升 559 隻，下跌 354 隻；52 週新高 7，新低 11；Stage 2 股票佔 24%（5 日前 22%，20 日前 20%）。
+  龍頭：升幅最大 GOOGL +2.7%、AVGO +2.2%、AMZN +2.0%；跌幅最大 NBIS -6.4%、AMD -1.5%、SPCX -1.4%。
+【日曆因素】
+  12-24 聖誕前夕，13:00 提早收市。
+  12-25 聖誕節休市。
+【財報反應】
+  這兩日沒有股票池內的公司公佈財報。
+【12-22 及下一個交易日的財報】
+  PAYX  12-22 開市前｜Paychex, Inc.
+  KBH   12-22 收市後｜KB Home｜在名單或持倉內
+【重點經濟數據（美東時間）】
+  ★★  12-22 10:00　Consumer Confidence*｜前值 103.3
+【名單與持倉的財報風險（3 個交易日內）】
+  KBH（新跌破，12-22 ⚠今日）
+【市場要聞（美東時間）】
+  12-22 07:24 [SPX] Stocks Just Flashed a Signal Seen Before the Dot-Com Crash and the 2022 Bear Market. Here's What Investors Should Know（Motley Fool）
+  12-22 07:20 [SPX] 2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980（Motley Fool）
+  12-22 07:20 [SPX] The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now（Motley Fool）
+  12-22 07:19 [SPX] Santa Rally on hold? U.S. equity bears refuse to back down（Investing.com）
+  12-22 07:19 [AVGO] Coatue and Tiger Global Own $3 Billion of Broadcom. After a 6-Month Downturn, Baird Says 76% Returns Are Coming（24/7 Wall St.）
+  12-22 07:07 [GOOGL] Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here（24/7 Wall St.）
+  12-22 07:05 [SPX] BofA’s 2026 Santa Rally playbook: Signals and S&P 500 levels to watch（Investing.com）
+  12-22 07:00 [GOOGL] Alphabet's Search Still Pays For Its AI Build-Out（Trefis）
+  12-22 07:00 [GOOGL] Anthropic blocks AI research on Claude, but not for itself
+  12-22 06:39 [GOOGL] Goldman Sachs Expects Big Tech to Sell $440 Billion of Bonds in 2027. Here's What Investors Should Do Now（Motley Fool）
+  12-22 06:23 [IXIC] Citi’s Chew says bearish exposure remains elevated despite short covering（Investing.com）
+  12-22 06:20 [AVGO] Morgan Stanley Sees a $15.7 Billion Catalyst for Broadcom Stock（GuruFocus.com）
+  12-22 06:16 [GOOGL] Market Chatter: Spotify, Google, TikTok Under Investigation in Italy Over Unpaid VAT（MT Newswires）
+  12-22 06:13 [GOOGL] Analysis-Chastened by the US midterms, data center industry tries to win over wary Americans（Reuters）
+  12-22 05:57 [IXIC] Stock Market News for Dec 22, 2026（Zacks）
+  12-22 05:53 [IXIC] Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus（Stocktwits）
+  12-22 05:12 [AVGO] S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters（Reuters）
+  12-22 05:10 [NBIS] Demand From “Southeast Asia and Neoclouds” Was Hit, Says Micron’s CEO. Micron’s Weak Spot Isn’t the Hyperscalers（TIKR）
+  12-22 05:08 [AVGO] Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan（Motley Fool）
+  12-22 04:04 [SPX] Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses
+  12-22 01:20 [AVGO] Is Broadcom a Millionaire-Maker Stock?（Motley Fool）
+  12-21 16:36 [NBIS] Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner（TIKR）
+  12-21 16:21 [NBIS] Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor（Investing.com）
+  12-21 16:09 [IXIC] Stocks close higher to start the holiday week
