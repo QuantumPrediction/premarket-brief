@@ -1,0 +1,124 @@
+Pre-market brief 2026-12-21 (data as of 2026-12-18 close, run 12-20 20:32 ET)
+Regime D Defensive | Only the pilot gate open | score 46 (prev 37, 5 days ago 30) | FTD after the correction (12-18); pilot stage
+[Bottom line] Model market framework (D grade): the rules’ illustrative exposure limit is long 1 unit / short 0 units. For research reference only.
+[1. Model market framework] Regime D Defensive | Only the pilot gate open | Rule exposure limit: long 1 unit (Regime D daily maximum of 1 unit), short 0 units (short setups are watch only (they lost money per trade on average in the backtest)) | Illustrative risk per unit: long $188, short $375 | Open risk 0.00% / cap 1% | Long exposure 0% / cap 10%
+[2. Rule-matched setups] Universe 918 names → long candidates 15 names → A grade 3, B grade 10, watch 0, excluded 2 (Possible takeover pin 2)
+  Long A: CSCO (New-high breakout, checklist 7/8, fails: Contraction) | PANW (New-high breakout, checklist 6/8, fails: Contraction, Money flow) | MMM (Pullback, checklist 6/8, fails: Contraction, Volume)
+  Long B grade: CDW (Relative strength; still needs: Only on the relative-strength list; no contraction or breakout pattern yet) | AXTA (Pullback; still needs: Checklist: 3 items fail (Sector, Contraction, Volume)) | ANF (Tightening; still needs: Distance to trigger 3.7%; 10-day low from entry, more than 8%: wait for the pattern to tighten further) | CBOE (Tightening; still needs: Distance to trigger 5.3%; 10-day low from entry, more than 8%: wait for the pattern to tighten further) | BAX (Tightening; still needs: Distance to trigger 4.7%; Checklist: 3 items fail (Sector, Money flow, Distance)) | FOXA (Tightening; still needs: Distance to trigger 5.3%; Checklist: 3 items fail (RS, Money flow, Distance)) | CRL (Pullback; still needs: 3-day low from entry, more than 8%: wait for the pattern to tighten further; Checklist: 3 items fail (Sector, Volume, Money flow)) | URI (Pullback; still needs: 3-day low from entry, more than 8%: wait for the pattern to tighten further; Checklist: 3 items fail (Contraction, Volume, Money flow)) | CPAY (Relative strength; still needs: Only on the relative-strength list; no contraction or breakout pattern yet; Checklist: 3 items fail (Sector, Contraction, Volume)) | DRI (Relative strength; still needs: Only on the relative-strength list; no contraction or breakout pattern yet; Checklist: 3 items fail (Sector, Contraction, Volume))
+  Short watch: none | B grade: NEU (still needs: Earnings date unconfirmed) | WMS (still needs: Earnings date unconfirmed) | GLPI (still needs: Earnings date unconfirmed) | GGG (still needs: Earnings date unconfirmed) | PCAR (still needs: Earnings date unconfirmed)
+  Diversification: A grade with positions, total 3 names, across 2 sectors: Technology 2 names (CSCO, PANW); Industrials 1 name (MMM).
+  Diversification: No pair among watchlist and positions has a correlation above 0.75.
+  Compared with the previous list (12-17): new CSCO, PANW, MMM; stayed none; dropped CART (now Excluded: Range abnormally small (ATR 1.4%, 10-day range 2.7%), likely pinned after a takeover, not a tightening pattern), AHR (No longer on any long list), CBOE (now B: Distance to trigger 5.3%; 10-day low from entry, more than 8%: wait for the pattern to tighten further), PCTY (No longer on any long list), EXPD (No longer on any long list)
+  Follow-up: PCTY (12-17 listed, Long A, Trigger 178.28, invalidation 165.86) Not triggered, price to trigger -1.8%
+  Follow-up: EXPD (12-17 listed, Long A, Trigger 201.36, invalidation 192.11) 12-18 Triggered, holding day 1, -0.2R
+  Follow-up: CBOE (12-17 listed, Long A, Trigger 374.20, invalidation 358.31) 12-18 Triggered, holding day 1, -0.2R
+  Follow-up: CART (12-17 listed, Long A, Trigger 57.29, invalidation 55.31) Not triggered, price to trigger -1.7%
+  Follow-up: BG (12-17 listed, Short ready, Trigger 85.47, invalidation 88.74) Not triggered, 12-18 invalidation reached first, plan void
+  Follow-up: AHR (12-17 listed, Long A, Trigger 63.31, invalidation 61.03) 12-18 Triggered, holding day 1, +0.0R
+  Follow-up: VLTO (12-16 listed, Long A, Trigger 118.25, invalidation 112.23) Not triggered, price to trigger -2.4%
+  Follow-up: SN (12-16 listed, Long A, Trigger 248.80, invalidation 236.08) 12-17 Triggered, holding day 2, +0.3R
+  Follow-up: SIGI (12-16 listed, Long A, Trigger 101.85, invalidation 97.22) Not triggered, price to trigger -1.5%
+  Follow-up: A (12-16 listed, Long A, Trigger 186.52, invalidation 172.68) 12-17 Triggered, holding day 2, -0.1R
+  Follow-up: V (12-14 listed, Long ready, Trigger 441.93, invalidation 421.25) Not triggered, 12-15 invalidation reached first, plan void
+  Follow-up: LH (12-14 listed, Long ready, Trigger 385.04, invalidation 372.65) Not triggered, 12-16 invalidation reached first, plan void
+  Results (13 list days): Long top picks (A or ready) 42, triggered 27, invalidated 11, average -0.47R
+  Results (13 list days): Long B 101, triggered 69, invalidated 50, average -0.63R
+  Results (13 list days): All long candidates (for comparison) 501, triggered 260, invalidated 178, average -0.55R
+  Results (13 list days): Short top picks 20, triggered 9, invalidated 0, average -0.08R
+  Results (13 list days): All short candidates (for comparison) 251, triggered 69, invalidated 13, average +0.11R
+[3. How to trade each]
+  CSCO | already above, Trigger 130.50 | rule chase limit 136.89 | invalidation 125.05 (4.5%, Breakout-day low) | 31 shares (size 4.1%) | 2R 142.81 | 3R 148.73 | earnings 02-10
+  PANW | already above, Trigger 481.72 | rule chase limit 505.30 | invalidation 467.06 (4.2%, Breakout-day low too tight, widened to 4.2%) | 9 shares (size 4.4%) | 2R 528.24 | 3R 548.63 | earnings 02-16
+  MMM | Trigger 188.01 | rule chase limit 197.21 | invalidation 174.85 (7.0%, 3-day low) | 14 shares (size 2.6%) | 2R 214.32 | 3R 227.48 | earnings 01-19
+[Fundamentals (from company filings; facts only)]
+  CSCO | Revenue YoY +24%, +18%, +12% | Net income YoY +59%, +51%, +35% | Flags: none (Quarter ended 2026-10-24)
+  PANW | Revenue YoY +39%, +34%, +31% | Net income YoY +44%, turned to a loss, turned to a loss | Flags: Gross margin down YoY; Share count YoY +18% (Quarter ended 2026-10-31)
+  MMM | Revenue YoY +1.0%, +2.5%, +1.3% | Net income YoY +65%, +29%, -41% | Flags: none (Quarter ended 2026-09-30)
+[Last 10 days] newest first; for several runs on one day, only the last is listed
+  12-21 (Mon) | score 46 | Regime D | gates pilot, short open | A grade: CSCO, PANW, MMM | new CSCO, PANW, MMM | dropped CART, AHR, CBOE, PCTY, EXPD (this run)
+  12-18 (Fri) | score 37 | Regime E | gates pilot, short open | A grade: CART, AHR, CBOE, PCTY, EXPD | new CART, AHR, CBOE, PCTY, EXPD | dropped HAE, A, SN, VLTO, SIGI
+  12-17 (Thu) | score 23 | Regime E | gates pilot, short open | A grade: HAE, A, SN, VLTO, SIGI | new A, SN, VLTO, SIGI | dropped WMG, CART, V, LH
+  12-16 (Wed) | score 19 | Regime E | no run record (score recomputed from today’s data)
+  12-15 (Tue) | score 24 | Regime E | gates Downtrend open | Ready: WMG, CART, V, HAE, LH | new V, LH | dropped EHC, MA
+  12-14 (Mon) | score 30 | Regime E | gates Downtrend open | Ready: WMG, CART, EHC, HAE, MA | new WMG, CART, EHC, HAE | dropped ADP, EW, MCK | ran 2 runs
+  12-11 (Fri) | score 25 | Regime E | gates Downtrend open | Ready: MA, ADP, EW, MCK | new MA, ADP, EW, MCK | dropped WMG, CART, PFGC, EXPO, MANH
+  12-10 (Thu) | score 38 | Regime D | gates Downtrend open | Ready: WMG, CART, PFGC, EXPO, MANH | new PFGC, MANH | dropped ROP, SIGI
+  12-09 (Wed) | score 34 | Regime D | gates Downtrend open | Ready: EXPO, WMG, CART, ROP, SIGI | new EXPO, CART | dropped ALLE, EHC
+  12-08 (Tue) | score 35 | Regime D | gates Downtrend open | Ready: ALLE, WMG, ROP, EHC, SIGI
+[Simulated parameter summary (reference only, not a trading instruction)] Brief date 2026-12-21; rule limit: long 1 unit; the automated pre-market refresh (gap & level recalculation) re-checks each parameter set against pre-market prices
+  Within limit | CSCO | After the open: if it holds above pivot 130.37 for the first 30 minutes, limit buy at no more than 136.88, quantity 15; after the fill, a sell stop at 125.05
+  Backup | PANW | After the open: if it holds above pivot 481.24 for the first 30 minutes, limit buy at no more than 505.30, quantity 4; after the fill, a sell stop at 467.05
+  Backup | MMM | Buy | stop-limit order | trigger price 188.01 | price 188.88 | quantity 13 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 174.85; child order good till cancelled
+[Tonight’s timeline] Hong Kong time (ET); the US opens at Hong Kong time 22:30
+  20:30 (07:30) Automated Pre-Market Refresh (Gap & Level Recalculation)
+  22:30 (09:30) US open
+  23:00 (10:00) First 30 minutes complete (opening scenario check)
+  05:00 (next day) (16:00) US close
+Gates: long closed, pilot open, short open, oversold no; short timing: Resistance zone: QQQ has bounced to near its falling 21EMA; the rules allow failed-bounce short setups
+Pillars: Trend 21 (5-day +4), Breadth 45 (5-day +18), Risk appetite 62 (5-day +25), Volatility 75 (5-day +25), Rates and credit 50 (5-day +17)
+QQQ 677.90; 21EMA 654.66; 50-day MA 678.13; 200-day MA 687.14; prior high/low 678.00/663.33; 20-day low 606.23; 52-week high 762.86 (-11.1%); ATR 15.56; distribution days 4
+Correction low 606.23 (11-20, from the prior high -20.5%); FTD on 12-18, still valid.
+Open reference: Ref. price 675.74 (estimated from the Nasdaq 100 futures move since the close), gap -0.32%, equal to -0.14 ATR.
+Breadth: >50-day MA 39%, >200-day MA 45%, >20-day MA 39% (5 days ago 29%); new highs 12 / new lows 7; breakout success rate 41% (59)
+Volatility and rates: VIX 17.4; VXN 23.5; VIX/VIX3M 0.86; 10-year 4.98%; Short rates (13-week T-bill), 3 months +31bp; the market is pricing in hikes.
+Since the close: Nasdaq 100 futures -0.32%; S&P 500 futures -0.19%; Russell 2000 futures -0.15%; VIX —; 10-year yield —; Dollar index -0.20%; Crude oil +0.14%; Gold +0.64%; Bitcoin +0.56%
+Sectors 1 month: XLC +8.0%, XLK +2.7%, XLRE +1.6%, XLI +0.8%, XLY -1.3%, XLU -1.3%, XLV -1.7%, XLE -2.0%, XLP -2.2%, XLF -2.7%, XLB -3.0%
+Strongest industry groups: Data Processing & Outsourced Services; Movies & Entertainment; Research & Consulting Services; Health Care REITs; Restaurants | weakest: Regional Banks; Homebuilding; Agricultural Products & Services; Life & Health Insurance; Diversified Banks
+Leaders: NVDA(S4,RS4), MU(S1,RS53), AAPL(S3,RS67), AMD(S2,RS50), SPCX(S—,RS68), TSLA(S2,RS55), MSFT(S3,RS37), META(S2,RS76), AMZN(S2,RS72), SNDK(S4,RS20), GOOGL(S4,RS19), AVGO(S1,RS82), INTC(S4,RS40), MRVL(S4,RS50), ORCL(S1,RS15), PLTR(S2,RS95), LLY(S3,RS81), LITE(S1,RS41), CRWV(S1,RS14), NBIS(S4,RS19)
+Long watch | VCP: none | High Tight Flag: APP, LSCC | Tight: ANF, CBOE, BAX, CART, FOXA, PAG | New-high breakout: PANW, CSCO | Relative strength: CDW, CPAY, DRI | Pullback: CRL, CART, MMM, AXTA, URI | Gap up: none
+Short and avoid | Pullback to resistance: ALB, DY, AMKR, APTV, NVDA, LOPE, MP, FSLR | New breakdown: NKE, GIS, CBT, WPC | Fallen leaders: MRVL, DELL, PBF, HPE, DINO, MPC | Gap down: none
+Yesterday’s review: Indexes: Nasdaq 100 +1.6%, S&P 500 +1.1%, Dow +1.0%, Russell 2000 +0.7%, S&P 500 equal-weight +1.2%, Semiconductors +0.5%. Sectors: strongest Communication +2.6%, Energy +2.3%, Consumer Discretionary +2.0%; weakest Health Care +0.1%, Real Estate +0.2%, Utilities +0.6%. Breadth: advancers 689, decliners 226; 52-week highs 12, lows 7; Stage 2 share 24% (5 days ago 26%, 20 days ago 24%). Leaders: biggest gain CRWV +7.6%, PLTR +4.9%, TSLA +4.6%; biggest drop MU -6.2% (volume 2.0 ×), SNDK -4.4%, LITE -1.2%.
+Earnings reactions: MU -6.2% (Beat but fell: weak); NKE -6.6% (In line, big drop); CCL +6.5% (Beat, rose); DRI +6.0% (In line, big gain)
+12-21 Earnings: none
+Key data: No key data are listed for these two days.
+Calendar factors: 12-24 Christmas Eve; early close at 13:00. 12-25 Christmas market closed.
+Earnings risk (within 3 days): none
+Headlines: 3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules / Wall St futures steady as investors weigh AI concerns, Fed outlook / Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash / The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 / Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now / If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like / Carnival (CCL) Q4 2026 Earnings Call Transcript / $1,000 in Citigroup From Five Years Ago Is Worth More Than $2,100, but the Stock Is Still More Than 65% Below Its 2006 High
+Today’s playbook: Longs: only the pilot gate is open; the illustrative size is 25% of standard risk. / Shorts: Resistance zone: QQQ has bounced to near its falling 21EMA; the rules allow failed-bounce short setups. Short setups are watch only: in the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way) they averaged −0.17R to −0.54R per trade, and did no better when the short gate was open. / Calendar: 12-24 Christmas Eve; early close at 13:00. 12-25 Christmas market closed. / Earnings reactions: MU 勝 Forecast但 down (-6.2%),弱 signals. / Breakout success rate 41%, below 60%: even with a gate open, breakout setups get pilot size only. / Regime moved from E up to D (confirmed two days in a row). / There are 6 “fallen leaders” (still up a lot over the year, but more than 25% off the high and below the 50-day MA): past strength is not a reason to list them. / Open: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.
+Extra data layer (reference only, not scored): Volatility structure: VIX 17.4, VIX3M 20.3, ratio 0.86 (contango); VIX9D 14.3, below VIX. Term structure is normal; options are not pricing panic. QQQ implied move: ATM straddle to 12-21 (3 days) costs 0.9%, breakevens 671.88 to 684.12. Short candidates with 5+ days to cover: TPL (7.5 days), LOPE (6.2 days), MP (5.5 days), ALB (5.4 days); high squeeze risk.
+
+===== News (text) 2026-12-21 =====
+[Yesterday’s market review]
+  Indexes: Nasdaq 100 +1.6%, S&P 500 +1.1%, Dow +1.0%, Russell 2000 +0.7%, S&P 500 equal-weight +1.2%, Semiconductors +0.5%.
+  Sectors: strongest Communication +2.6%, Energy +2.3%, Consumer Discretionary +2.0%; weakest Health Care +0.1%, Real Estate +0.2%, Utilities +0.6%.
+  Breadth: advancers 689, decliners 226; 52-week highs 12, lows 7; Stage 2 share 24% (5 days ago 26%, 20 days ago 24%).
+  Leaders: biggest gain CRWV +7.6%, PLTR +4.9%, TSLA +4.6%; biggest drop MU -6.2% (volume 2.0 ×), SNDK -4.4%, LITE -1.2%.
+[Calendar factors]
+  12-24 Christmas Eve; early close at 13:00.
+  12-25 Christmas market closed.
+[Earnings reactions]
+  MU    12-17 after close | Earnings surprise +3.9% | price -6.2% (all day) | Beat but fell: weak
+  NKE   12-17 after close | Earnings surprise -0.8% | price -6.6% (all day) | In line, big drop
+  CCL   12-18 before open | Earnings surprise +8.2% | price +6.5% (all day) | Beat, rose
+  DRI   12-18 before open | Earnings surprise -2.0% | price +6.0% (all day) | In line, big gain
+[12-21 and next-session earnings]
+  None listed.
+[Key economic data (ET)]
+  No key data are listed for these two days.
+[Earnings risk for watchlist and positions (within 3 sessions)]
+  none.
+[Market Headlines (ET)]
+  12-20 20:08 [CRWV] 3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules (Simply Wall St.)
+  12-20 19:58 [SPX] Wall St futures steady as investors weigh AI concerns, Fed outlook (Investing.com)
+  12-20 18:44 [SPX] Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash (24/7 Wall St.)
+  12-20 18:29 [IXIC] The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 (Motley Fool)
+  12-20 18:12 [CBOE] Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now (Simply Wall St.)
+  12-20 18:03 [SPX] If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like (Motley Fool)
+  12-20 17:43 [CCL] Carnival (CCL) Q4 2026 Earnings Call Transcript (Motley Fool)
+  12-20 16:51 [SPX] $1,000 in Citigroup From Five Years Ago Is Worth More Than $2,100, but the Stock Is Still More Than 65% Below Its 2006 High (24/7 Wall St.)
+  12-20 16:40 [MU] Micron CEO drops a bombshell after Micron’s huge earnings beat (TheStreet)
+  12-20 16:30 [NKE] Nike CEO Elliott Hill Sees ‘Achievable Plan’ But Faces Pressure After Earnings Miss — Stephanie Link Asks When They'll ‘Pull the Plug’ (Benzinga)
+  12-20 16:08 [IXIC] Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus (Simply Wall St.)
+  12-20 14:21 [CRWV] “Close to a Trillion Dollars” of AI Debt Is Coming. Oracle and CoreWeave Will Pay Up to Get Theirs (TIKR)
+  12-20 14:21 [MU] AI Has “Just Elongated the Cycle” for Memory, per Bloomberg Intelligence. Micron Hasn’t Escaped the Boom and Bust (TIKR)
+  12-20 13:45 [NKE] Nike Stock Is at Its Lowest Price Since 2013. Is It Finally a Buy? (Motley Fool)
+  12-20 13:30 [MU] Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock. (Barchart)
+  12-20 13:29 [SPX] 'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness
+  12-20 13:00 [IXIC] Santa Rally, AI Bounce and Other Key Things to Watch this Week (Barchart)
+  12-20 12:20 [IXIC] If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On (Motley Fool)
+  12-20 12:20 [NKE] Nike or CVS: Only One Gets My Dividend Dollars for the Next 20 Years (TIKR)
+  12-20 12:19 [NKE] Nike’s CFO Tells Staff It Will “Drain $4 Billion” Over 12 Months. Its Dividend Already Tops Its Earnings Guide (TIKR)
+  12-20 12:03 [PLTR] Palantir CEO has a blunt message for AI copycats (TheStreet)
+  12-20 11:27 [QQQ] GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts (24/7 Wall St.)
+  12-20 11:20 [CRWV] Insiders Are Pouring Millions Into These 3 Tech Stocks After Major Sell-Offs (MarketBeat)
+  12-20 10:08 [NKE] Why Nike Stock Is Down 6.6% And What's Next After Weak Earnings (Simply Wall St.)

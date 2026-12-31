@@ -1,0 +1,632 @@
+{
+ "run_id": "2026-12-30_run1230-0736ET",
+ "brief_date": "2026-12-30",
+ "asof": "2026-12-29",
+ "run_et": "2026-12-30 07:36",
+ "run_hk": "2026-12-30 20:36",
+ "regime": "B",
+ "regime_name": "Bullish",
+ "side": "Long gate open",
+ "verdict": "Model market framework (B grade): the rules’ illustrative exposure limit is long 2 units / short 0 units. For research reference only.",
+ "cycle": "Confirmed uptrend",
+ "short_timing": "n/a",
+ "score": 58.2,
+ "score_prev": 65.5,
+ "score_5": 54.5,
+ "score_txt": "58",
+ "score_prev_txt": "65",
+ "score_5_txt": "54",
+ "regime_raw": "B",
+ "regime_held": false,
+ "gates": {
+  "long": true,
+  "pilot": false,
+  "short": false,
+  "oversold": false
+ },
+ "event_day": false,
+ "n_long": 2,
+ "n_short": 0,
+ "universe": 918,
+ "long_candidates": 55,
+ "pct50": 46.0,
+ "vix": 15.6,
+ "bo_follow": 58.0,
+ "anchor": "QQQ",
+ "anchor_close": 674.72,
+ "picks_live": true,
+ "long_ok": true,
+ "short_ok": false,
+ "play": [
+  "Longs: long gate open. The rules allow only A-grade setups in leading sectors.",
+  "Calendar: 01-01 New Year’s Day market closed.",
+  "Breakout success rate 58%, below 60%: even with a gate open, breakout setups get pilot size only.",
+  "There are 5 “fallen leaders” (still up a lot over the year, but more than 25% off the high and below the 50-day MA): past strength is not a reason to list them.",
+  "Open: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes."
+ ],
+ "picks": [
+  {
+   "ticker": "GKOS",
+   "name": "",
+   "side": "Long",
+   "tier": "A grade",
+   "setup": "VCP",
+   "sector": "Health Care",
+   "close": 275.97,
+   "trigger": 275.32,
+   "stop": 258.7,
+   "dist": 0.2,
+   "risk": 6.0,
+   "earn": "02-16",
+   "missing": "",
+   "why": "VCP 3T 10→7→5%, volume dry-up 0.54, base 18 days; RS 99, Health Care Sector rank 7, U/D volume ratio 1.35",
+   "fund": "",
+   "live": true,
+   "rs": 99.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 34
+  },
+  {
+   "ticker": "R",
+   "name": "",
+   "side": "Long",
+   "tier": "A grade",
+   "setup": "VCP+Pullback",
+   "sector": "Industrials",
+   "close": 278.16,
+   "trigger": 281.49,
+   "stop": 259.89,
+   "dist": -1.2,
+   "risk": 7.7,
+   "earn": "02-10",
+   "missing": "",
+   "why": "VCP 2T 12→7%, volume dry-up 0.78, base 17 days; Pulled back to 50-day MA; volume below average for the last 3 days; RS 85, Industrials Sector rank 5, U/D volume ratio 1.38",
+   "fund": "",
+   "live": true,
+   "rs": 85.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 30
+  },
+  {
+   "ticker": "REGN",
+   "name": "",
+   "side": "Long",
+   "tier": "A grade",
+   "setup": "Tightening",
+   "sector": "Health Care",
+   "close": 1048.05,
+   "trigger": 1056.11,
+   "stop": 992.48,
+   "dist": -0.8,
+   "risk": 6.0,
+   "earn": "01-29",
+   "missing": "",
+   "why": "10-day range narrowed to 5.5% (percentile 2 in the last 6 months), volume dry-up 0.79; RS 97, Health Care Sector rank 7, U/D volume ratio 1.80",
+   "fund": "",
+   "live": true,
+   "rs": 97.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 22
+  },
+  {
+   "ticker": "EXPO",
+   "name": "",
+   "side": "Long",
+   "tier": "A grade",
+   "setup": "Tightening",
+   "sector": "Industrials",
+   "close": 93.69,
+   "trigger": 95.37,
+   "stop": 90.55,
+   "dist": -1.8,
+   "risk": 5.1,
+   "earn": "02-04",
+   "missing": "",
+   "why": "10-day range narrowed to 4.5% (percentile 3 in the last 6 months), volume dry-up 0.83; RS 96, Industrials Sector rank 5, U/D volume ratio 2.73",
+   "fund": "",
+   "live": true,
+   "rs": 96.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 26
+  },
+  {
+   "ticker": "OMC",
+   "name": "",
+   "side": "Long",
+   "tier": "A grade",
+   "setup": "Pullback",
+   "sector": "Communication",
+   "close": 91.1,
+   "trigger": 91.73,
+   "stop": 89.33,
+   "dist": -0.7,
+   "risk": 2.6,
+   "earn": "02-17",
+   "missing": "",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 85, Communication Sector rank 1, U/D volume ratio 1.36",
+   "fund": "",
+   "live": true,
+   "rs": 85.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Volume"
+   ],
+   "earn_td": 35
+  }
+ ],
+ "bgrade": [
+  {
+   "ticker": "LH",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Tightening",
+   "sector": "Health Care",
+   "close": 384.04,
+   "trigger": 386.96,
+   "stop": 368.15,
+   "dist": -0.8,
+   "risk": 4.9,
+   "earn": "02-23",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "10-day range narrowed to 4.3% (percentile 9 in the last 6 months), volume dry-up 0.81; RS 96, Health Care Sector rank 7, U/D volume ratio 1.56",
+   "fund": "",
+   "live": false,
+   "rs": 96.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 39
+  },
+  {
+   "ticker": "DGX",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Tightening",
+   "sector": "Health Care",
+   "close": 273.31,
+   "trigger": 274.33,
+   "stop": 259.16,
+   "dist": -0.4,
+   "risk": 5.5,
+   "earn": "02-09",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "10-day range narrowed to 5.0% (percentile 15 in the last 6 months), volume dry-up 0.77; RS 94, Health Care Sector rank 7, U/D volume ratio 1.47",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 29
+  },
+  {
+   "ticker": "EW",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Tightening+Pullback",
+   "sector": "Health Care",
+   "close": 105.3,
+   "trigger": 107.52,
+   "stop": 103.48,
+   "dist": -2.1,
+   "risk": 3.8,
+   "earn": "02-09",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "10-day range narrowed to 3.2% (percentile 1 in the last 6 months), volume dry-up 0.82; Pulled back to 21EMA; volume below average for the last 3 days; RS 86, Health Care Sector rank 7, U/D volume ratio 1.25",
+   "fund": "",
+   "live": false,
+   "rs": 86.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 29
+  },
+  {
+   "ticker": "BDX",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Health Care",
+   "close": 214.39,
+   "trigger": 214.67,
+   "stop": 209.52,
+   "dist": -0.1,
+   "risk": 2.4,
+   "earn": "02-09",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 90, Health Care Sector rank 7, U/D volume ratio 1.39",
+   "fund": "",
+   "live": false,
+   "rs": 90.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Sector"
+   ],
+   "earn_td": 29
+  },
+  {
+   "ticker": "TYL",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Pullback",
+   "sector": "Technology",
+   "close": 415.19,
+   "trigger": 415.78,
+   "stop": 404.71,
+   "dist": -0.1,
+   "risk": 2.7,
+   "earn": "02-10",
+   "missing": "A slots full (5 names), ranked lower",
+   "why": "Pulled back to 21EMA; volume below average for the last 3 days; RS 82, Technology Sector rank 2, U/D volume ratio 1.35",
+   "fund": "",
+   "live": false,
+   "rs": 82.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "Volume"
+   ],
+   "earn_td": 30
+  },
+  {
+   "ticker": "BTSG",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "VCP+Pullback",
+   "sector": "Health Care",
+   "close": 69.14,
+   "trigger": 69.88,
+   "stop": 64.43,
+   "dist": -1.1,
+   "risk": 7.8,
+   "earn": "02-26",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "VCP 13T 6→21→11→9→8→8→10→12→9→9→16→9→7%, volume dry-up 0.72, base 108 days; Pulled back to 21EMA; volume below average for the last 3 days; RS 94, Health Care Sector rank 7, U/D volume ratio 0.83",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Money flow"
+   ],
+   "earn_td": 42
+  },
+  {
+   "ticker": "WAT",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "VCP",
+   "sector": "Health Care",
+   "close": 485.47,
+   "trigger": 470.85,
+   "stop": 452.36,
+   "dist": 3.1,
+   "risk": 3.9,
+   "earn": "02-10",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "VCP 2T 8→3%, volume dry-up 0.65, base 16 days; RS 91, Health Care Sector rank 7, U/D volume ratio 1.01",
+   "fund": "",
+   "live": false,
+   "rs": 91.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Money flow"
+   ],
+   "earn_td": 30
+  },
+  {
+   "ticker": "BAX",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "VCP+Pullback",
+   "sector": "Health Care",
+   "close": 25.89,
+   "trigger": 26.22,
+   "stop": 25.09,
+   "dist": -1.2,
+   "risk": 4.3,
+   "earn": "02-11",
+   "missing": "Same sector already has 2 names (Health Care)",
+   "why": "VCP 16T 13→6→8→6→14→5→4→9→14→9→4→6→6→9→7→4%, volume dry-up 0.77, base 10 5-day; Pulled back to 21EMA; volume below average for the last 3 days; RS 80, Health Care Sector rank 7, U/D volume ratio 1.03",
+   "fund": "",
+   "live": false,
+   "rs": 80.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Money flow"
+   ],
+   "earn_td": 31
+  },
+  {
+   "ticker": "PAYC",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Tightening+Pullback",
+   "sector": "Industrials",
+   "close": 250.88,
+   "trigger": 251.41,
+   "stop": 232.74,
+   "dist": -0.2,
+   "risk": 7.4,
+   "earn": "02-10",
+   "missing": "Same sector already has 2 names (Industrials)",
+   "why": "10-day range narrowed to 6.9% (percentile 2 in the last 6 months), volume dry-up 0.79; Pulled back to 21EMA; volume below average for the last 3 days; RS 95, Industrials Sector rank 5, U/D volume ratio 0.86",
+   "fund": "",
+   "live": false,
+   "rs": 95.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Money flow"
+   ],
+   "earn_td": 30
+  },
+  {
+   "ticker": "ITT",
+   "name": "",
+   "side": "Long",
+   "tier": "B grade",
+   "setup": "Tightening",
+   "sector": "Industrials",
+   "close": 229.17,
+   "trigger": 233.08,
+   "stop": 216.14,
+   "dist": -1.7,
+   "risk": 7.3,
+   "earn": "02-04",
+   "missing": "Same sector already has 2 names (Industrials)",
+   "why": "10-day range narrowed to 6.8% (percentile 14 in the last 6 months), volume dry-up 0.81; RS 86, Industrials Sector rank 5, U/D volume ratio 1.12",
+   "fund": "",
+   "live": false,
+   "rs": 86.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "Sector",
+    "Money flow"
+   ],
+   "earn_td": 26
+  }
+ ],
+ "timeline": [
+  {
+   "et": "07:30",
+   "hk": "20:30",
+   "next": false,
+   "what": "Automated Pre-Market Refresh (Gap & Level Recalculation)",
+   "kind": "System",
+   "code": "me"
+  },
+  {
+   "et": "09:30",
+   "hk": "22:30",
+   "next": false,
+   "what": "US open",
+   "kind": "Market",
+   "code": "mkt"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "First 30 minutes complete (opening scenario check)",
+   "kind": "Market",
+   "code": "mkt"
+  },
+  {
+   "et": "16:00",
+   "hk": "05:00",
+   "next": true,
+   "what": "US close",
+   "kind": "Market",
+   "code": "mkt"
+  }
+ ],
+ "sectors": [
+  {
+   "code": "XLC",
+   "name": "Communication",
+   "r21": 8.3,
+   "r63": 4.4,
+   "ex21": 6.9,
+   "pct50": 83.0
+  },
+  {
+   "code": "XLK",
+   "name": "Technology",
+   "r21": 4.0,
+   "r63": -14.4,
+   "ex21": 2.6,
+   "pct50": 43.0
+  },
+  {
+   "code": "XLE",
+   "name": "Energy",
+   "r21": 3.0,
+   "r63": 3.2,
+   "ex21": 1.6,
+   "pct50": 34.0
+  },
+  {
+   "code": "XLRE",
+   "name": "Real Estate",
+   "r21": 2.6,
+   "r63": 9.6,
+   "ex21": 1.2,
+   "pct50": 78.0
+  },
+  {
+   "code": "XLI",
+   "name": "Industrials",
+   "r21": 2.5,
+   "r63": 0.3,
+   "ex21": 1.1,
+   "pct50": 61.0
+  },
+  {
+   "code": "XLU",
+   "name": "Utilities",
+   "r21": 0.5,
+   "r63": 10.7,
+   "ex21": -0.9,
+   "pct50": 52.0
+  },
+  {
+   "code": "XLV",
+   "name": "Health Care",
+   "r21": -1.0,
+   "r63": 6.9,
+   "ex21": -2.4,
+   "pct50": 58.0
+  },
+  {
+   "code": "XLY",
+   "name": "Consumer Discretionary",
+   "r21": -1.1,
+   "r63": 8.7,
+   "ex21": -2.5,
+   "pct50": 38.0
+  },
+  {
+   "code": "XLF",
+   "name": "Financials",
+   "r21": -1.7,
+   "r63": 4.0,
+   "ex21": -3.1,
+   "pct50": 21.0
+  },
+  {
+   "code": "XLP",
+   "name": "Consumer Staples",
+   "r21": -2.7,
+   "r63": 10.1,
+   "ex21": -4.2,
+   "pct50": 36.0
+  },
+  {
+   "code": "XLB",
+   "name": "Materials",
+   "r21": -3.4,
+   "r63": 2.6,
+   "ex21": -4.8,
+   "pct50": 29.0
+  }
+ ],
+ "open_utc": "2026-12-30T14:30:00Z",
+ "open_hk": "22:30",
+ "trig": [
+  {
+   "dir": "up",
+   "what": "Close back above 200-day MA 689.36",
+   "dist": 1.7,
+   "mean": "long-term divide; until it is regained, treat bounces as hitting resistance"
+  },
+  {
+   "dir": "down",
+   "what": "Closed below the 50-day MA 671.15",
+   "dist": -1.0,
+   "mean": "Long gate closes"
+  },
+  {
+   "dir": "down",
+   "what": "Close below 21EMA 664.20",
+   "dist": -2.1,
+   "mean": "short-term weakness, smaller size on new positions"
+  }
+ ],
+ "short_watch_only": true,
+ "avoid": [],
+ "evidence_src": "the Edge Lab backtest (2005–2016, about 3,600 US stocks, 0.25% cost each way)",
+ "ledger": {
+  "top": {
+   "n": 68,
+   "pending": 6,
+   "triggered": 37,
+   "open": 22,
+   "trigger_rate": 0.5967741935483871,
+   "hit2r_rate": 0.2,
+   "avg_r": -0.7849333333333333,
+   "closed": 15
+  },
+  "top_gate_open": {
+   "n": 41,
+   "pending": 6,
+   "triggered": 25,
+   "open": 15,
+   "trigger_rate": 0.7142857142857143,
+   "hit2r_rate": 0.2,
+   "avg_r": -0.5434,
+   "closed": 10
+  },
+  "top_gate_closed": {
+   "n": 27,
+   "pending": 0,
+   "triggered": 12,
+   "open": 7,
+   "trigger_rate": 0.4444444444444444,
+   "hit2r_rate": 0.2,
+   "avg_r": -1.268,
+   "closed": 5
+  },
+  "other": {
+   "n": 661,
+   "pending": 32,
+   "triggered": 223,
+   "open": 95,
+   "trigger_rate": 0.35453100158982515,
+   "hit2r_rate": 0.1484375,
+   "avg_r": -1.00446875,
+   "closed": 128
+  },
+  "min_sample": 10
+ },
+ "last_session": {
+  "date": "2026-12-29",
+  "triggered": [],
+  "target": [
+   "PANW"
+  ],
+  "invalidated": [],
+  "expired": []
+ }
+}

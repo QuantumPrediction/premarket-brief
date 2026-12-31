@@ -1,0 +1,151 @@
+盘前简报 2026-12-03（数据截至 2026-12-02 收盘，执行 12-03 08:36 ET）
+Regime C 震荡｜只有试仓闸门开｜分数 49（昨 48，5 日前 25）｜调整中，反弹尝试第 7 日
+【结论】模型市况框架（C 级）：规则示范敞口上限为多头 1 单位／空头 0 单位，仅供研究参考。
+【一、模型市况框架】Regime C 震荡｜只有试仓闸门开｜规则示范新仓上限：多头 1 单位（Regime C 每日最多 1 单位）｜示范每单位风险 多头 $188｜未平仓风险 0.00%／上限 2%｜多仓市值 0%／上限 30%
+【二、符合规则的技术形态】股票池 918 只 → 做多候选 42 只 → A 级 5、B 级 10、观察 25、剔除 2（未有形态 13、清单太弱 6、距离太远 4、失效位太远 2、疑似收购锁价 2）
+  做多 A 级：USFD（VCP，清单 8/8）｜RYAN（VCP，清单 7/8，不通过：板块）｜SIGI（VCP，清单 7/8，不通过：板块）｜ALLE（VCP，清单 7/8，不通过：板块）｜PCTY（收窄，清单 7/8，不通过：板块）
+  做多 B 级：EXEL（收窄＋回调；尚欠：A名额已满（5 只），排序在后）｜HAE（VCP；尚欠：A名额已满（5 只），排序在后）｜FDS（VCP；尚欠：同板块已有 2 只（金融））｜DHR（收窄；尚欠：A名额已满（5 只），排序在后）｜LH（新高突破；尚欠：A名额已满（5 只），排序在后）｜EXPO（新高突破；尚欠：同板块已有 2 只（工业））｜OMC（新高突破；尚欠：A名额已满（5 只），排序在后）｜BDX（回调；尚欠：A名额已满（5 只），排序在后）｜TMO（回调；尚欠：A名额已满（5 只），排序在后）｜AMG（回调；尚欠：同板块已有 2 只（金融））
+  分散：A 级和持仓合共 5 只，分布在 3 个板块：金融 2 只（RYAN、SIGI）；工业 2 只（ALLE、PCTY）；必需消费 1 只（USFD）。
+  分散：名单和持仓之间没有相关系数高于 0.75 的组合。
+  注意：2 只股票今日没有收盘价，未列入扫描：AES、VAL
+  与上一份名单（11-25）比较：新入选 RYAN、SIGI、PCTY；留在名单 USFD、ALLE；跌出 HOG（现在是观察：距触发价还有 4.5%；10 日低位距入场价超过 8%：等形态再收窄；B 级名额已满）、AIZ（已不在任何做多名单）、AHR（已不在任何做多名单）
+  跟进：XYL（11-25 列出，做空 A 级，触发位 93.82，失效位 97.34）未触发，12-01 先穿形态失效位，计划作废
+  跟进：PLD（11-25 列出，做空 A 级，触发位 123.50，失效位 128.67）未触发，现价距触发价 +3.6%
+  跟进：HOG（11-25 列出，做多预备，触发位 34.43，失效位 32.00）11-27 触发，持有第 4 日，-0.3R
+  跟进：HBAN（11-25 列出，做空 A 级，触发位 14.48，失效位 15.04）未触发，11-27 先穿形态失效位，计划作废
+  跟进：AHR（11-25 列出，做多预备，触发位 60.75，失效位 56.80）未触发，现价距触发价 -2.3%
+  跟进：USFD（11-24 列出，做多预备，触发位 110.79，失效位 104.97）11-25 触发，持有第 5 日，+0.2R
+  跟进：SBAC（11-24 列出，做空 A 级，触发位 169.83，失效位 176.26）未触发，11-25 先穿形态失效位，计划作废
+  跟进：MRSH（11-24 列出，做多预备，触发位 213.73，失效位 201.13）11-25 触发，持有第 5 日，+0.1R
+  跟进：LH（11-24 列出，做多预备，触发位 379.26，失效位 361.19）12-02 触发，持有第 1 日，+0.1R
+  跟进：ALLE（11-24 列出，做多预备，触发位 193.99，失效位 182.34）未触发，现价距触发价 -1.1%
+  跟进：AIZ（11-24 列出，做多预备，触发位 327.32，失效位 312.17）11-25 触发，持有第 5 日，-0.8R
+  成绩（2 个名单日）：做多首选（A 级或预备） 7 个，已触发 5 个，其中失效 0 个，平均 -0.13R
+  成绩（2 个名单日）：做多 B 级 17 个，已触发 14 个，其中失效 4 个，平均 +0.03R
+  成绩（2 个名单日）：做多全部候选（对照） 107 个，已触发 76 个，其中失效 17 个，平均 +0.04R
+  成绩（2 个名单日）：做空首选 4 个，已触发 0 个，其中失效 0 个，平均 —
+  成绩（2 个名单日）：做空全部候选（对照） 93 个，已触发 5 个，其中失效 1 个，平均 +0.04R
+【三、每只怎样做】
+  USFD｜已升穿，触发位 111.08｜规则追价上限 116.52｜失效位 104.97（6.3%，形态低位）｜26 股（仓位 2.9%）｜2R 126.21｜3R 133.28｜财报 02-11
+  RYAN｜已升穿，触发位 48.76｜规则追价上限 51.15｜失效位 45.79（8.0%，形态低位）｜47 股（仓位 2.3%）｜2R 57.73｜3R 61.71｜财报 02-11
+  SIGI｜触发位 105.05｜规则追价上限 110.20｜失效位 97.95（6.8%，形态低位）｜26 股（仓位 2.7%）｜2R 119.27｜3R 126.38｜财报 01-28
+  ALLE｜触发位 193.99｜规则追价上限 203.49｜失效位 182.34（6.0%，形态低位）｜16 股（仓位 3.1%）｜2R 217.29｜3R 228.94｜财报 02-16
+  PCTY｜触发位 184.04｜规则追价上限 193.05｜失效位 170.01（7.6%，10 日低位）｜13 股（仓位 2.4%）｜2R 212.11｜3R 226.14｜财报 02-04
+【近 10 日回顾】新到旧；同一日跑了几次只列最后一次
+  12-03（四）｜分数 49｜Regime C｜闸门 试仓开｜A 级：USFD、RYAN、SIGI、ALLE、PCTY｜新入选 RYAN、SIGI、PCTY｜跌出 AHR、HOG、AIZ（今次）
+  12-02（三）｜分数 48｜Regime C｜没有执行纪录（分数按今日数据回算）
+  12-01（二）｜分数 45｜Regime C｜没有执行纪录（分数按今日数据回算）
+  11-30（一）｜分数 41｜Regime D｜没有执行纪录（分数按今日数据回算）
+  11-27（五）｜分数 29｜Regime E｜闸门 空头开｜预备：USFD、AHR、HOG、AIZ、ALLE｜新入选 AHR、HOG｜跌出 LH、MRSH｜当日跑了 2 次
+  11-25（三）｜分数 24｜Regime E｜闸门 空头开｜预备：LH、USFD、AIZ、ALLE、MRSH｜当日跑了 8 次
+  11-24（二）｜分数 19｜Regime E｜没有执行纪录（分数按今日数据回算）
+  11-23（一）｜分数 20｜Regime E｜没有执行纪录（分数按今日数据回算）
+  11-20（五）｜分数 19｜Regime E｜没有执行纪录（分数按今日数据回算）
+  11-19（四）｜分数 27｜Regime D｜没有执行纪录（分数按今日数据回算）
+【模拟参数摘要（仅供参考，非交易指令）】简报日 2026-12-03；规则示范上限：多头 1 单位；系统开盘前更新（盘前价格重算）会按盘前价重新判断每组参数
+  上限内｜USFD｜开盘后判定：首 30 分钟站在 pivot 110.97 之上，限价买入，价格不高于 116.51，数量 15；成交后设卖出止损单，止损价 104.97
+  后备　｜RYAN｜开盘后判定：首 30 分钟站在 pivot 48.72 之上，限价买入，价格不高于 51.15，数量 34；成交后设卖出止损单，止损价 45.78
+  后备　｜SIGI｜买入｜止损限价单｜触发价 105.06｜价格 105.48｜数量 24｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 97.94，子单期限 撤单前有效
+  后备　｜ALLE｜买入｜止损限价单｜触发价 194.00｜价格 194.80｜数量 14｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 182.34，子单期限 撤单前有效
+  后备　｜PCTY｜买入｜止损限价单｜触发价 184.05｜价格 185.18｜数量 12｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 170.01，子单期限 撤单前有效
+【今晚时间表】香港时间（美东）；美股开盘是香港时间 22:30
+  21:30（08:30）★★ Initial Jobless Clm *
+  21:30（08:30）★ Jobless Clm 4Wk Avg *
+  21:30（08:30）★ Cont Jobless Clm *
+  21:47（08:47）系统开盘前更新（盘前价格重算）
+  22:30（09:30）美股开盘
+  23:00（10:00）开盘首 30 分钟完结（开盘情景判定）
+  23:00（10:00）★★ ISM N-Mfg Bus Act
+  23:00（10:00）★★ ISM N-Mfg Price Paid Idx
+  23:00（10:00）★★ ISM N-Mfg New Orders Idx
+  23:00（10:00）★★ ISM N-Mfg Employment Idx
+  23:00（10:00）★★ ISM N-Mfg PMI
+  23:00（10:00）★★ Durables Ex-Def, R MM
+  23:00（10:00）★★ Durables Ex-Transpt R MM
+  23:00（10:00）★★ Durable Goods, R MM
+  05:00（翌日）（16:00）美股收盘
+  05:05（翌日）（16:05）VEEV 公布业绩（收盘后；大型股）
+  05:05（翌日）（16:05）PATH 公布业绩（收盘后；大型股）
+  05:05（翌日）（16:05）ULTA 公布业绩（收盘后；大型股）
+闸门：多头 关，试仓 开，空头 关，超卖 否；空头时机：不适用
+支柱：趋势 29（5 日 +13），宽度 73（5 日 +36），风险偏好 57（5 日 +29），波动率 62（5 日 +62），利率与信贷 17（5 日 -33）
+QQQ 666.26；21EMA 665.32；50 日线 701.41；200 日线 684.64；前一日高低 669.61/662.01；20 日低 606.23；52 周高 762.86（-12.7%）；ATR 21.21；派发日 6
+调整低位 606.23（11-20，距之前高位 -20.5%）；数据日是反弹第 7 日，未有 FTD。
+开盘参考：参考价 660.74（QQQ 盘前价（12-03 08:35 ET）），缺口 -0.83%，相当于 -0.26 ATR。
+宽度：>50 日线 60%，>200 日线 54%，>20 日线 60%（5 日前 36%）；新高 22 / 新低 1；突破成功率 43%（54 个）
+波动与利率：VIX 18.4；VXN 26.5；VIX/VIX3M 0.91；10 年期 5.08%；短端利率（13 周国库券）三个月 +44bp，市场正在消化加息。
+自收盘以来：Nasdaq 100 期货 -0.92%；S&P 500 期货 -0.99%；Russell 2000 期货 -0.70%；VIX +14.40%；10 年期收益率 -5.2bp；美元指数 +0.12%；原油 -2.93%；黄金 +2.78%；Bitcoin -13.45%
+板块 1 个月：XLC +10.3%，XLY +2.7%，XLU +1.9%，XLP +0.9%，XLI +0.7%，XLRE +0.3%，XLV -0.4%，XLF -0.6%，XLB -3.9%，XLE -5.4%，XLK -5.8%
+最强行业组别：Industrial Conglomerates；Air Freight & Logistics；Insurance Brokers；Apparel, Accessories & Luxury Goods；Financial Exchanges & Data｜最弱：Agricultural Products & Services；Oil & Gas Equipment & Services；Technology Hardware, Storage & Peripherals；Consumer Finance；Regional Banks
+龙头：NVDA(S4,RS4)，MU(S3,RS28)，AMD(S3,RS61)，AAPL(S2,RS82)，SPCX(S—,RS60)，TSLA(S1,RS71)，META(S3,RS65)，MSFT(S3,RS43)，SNDK(S4,RS18)，AMZN(S2,RS71)，GOOGL(S4,RS26)，INTC(S4,RS36)，AVGO(S1,RS35)，MRVL(S3,RS26)，ORCL(S4,RS3)，PLTR(S2,RS80)，LITE(S4,RS11)，NBIS(S4,RS7)，BE(S1,RS76)，LLY(S2,RS91)
+做多观察｜VCP: CRL, HAE, RVTY, USFD, RYAN, SIGI, ALLE, CART｜High Tight Flag: APP｜收窄: PCTY, HOG, PTC, EXEL, DHR, PAG｜新高突破: LH, MSI, EXPO, DGX, DRI, NDAQ, OMC｜抗跌强势: LIVN, CRL, MSI, ELF, R, DIS, CHYM, WAT, NDAQ, VRSN, EXPD, ARMK｜回调: BDX, RVTY, TMO, AMG, EXEL, CART, CRBG, EQH｜向上缺口: 无
+做空与回避｜回抽阻力: AVAV, AA, TPL, HL, SPXC, CDE, AMKR, CMI｜新跌破: LVS, LEN, ZTS, GBCI｜堕落龙头: SNDK, MU, DELL, HPE, PBF, NTAP, DINO, HALO, FTNT｜向下缺口: M
+昨日回顾：指数：Nasdaq 100 -0.6%，S&P 500 -0.0%，道指 +0.7%，Russell 2000 +0.5%，S&P 500 等权 +0.5%。 板块：最强 医疗 +1.7%、公用 +1.4%、必需消费 +1.3%；最弱 科技 -0.9%、通讯 -0.3%、原材料 -0.3%。 宽度：上升 542 只，下跌 370 只；52 周新高 22，新低 1；Stage 2 股票占 34%（5 日前 28%，20 日前 33%）。 龙头：升幅最大 LLY +2.4%、PLTR +1.8%、SPCX +1.7%；跌幅最大 SNDK -4.0%、INTC -3.3%、NVDA -3.2%。
+财报反应：MRVL +0.2%（反应平淡）；OKTA +2.0%（胜预期，升）；M -15.4%（胜预期但跌：弱）；HQY +5.3%（胜预期，升）；DCI +6.3%（胜预期，升）；CRM -9.2%（胜预期但跌：弱）；FIVE +6.1%（胜预期，升）
+12-03 财报：VEEV（收盘后），PATH（收盘后），ULTA（收盘后），COO（收盘后），DOCU（收盘后），GWRE（收盘后）
+重点数据：★★08:30 Initial Jobless Clm *；★08:30 Jobless Clm 4Wk Avg *；★08:30 Cont Jobless Clm *；★★10:00 ISM N-Mfg Bus Act；★★10:00 ISM N-Mfg Price Paid Idx；★★10:00 ISM N-Mfg New Orders Idx；★★10:00 ISM N-Mfg Employment Idx；★★10:00 ISM N-Mfg PMI；★★10:00 Durables Ex-Def, R MM；★★10:00 Durables Ex-Transpt R MM；★★10:00 Durable Goods, R MM
+日历因素：无
+财报风险（3 日内）：AVAV（回抽阻力，12-08 ⚠3日）
+标题：Does value investing have a future without Warren Buffett? / Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage) / Want Reliable Healthcare Dividend Income? These 4 Stocks Include 3 That Stumbled and 1 Bouncing Back / Stocks fall and bitcoin tumbles as security and Nvidia fears weigh / Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing / Sandisk, Strategy Suffer Brutal November Stock Selloff / Is the Memory Chip Boom Over? NAND Prices Just Cracked / Own a Nasdaq-100 Index Fund? Here's How Much SpaceX Stock You Already Have.
+今日剧本：做多：只有试仓闸门开，规则示范仓位为标准风险的 25%。 / 财报风险：AVAV（回抽阻力，12-08 ⚠3日）。规则不对 3 个交易日内有财报的股票列出新形态。 / 反弹尝试：下一个交易日是第 8 日，FTD 窗口已开，留意升幅 ≥ 1.25% 且成交放大的日子。 / 突破成功率 43%，未达 60%：即使闸门打开，突破形态只按试仓规模。 / 近 25 日有 6 个派发日，机构仍在卖。 / 有 9 只“堕落龙头”（过去一年升幅仍大，但已跌离高位 25% 以上、失守 50 日线）：旧强势不构成入选理由。 / 开盘：小幅低开：条件是守住前一日低位，并重上开盘区间高位。
+
+===== 消息面（文字版）2026-12-03 =====
+【昨日市场回顾】
+  指数：Nasdaq 100 -0.6%，S&P 500 -0.0%，道指 +0.7%，Russell 2000 +0.5%，S&P 500 等权 +0.5%。
+  板块：最强 医疗 +1.7%、公用 +1.4%、必需消费 +1.3%；最弱 科技 -0.9%、通讯 -0.3%、原材料 -0.3%。
+  宽度：上升 542 只，下跌 370 只；52 周新高 22，新低 1；Stage 2 股票占 34%（5 日前 28%，20 日前 33%）。
+  龙头：升幅最大 LLY +2.4%、PLTR +1.8%、SPCX +1.7%；跌幅最大 SNDK -4.0%、INTC -3.3%、NVDA -3.2%。
+【财报反应】
+  MRVL  12-01 收盘后｜盈利惊喜 +0.8%｜股价 +0.2%（数据日全日）｜反应平淡
+  OKTA  12-01 收盘后｜盈利惊喜 +11.2%｜股价 +2.0%（数据日全日）｜胜预期，升
+  M     12-02 开盘前｜盈利惊喜 +64.6%｜股价 -15.4%（数据日全日）｜胜预期但跌：弱
+  HQY   12-01 收盘后｜盈利惊喜 +11.1%｜股价 +5.3%（数据日全日）｜胜预期，升
+  DCI   12-02 开盘前｜盈利惊喜 +10.7%｜股价 +6.3%（数据日全日）｜胜预期，升
+  CRM   12-02 收盘后｜盈利惊喜 +20.1%｜股价 -9.2%（盘后／盘前）｜胜预期但跌：弱
+  FIVE  12-02 收盘后｜盈利惊喜 +27.5%｜股价 +6.1%（盘后／盘前）｜胜预期，升
+【12-03 及下一个交易日的财报】
+  VEEV  12-03 收盘后｜Veeva Systems Inc.
+  PATH  12-03 收盘后｜UiPath, Inc.
+  ULTA  12-03 收盘后｜Ulta Beauty, Inc.
+  COO   12-03 收盘后｜The Cooper Companies, Inc.
+  DOCU  12-03 收盘后｜DocuSign, Inc.
+  GWRE  12-03 收盘后｜Guidewire Software, Inc.
+【重点经济数据（美东时间）】
+  ★★  12-03 08:30　Initial Jobless Clm *｜前值 189.0
+  ★   12-03 08:30　Jobless Clm 4Wk Avg *｜前值 196.0
+  ★   12-03 08:30　Cont Jobless Clm *｜前值 1.7
+  ★★  12-03 10:00　ISM N-Mfg Bus Act｜前值 53.8
+  ★★  12-03 10:00　ISM N-Mfg Price Paid Idx｜前值 73.0
+  ★★  12-03 10:00　ISM N-Mfg New Orders Idx｜前值 55.9
+  ★★  12-03 10:00　ISM N-Mfg Employment Idx｜前值 51.4
+  ★★  12-03 10:00　ISM N-Mfg PMI｜前值 54.5
+  ★★  12-03 10:00　Durables Ex-Def, R MM｜前值 0.4
+  ★★  12-03 10:00　Durables Ex-Transpt R MM｜前值 0.5
+  ★★  12-03 10:00　Durable Goods, R MM｜前值 0.2
+【名单与持仓的财报风险（3 个交易日内）】
+  AVAV（回抽阻力，12-08 ⚠3日）
+【市场要闻（美东时间）】
+  12-03 08:30 [SPX] Does value investing have a future without Warren Buffett?
+  12-03 08:24 [SPX] Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)（Investor's Business Daily）
+  12-03 08:23 [SPX] Want Reliable Healthcare Dividend Income? These 4 Stocks Include 3 That Stumbled and 1 Bouncing Back（24/7 Wall St.）
+  12-03 08:22 [IXIC] Stocks fall and bitcoin tumbles as security and Nvidia fears weigh（Reuters）
+  12-03 08:19 [SPX] Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing（Investor's Business Daily）
+  12-03 08:16 [SPX] Sandisk, Strategy Suffer Brutal November Stock Selloff（GuruFocus.com）
+  12-03 08:13 [SNDK] Is the Memory Chip Boom Over? NAND Prices Just Cracked（24/7 Wall St.）
+  12-03 08:10 [QQQ] Own a Nasdaq-100 Index Fund? Here's How Much SpaceX Stock You Already Have.（Motley Fool）
+  12-03 08:01 [IXIC] US Equity Futures Fall Pre-Bell as Traders Await Nvidia CEO's Senate Hearing（MT Newswires）
+  12-03 08:00 [IXIC] Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.（Investor's Business Daily）
+  12-03 08:00 [SNDK] Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress
+  12-03 07:57 [CRM] Sam Altman Showed Up on Salesforce’s Earnings Call. CRM Stock Still Sank 10%（24/7 Wall St.）
+  12-03 07:55 [CRM] Salesforce Guidance Revives Debate Over Organic Growth Amid Acquisitions（Investor's Business Daily）
+  12-03 07:21 [DCI] Donaldson Stock In Focus After Earnings Beat And Higher Guidance（Simply Wall St.）
+  12-03 07:15 [INTC] Taiwan Semiconductor Just Dropped 24% to $371—Why I Can’t Stop Buying Before Wall Street Wakes Up（24/7 Wall St.）
+  12-03 07:00 [NVDA] Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee
+  12-03 06:42 [SNDK] Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners（24/7 Wall St.）
+  12-03 06:36 [SNDK] Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Snowflake to Rise, Strategy to Fall（MT Newswires）
+  12-03 06:30 [SNDK] Does SanDisk Stock's Fall Since June Change Anything?（Trefis）
+  12-03 06:30 [INTC] Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks（GuruFocus.com）
+  12-03 06:30 [INTC] Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays（GuruFocus.com）
+  12-03 06:00 [SPX] Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead
+  12-03 06:00 [NVDA] Nvidia's circular financing unwind could do the work of two Fed rate hikes, Apollo's Sløk says: Chart of the Day
+  12-03 04:18 [IXIC] Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead

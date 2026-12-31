@@ -1,0 +1,143 @@
+盘前简报 2026-12-18（数据截至 2026-12-17 收盘，执行 12-18 07:33 ET）
+Regime E 空头｜只有试仓闸门开｜分数 37（昨 23，5 日前 23）｜调整后已出现 FTD（12-17），试仓阶段
+【结论】模型市况框架（E 级）：规则示范敞口上限为多头 1 单位／空头 0 单位，仅供研究参考。
+【一、模型市况框架】Regime E 空头｜只有试仓闸门开｜规则示范新仓上限：多头 1 单位（Regime E 每日最多 1 单位）、空头 0 单位（做空形态只列作观察（回测每笔平均蚀钱））｜示范每单位风险 多头 $188、空头 $375｜未平仓风险 0.00%／上限 1%｜多仓市值 0%／上限 10%
+【二、符合规则的技术形态】股票池 918 只 → 做多候选 36 只 → A 级 5、B 级 10、观察 17、剔除 4（清单太弱 9、疑似收购锁价 4、距离太远 4、失效位太远 3、未有形态 1）
+  做多 A 级：CART（收窄＋回调，清单 7/8，不通过：板块）｜AHR（新高突破，清单 7/8，不通过：成交）｜CBOE（回调，清单 7/8，不通过：板块）｜PCTY（回调，清单 7/8，不通过：收缩）｜EXPD（回调，清单 7/8，不通过：收缩）
+  做多 B 级：MMM（回调；尚欠：同板块已有 2 只（工业））｜A（VCP；尚欠：A名额已满（5 只），排序在后）｜MSI（回调；尚欠：A名额已满（5 只），排序在后）｜PFGC（回调；尚欠：A名额已满（5 只），排序在后）｜GEN（回调；尚欠：A名额已满（5 只），排序在后）｜CCEP（回调；尚欠：A名额已满（5 只），排序在后）｜PLTR（VCP；尚欠：形态低位距入场价超过 8%：等形态再收窄）｜ANF（收窄；尚欠：10 日低位距入场价超过 8%：等形态再收窄）｜VRSN（收窄＋回调；尚欠：距触发价还有 5.8%）｜WMG（收窄＋回调；尚欠：距触发价还有 5.6%）
+  做空观察：BG（清单 6/7，不通过：板块）｜B 级：AA（尚欠：现价高于触发价 6.2%，未到位）｜DTM（尚欠：财报日未能确认）｜ALB（尚欠：现价高于触发价 7.3%，未到位；3 日高位距触发价 8.3%，超过 8%）｜BAC（尚欠：现价高于触发价 6.0%，未到位；财报日未能确认）｜MS（尚欠：现价高于触发价 6.3%，未到位；财报日未能确认）
+  分散：A 级和持仓合共 5 只，分布在 4 个板块：工业 2 只（PCTY、EXPD）；必需消费 1 只（CART）；房地产 1 只（AHR）；金融 1 只（CBOE）。
+  分散：名单和持仓之间没有相关系数高于 0.75 的组合。
+  与上一份名单（12-16）比较：新入选 CART、AHR、CBOE、PCTY、EXPD；留在名单 没有；跌出 HAE（现在是观察：清单有 3 项不通过（板块、收缩、成交）；B 级名额已满）、A（现在是B：A名额已满（5 只），排序在后）、SN（已不在任何做多名单）、VLTO（已不在任何做多名单）、SIGI（已不在任何做多名单）
+  跟进：VLTO（12-16 列出，做多 A 级，触发位 118.25，失效位 112.23）未触发，现价距触发价 -2.6%
+  跟进：SN（12-16 列出，做多 A 级，触发位 248.80，失效位 236.08）12-17 触发，持有第 1 日，+0.0R
+  跟进：SIGI（12-16 列出，做多 A 级，触发位 101.85，失效位 97.22）未触发，现价距触发价 -2.5%
+  跟进：A（12-16 列出，做多 A 级，触发位 186.52，失效位 172.68）12-17 触发，持有第 1 日，-0.1R
+  跟进：V（12-14 列出，做多预备，触发位 441.93，失效位 421.25）未触发，12-15 先穿形态失效位，计划作废
+  跟进：LH（12-14 列出，做多预备，触发位 385.04，失效位 372.65）未触发，12-16 先穿形态失效位，计划作废
+  跟进：F（12-14 列出，做空预备，触发位 11.30，失效位 11.98）12-16 触发，持有第 2 日，-0.5R
+  跟进：WMG（12-11 列出，做多预备，触发位 33.38，失效位 31.61）12-14 触发，持有第 4 日，-0.5R
+  跟进：KTOS（12-11 列出，做空预备，触发位 31.50，失效位 33.54）未触发，12-14 先穿形态失效位，计划作废
+  跟进：HAE（12-11 列出，做多预备，触发位 129.49，失效位 121.76）12-16 触发，持有第 2 日，+0.5R
+  跟进：GLPI（12-11 列出，做空预备，触发位 36.11，失效位 37.76）未触发，12-14 先穿形态失效位，计划作废
+  跟进：EHC（12-11 列出，做多预备，触发位 136.19，失效位 130.89）未触发，12-14 先穿形态失效位，计划作废
+  成绩（12 个名单日）：做多首选（A 级或预备） 37 个，已触发 23 个，其中失效 11 个，平均 -0.56R
+  成绩（12 个名单日）：做多 B 级 94 个，已触发 63 个，其中失效 50 个，平均 -0.76R
+  成绩（12 个名单日）：做多全部候选（对照） 478 个，已触发 239 个，其中失效 177 个，平均 -0.66R
+  成绩（12 个名单日）：做空首选 19 个，已触发 9 个，其中失效 0 个，平均 +0.12R
+  成绩（12 个名单日）：做空全部候选（对照） 218 个，已触发 69 个，其中失效 11 个，平均 +0.21R
+【三、每只怎样做】
+  CART｜触发位 57.29｜规则追价上限 60.09｜失效位 55.31（3.4%，10 日低位）｜94 股（仓位 5.4%）｜2R 61.24｜3R 63.21｜财报 02-04
+  AHR｜已升穿，触发位 63.31｜规则追价上限 66.41｜失效位 61.03（3.7%，突破日低位）｜79 股（仓位 5.0%）｜2R 68.10｜3R 70.46｜财报 02-25
+  CBOE｜触发位 374.20｜规则追价上限 392.52｜失效位 358.31（4.2%，3 日低位）｜11 股（仓位 4.1%）｜2R 405.99｜3R 421.89｜财报 02-05
+  PCTY｜触发位 178.28｜规则追价上限 187.01｜失效位 165.86（7.0%，3 日低位）｜15 股（仓位 2.7%）｜2R 203.14｜3R 215.56｜财报 02-04
+  EXPD｜触发位 201.36｜规则追价上限 211.22｜失效位 192.11（4.6%，3 日低位）｜20 股（仓位 4.0%）｜2R 219.85｜3R 229.10｜财报 02-16
+  做空 BG｜跌穿 85.47｜规则追空下限 82.91｜失效位 88.74（3.8%）｜114 股｜2R 78.94｜3R 75.67｜财报 02-03
+【近 10 日回顾】新到旧；同一日跑了几次只列最后一次
+  12-18（五）｜分数 37｜Regime E｜闸门 试仓、空头开｜A 级：CART、AHR、CBOE、PCTY、EXPD｜新入选 CART、AHR、CBOE、PCTY、EXPD｜跌出 HAE、A、SN、VLTO、SIGI（今次）
+  12-17（四）｜分数 23｜Regime E｜闸门 试仓、空头开｜A 级：HAE、A、SN、VLTO、SIGI｜新入选 A、SN、VLTO、SIGI｜跌出 WMG、CART、V、LH
+  12-16（三）｜分数 19｜Regime E｜没有执行纪录（分数按今日数据回算）
+  12-15（二）｜分数 24｜Regime E｜闸门 空头开｜预备：WMG、CART、V、HAE、LH｜新入选 V、LH｜跌出 EHC、MA
+  12-14（一）｜分数 30｜Regime E｜闸门 空头开｜预备：WMG、CART、EHC、HAE、MA｜新入选 WMG、CART、EHC、HAE｜跌出 ADP、EW、MCK｜当日跑了 2 次
+  12-11（五）｜分数 25｜Regime E｜闸门 空头开｜预备：MA、ADP、EW、MCK｜新入选 MA、ADP、EW、MCK｜跌出 WMG、CART、PFGC、EXPO、MANH
+  12-10（四）｜分数 38｜Regime D｜闸门 空头开｜预备：WMG、CART、PFGC、EXPO、MANH｜新入选 PFGC、MANH｜跌出 ROP、SIGI
+  12-09（三）｜分数 34｜Regime D｜闸门 空头开｜预备：EXPO、WMG、CART、ROP、SIGI｜新入选 EXPO、CART｜跌出 ALLE、EHC
+  12-08（二）｜分数 35｜Regime D｜闸门 空头开｜预备：ALLE、WMG、ROP、EHC、SIGI｜新入选 WMG、ROP、SIGI｜跌出 EXPO、FDS、DOCU
+  12-07（一）｜分数 40｜Regime D｜闸门 空头开｜预备：ALLE、EXPO、EHC、FDS、DOCU
+【模拟参数摘要（仅供参考，非交易指令）】简报日 2026-12-18；规则示范上限：多头 1 单位；系统开盘前更新（盘前价格重算）会按盘前价重新判断每组参数
+  上限内｜CART｜买入｜止损限价单｜触发价 57.29｜价格 57.45｜数量 86｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 55.31，子单期限 撤单前有效
+  后备　｜AHR｜开盘后判定：首 30 分钟站在 pivot 63.25 之上，限价买入，价格不高于 66.41，数量 34；成交后设卖出止损单，止损价 61.03
+  后备　｜CBOE｜买入｜止损限价单｜触发价 374.21｜价格 376.25｜数量 9｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 358.30，子单期限 撤单前有效
+  后备　｜PCTY｜买入｜止损限价单｜触发价 178.29｜价格 179.52｜数量 13｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 165.85，子单期限 撤单前有效
+  后备　｜EXPD｜买入｜止损限价单｜触发价 201.37｜价格 202.28｜数量 18｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 192.11，子单期限 撤单前有效
+  后备　｜BG｜卖出（做空）｜止损限价单｜触发价 85.47｜价格 85.00｜数量 99｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 88.75，子单期限 撤单前有效｜做空要融资账户，并确认有券可借
+【今晚时间表】香港时间（美东）；美股开盘是香港时间 22:30
+  20:30（07:30）系统开盘前更新（盘前价格重算）
+  22:00（09:00）CCL 公布业绩（开盘前；大型股）
+  22:00（09:00）DRI 公布业绩（开盘前；大型股）
+  22:30（09:30）美股开盘
+  23:00（10:00）开盘首 30 分钟完结（开盘情景判定）
+  23:00（10:00）★ Leading Index Chg MM
+  23:00（10:00）★★ U Mich 1Yr Inf Final*
+  23:00（10:00）★★ U Mich Expectations Final*
+  23:00（10:00）★★ U Mich Conditions Final*
+  23:00（10:00）★★ U Mich 5-Yr Inf Final*
+  23:00（10:00）★★ U Mich Sentiment Final*
+  05:00（翌日）（16:00）美股收盘
+闸门：多头 关，试仓 开，空头 开，超卖 否；空头时机：阻力区：QQQ 已反弹到下降中的 21EMA 附近，规则容许空反弹失败的形态
+支柱：趋势 21（5 日 +4），宽度 18（5 日 -9），风险偏好 75（5 日 +38），波动率 50（5 日 +50），利率与信贷 33（5 日 +0）
+QQQ 667.39；21EMA 652.34；50 日线 679.53；200 日线 686.80；前一日高低 667.68/650.19；20 日低 606.23；52 周高 762.86（-12.5%）；ATR 15.28；派发日 5
+调整低位 606.23（11-20，距之前高位 -20.5%）；FTD 出现于 12-17，仍然有效。
+开盘参考：参考价 664.86（QQQ 盘前价（12-18 07:30 ET）），缺口 -0.38%，相当于 -0.17 ATR。
+宽度：>50 日线 33%，>200 日线 43%，>20 日线 31%（5 日前 25%）；新高 6 / 新低 24；突破成功率 25%（68 个）
+波动与利率：VIX 20.4；VXN 27.1；VIX/VIX3M 0.93；10 年期 4.97%；短端利率（13 周国库券）三个月 +30bp，市场正在消化加息。
+自收盘以来：Nasdaq 100 期货 -0.39%；S&P 500 期货 -0.19%；Russell 2000 期货 +0.08%；VIX +2.27%；10 年期收益率 —；美元指数 +0.09%；原油 -0.52%；黄金 -1.39%；Bitcoin -3.56%
+板块 1 个月：XLC +5.6%，XLRE +1.4%，XLK +1.4%，XLI -0.7%，XLY -1.5%，XLU -1.6%，XLP -3.8%，XLV -4.0%，XLB -4.7%，XLF -4.9%，XLE -7.4%
+最强行业组别：Movies & Entertainment；Research & Consulting Services；Health Care REITs；Communications Equipment；Diversified Support Services｜最弱：Oil & Gas Refining & Marketing；Regional Banks；Agricultural Products & Services；Oil & Gas Exploration & Production；Diversified Banks
+龙头：NVDA(S4,RS2)，MU(S1,RS61)，AMD(S2,RS67)，AAPL(S3,RS61)，SPCX(S—,RS54)，TSLA(S3,RS44)，MSFT(S3,RS34)，META(S2,RS85)，SNDK(S4,RS23)，AMZN(S2,RS75)，GOOGL(S4,RS18)，AVGO(S1,RS81)，INTC(S4,RS39)，MRVL(S4,RS50)，ORCL(S1,RS14)，PLTR(S2,RS93)，LLY(S3,RS84)，LITE(S1,RS41)，NBIS(S4,RS14)，CRWV(S4,RS8)
+做多观察｜VCP: A, THC, PLTR｜High Tight Flag: APP, LSCC｜收窄: ANF, PTC, IDXX, VRSN, CART, BILL, WMG, MOH｜新高突破: HAE, ANET, AHR, SLAB｜抗跌强势: ANET, CSCO｜回调: CRL, DLTR, MSI, CHYM, CBOE, PCTY, EAT, CART｜向上缺口: ARM
+做空与回避｜回抽阻力: ALB, APTV, AA, FSLR, LOPE, BG, CRWV, TPL｜新跌破: WSO, RYN, STZ｜堕落龙头: SNDK, MRVL, DELL, PBF, CORT, HPE, DINO, MPC, ILMN｜向下缺口: LEN
+昨日回顾：指数：Nasdaq 100 +4.5%，S&P 500 +3.3%，道指 +2.3%，Russell 2000 +2.5%，S&P 500 等权 +1.7%，半导体 +8.3%。 板块：最强 科技 +5.7%、能源 +2.6%、工业 +2.2%；最弱 必需消费 +0.3%、医疗 +0.8%、房地产 +1.0%。 宽度：上升 734 只，下跌 180 只；52 周新高 6，新低 24；Stage 2 股票占 20%（5 日前 26%，20 日前 29%）。 龙头：升幅最大 NVDA +11.8%、AMD +11.6%、MRVL +11.0%；跌幅最大 LLY -0.5%、AAPL +0.7%、TSLA +3.4%。
+财报反应：ACN -3.1%（胜预期但跌：弱）；CTAS +3.6%（胜预期，升）；LEN -5.5%（逊预期，跌）；GIS +1.7%（胜预期，升）；FDS -2.4%（胜预期但跌：弱）；MU -5.1%（胜预期但跌：弱）；NKE -3.0%（反应平淡）
+12-18 财报：CCL（开盘前），DRI（开盘前）
+重点数据：★10:00 Leading Index Chg MM；★★10:00 U Mich 1Yr Inf Final*；★★10:00 U Mich Expectations Final*；★★10:00 U Mich Conditions Final*；★★10:00 U Mich 5-Yr Inf Final*；★★10:00 U Mich Sentiment Final*
+日历因素：12-18 是季度四巫日，成交量失真，突破和 FTD 的成交确认要打折。 12-24 圣诞前夕，13:00 提早收盘。 12-25 圣诞节休市。
+财报风险（3 日内）：无
+标题：Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys / This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir) / Tesla Cybercab Crash Is a Trillion-Dollar Issue / Micron, Nike, Sandisk and More Stocks That Explain Today’s Markets / Jim Cramer Says Amazon Stock Is “Due for a Breakout” / 7 'Decimated' AI Stocks Now A Screaming Buy, Analysts Say / Nvidia Is $2 Million Of Your Retirement. Now What? / The S&P 500 Is 2% Away From Snapping Its Monthly Losing Streak
+今日剧本：做多：只有试仓闸门开，规则示范仓位为标准风险的 25%。 / 做空：阻力区：QQQ 已反弹到下降中的 21EMA 附近，规则容许空反弹失败的形态。做空形态只列作观察：Edge Lab 回测（2005–2016 年，约 3,600 只美股，每边扣 0.25% 成本），做空形态每笔平均 −0.17R 至 −0.54R，空头闸门开时也没有改善。 / 日历：12-18 是季度四巫日，成交量失真，突破和 FTD 的成交确认要打折。 12-24 圣诞前夕，13:00 提早收盘。 12-25 圣诞节休市。 / 财报反应：MU 胜预期但跌（-5.1%），弱势信号。 / 突破成功率只有 25%：突破正在失败，规则暂停突破形态。 / 有 9 只“堕落龙头”（过去一年升幅仍大，但已跌离高位 25% 以上、失守 50 日线）：旧强势不构成入选理由。 / 开盘：大致平开：条件是首 30 分钟站在开盘区间上半和前一日收盘之上。
+
+===== 消息面（文字版）2026-12-18 =====
+【昨日市场回顾】
+  指数：Nasdaq 100 +4.5%，S&P 500 +3.3%，道指 +2.3%，Russell 2000 +2.5%，S&P 500 等权 +1.7%，半导体 +8.3%。
+  板块：最强 科技 +5.7%、能源 +2.6%、工业 +2.2%；最弱 必需消费 +0.3%、医疗 +0.8%、房地产 +1.0%。
+  宽度：上升 734 只，下跌 180 只；52 周新高 6，新低 24；Stage 2 股票占 20%（5 日前 26%，20 日前 29%）。
+  龙头：升幅最大 NVDA +11.8%、AMD +11.6%、MRVL +11.0%；跌幅最大 LLY -0.5%、AAPL +0.7%、TSLA +3.4%。
+【日历因素】
+  12-18 是季度四巫日，成交量失真，突破和 FTD 的成交确认要打折。
+  12-24 圣诞前夕，13:00 提早收盘。
+  12-25 圣诞节休市。
+【财报反应】
+  ACN   12-17 开盘前｜盈利惊喜 +3.2%｜股价 -3.1%（数据日全日）｜胜预期但跌：弱
+  CTAS  12-17 开盘前｜盈利惊喜 +3.3%｜股价 +3.6%（数据日全日）｜胜预期，升
+  LEN   12-16 收盘后｜盈利惊喜 -44.9%｜股价 -5.5%（数据日全日）｜逊预期，跌
+  GIS   12-17 开盘前｜盈利惊喜 +13.3%｜股价 +1.7%（数据日全日）｜胜预期，升
+  FDS   12-17 开盘前｜盈利惊喜 +4.9%｜股价 -2.4%（数据日全日）｜胜预期但跌：弱
+  MU    12-17 收盘后｜盈利惊喜 +3.9%｜股价 -5.1%（盘后／盘前）｜胜预期但跌：弱
+  NKE   12-17 收盘后｜盈利惊喜 -0.8%｜股价 -3.0%（盘后／盘前）｜反应平淡
+【12-18 及下一个交易日的财报】
+  CCL   12-18 开盘前｜Carnival Corporation Ltd.
+  DRI   12-18 开盘前｜Darden Restaurants, Inc.
+【重点经济数据（美东时间）】
+  ★   12-18 10:00　Leading Index Chg MM｜前值 -0.3
+  ★★  12-18 10:00　U Mich 1Yr Inf Final*｜前值 3.5
+  ★★  12-18 10:00　U Mich Expectations Final*｜前值 58.8
+  ★★  12-18 10:00　U Mich Conditions Final*｜前值 50.8
+  ★★  12-18 10:00　U Mich 5-Yr Inf Final*｜前值 3.2
+  ★★  12-18 10:00　U Mich Sentiment Final*｜前值 55.7
+【名单与持仓的财报风险（3 个交易日内）】
+  没有。
+【市场要闻（美东时间）】
+  12-18 07:24 [SPX] Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys（Investor's Business Daily）
+  12-18 07:24 [NVDA] This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir)（Motley Fool）
+  12-18 07:18 [SPX] Tesla Cybercab Crash Is a Trillion-Dollar Issue（Barrons.com）
+  12-18 07:18 [SPX] Micron, Nike, Sandisk and More Stocks That Explain Today’s Markets（Barrons.com）
+  12-18 07:17 [SPX] Jim Cramer Says Amazon Stock Is “Due for a Breakout”（24/7 Wall St.）
+  12-18 07:09 [IXIC] 7 'Decimated' AI Stocks Now A Screaming Buy, Analysts Say（Investor's Business Daily）
+  12-18 07:08 [QQQ] Nvidia Is $2 Million Of Your Retirement. Now What?（Trefis）
+  12-18 07:07 [SPX] The S&P 500 Is 2% Away From Snapping Its Monthly Losing Streak（24/7 Wall St.）
+  12-18 07:02 [IXIC] UBS outlines four ways investors can navigate market volatility（Investing.com）
+  12-18 06:44 [AMD] Social Buzz: Wallstreetbets Stocks Mostly Declining Premarket Friday; Micron Technology, Sandisk to Open Lower（MT Newswires）
+  12-18 06:40 [AMD] Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges（Euronews）
+  12-18 06:19 [IXIC] AI Hesitation Caps Wall Street Pre-Bell; Asia, Europe Up（MT Newswires）
+  12-18 06:08 [PLTR] Is Fastly (FSLY) Priced For Too Much Future Cash Flow?（Simply Wall St.）
+  12-18 06:04 [AMD] “Not That I Know Of”: Trump’s Commerce Chief Clears Jensen Huang, and Nvidia Adds $300 Billion. Is Washington’s Discount Gone?（TIKR）
+  12-18 05:53 [IXIC] US stock futures dip as chip rally pauses; Micron, Nike slide after results（Reuters）
+  12-18 05:50 [QQQ] The Most Overlooked Risk in the Nasdaq-100 Has Nothing to Do With Technology Stocks（Motley Fool）
+  12-18 05:49 [SPX] The stock market just staged a monster rally. Don't believe the hype
+  12-18 04:45 [AMD] U.S. Stock Futures Slip as Micron Earnings Pull Nasdaq Lower（The Wall Street Journal）
+  12-18 04:40 [AMD] Wells Fargo Just Cut Its Intel Target From $80 to $50（TIKR）
+  12-18 04:26 [MRVL] Astera Labs Just Gained 32% in a Week. Take Profits, or Buy More?（TIKR）
+  12-18 04:15 [IXIC] Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings
+  12-18 03:13 [MRVL] U.S. chip stocks fall after Micron’s post-earnings slump（Investing.com）
+  12-18 02:12 [PLTR] Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?（Motley Fool）
+  12-18 02:09 [PLTR] Jim Cramer: Citi Sees Anthropic at “More Than a Trillion Dollars in Annual Sales” by 2031. It’s Cheaper Than Palantir（TIKR）

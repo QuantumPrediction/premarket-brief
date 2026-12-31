@@ -1,0 +1,28 @@
+{
+ "stem": "2026-12-10_pre1210-0733ET",
+ "brief_date": "2026-12-10",
+ "run_et": "2026-12-10 07:33",
+ "head": [
+  "Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-10 | ET 07:33 · HK 20:33 | to the open 117 min",
+  "Full brief: 2026-12-10 03:20 ET; Regime D, score 38.2, short open; Model market framework (D grade): the rules’ illustrative exposure limit is long 0 units / short 1 unit. For research reference only.",
+  "⚠ Today is an event day: Cleveland Fed CPI*(HK 00:00) 目前列 for Intraday公布; 公布前 trigger參數, 規 then Qty減半.",
+  "Market: Nasdaq 100 futures -1.04%; S&P 500 futures -0.66%; Russell 2000 futures -0.61%; VIX 21.43 (+0.77); QQQ Pre-market 648.08 (-0.86%,-0.27 ATR; 07:25 ET)",
+  "Open scenario: Small gap down: the condition is holding the prior low and regaining the opening-range high.",
+  "[Position & order parameter simulator (recalculated at pre-market prices)]",
+  "  WMG | gates closed | Gate closed: observation only",
+  "  CART | gates closed | Gate closed: observation only",
+  "  PFGC | gates closed | Gate closed: observation only",
+  "  EXPO | gates closed | Gate closed: observation only",
+  "  MANH | gates closed | Gate closed: observation only",
+  "  LVS | Parameters valid · Within limit | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 36.27 cannot be confirmed",
+  "    LVS | Sell (short) | stop-limit order | trigger price 36.27 | price 36.03 | quantity 212 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 37.79; child order good till cancelled | shorting needs a margin account; confirm shares are available to borrow",
+  "  ALLY | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 36.31 cannot be confirmed"
+ ],
+ "qqq_premarket": {
+  "symbol": "QQQ",
+  "price": 648.0801,
+  "bar_start_et": "2026-12-10T07:25:00-05:00",
+  "stem": "2026-12-10_pre1210-0733ET",
+  "interval_minutes": 5
+ }
+}

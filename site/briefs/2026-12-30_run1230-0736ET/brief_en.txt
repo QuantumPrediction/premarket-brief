@@ -1,0 +1,118 @@
+Pre-market brief 2026-12-30 (data as of 2026-12-29 close, run 12-30 07:36 ET)
+Regime B Bullish | Long gate open | score 58 (prev 65, 5 days ago 54) | Confirmed uptrend
+[Bottom line] Model market framework (B grade): the rules’ illustrative exposure limit is long 2 units / short 0 units. For research reference only.
+[1. Model market framework] Regime B Bullish | Long gate open | Rule exposure limit: long 2 units (Regime B daily maximum of 2 units) | Illustrative risk per unit: long $562 | Open risk 0.00% / cap 4% | Long exposure 0% / cap 75%
+[2. Rule-matched setups] Universe 918 names → long candidates 55 names → A grade 5, B grade 10, watch 38, excluded 2 (Slots full 13, Checklist too weak 8, Too extended 6, No pattern 6, Invalidation too far 5, Possible takeover pin 2)
+  Long A: GKOS (VCP, checklist 7/8, fails: Sector) | R (VCP+Pullback, checklist 7/8, fails: Sector) | REGN (Tightening, checklist 7/8, fails: Sector) | EXPO (Tightening, checklist 7/8, fails: Sector) | OMC (Pullback, checklist 7/8, fails: Volume)
+  Long B grade: LH (Tightening; still needs: Same sector already has 2 names (Health Care)) | DGX (Tightening; still needs: Same sector already has 2 names (Health Care)) | EW (Tightening+Pullback; still needs: Same sector already has 2 names (Health Care)) | BDX (Pullback; still needs: Same sector already has 2 names (Health Care)) | TYL (Pullback; still needs: A slots full (5 names), ranked lower) | BTSG (VCP+Pullback; still needs: Same sector already has 2 names (Health Care)) | WAT (VCP; still needs: Same sector already has 2 names (Health Care)) | BAX (VCP+Pullback; still needs: Same sector already has 2 names (Health Care)) | PAYC (Tightening+Pullback; still needs: Same sector already has 2 names (Industrials)) | ITT (Tightening; still needs: Same sector already has 2 names (Industrials))
+  Diversification: A grade with positions, total 5 names, across 3 sectors: Health Care 2 names (GKOS, REGN); Industrials 2 names (R, EXPO); Communication 1 name (OMC).
+  Diversification: No pair among watchlist and positions has a correlation above 0.75.
+  Compared with the previous list (12-28): new GKOS, R, EXPO, OMC; stayed REGN; dropped LH (now B: Same sector already has 2 names (Health Care)), VRSN (now Watch: A slots full (5 names), ranked lower; B-grade slots full), ITT (now B: Same sector already has 2 names (Industrials)), PFGC (now Watch: A slots full (5 names), ranked lower; B-grade slots full)
+  Follow-up: PFGC (12-28 listed, Long A, Trigger 114.71, invalidation 108.85) Not triggered, price to trigger -2.2%
+  Follow-up: LH (12-28 listed, Long A, Trigger 386.96, invalidation 368.15) Not triggered, price to trigger -0.8%
+  Follow-up: ITT (12-28 listed, Long A, Trigger 233.08, invalidation 216.14) Not triggered, price to trigger -1.7%
+  Follow-up: VRSN (12-24 listed, Long A, Trigger 343.13, invalidation 318.40) 12-28 Triggered, holding day 2, +0.2R
+  Follow-up: REGN (12-24 listed, Long A, Trigger 1057.28, invalidation 992.48) Not triggered, price to trigger -0.9%
+  Follow-up: MSCI (12-24 listed, Long A, Trigger 654.70, invalidation 616.44) 12-28 Triggered, holding day 2, +0.0R
+  Follow-up: LSCC (12-24 listed, Long A, Trigger 190.98, invalidation 177.68) Not triggered, 12-28 invalidation reached first, plan void
+  Follow-up: EXPD (12-24 listed, Long A, Trigger 203.93, invalidation 197.05) 12-28 Triggered, holding day 2, +0.1R
+  Follow-up: FOXA (12-21 listed, Long A, Trigger 72.31, invalidation 67.49) 12-22 Triggered, holding day 5, +0.4R
+  Follow-up: CART (12-21 listed, Long A, Trigger 57.08, invalidation 55.31) Not triggered, price to trigger -1.5%
+  Follow-up: PANW (12-18 listed, Long A, Trigger 481.72, invalidation 467.06) 12-21 Triggered, holding day 6, +1.8R
+  Follow-up: MMM (12-18 listed, Long A, Trigger 188.01, invalidation 174.85) 12-28 Triggered, holding day 2, +0.2R
+  Results (17 list days): Long top picks (A or ready) 55, triggered 37, invalidated 12, average -0.12R
+  Results (17 list days): Long B 129, triggered 87, invalidated 51, average -0.35R
+  Results (17 list days): All long candidates (for comparison) 584, triggered 319, invalidated 181, average -0.30R
+  Results (17 list days): Short top picks 20, triggered 9, invalidated 3, average -0.25R
+  Results (17 list days): All short candidates (for comparison) 296, triggered 76, invalidated 20, average -0.15R
+[3. How to trade each]
+  GKOS | already above, Trigger 275.32 | rule chase limit 288.80 | invalidation 258.70 (6.3%, Pattern low) | 32 shares (size 8.8%) | 2R 310.51 | 3R 327.78 | earnings 02-16
+  R | Trigger 281.49 | rule chase limit 295.27 | invalidation 259.89 (7.7%, Pattern low) | 26 shares (size 7.3%) | 2R 324.69 | 3R 346.28 | earnings 02-10
+  REGN | Trigger 1056.11 | rule chase limit 1107.80 | invalidation 992.48 (6.0%, 10-day low) | 8 shares (size 8.4%) | 2R 1183.35 | 3R 1246.97 | earnings 01-29
+  EXPO | Trigger 95.37 | rule chase limit 100.03 | invalidation 90.55 (5.0%, 10-day low) | 116 shares (size 11.1%) | 2R 104.99 | 3R 109.80 | earnings 02-04
+  OMC | Trigger 91.73 | rule chase limit 96.22 | invalidation 89.33 (2.6%, 3-day low) | 234 shares (size 21.5%) | 2R 96.53 | 3R 98.93 | earnings 02-17
+[Last 10 days] newest first; for several runs on one day, only the last is listed
+  12-30 (Wed) | score 58 | Regime B | gates long open | A grade: GKOS, R, REGN, EXPO, OMC | new GKOS, R, EXPO, OMC | dropped VRSN, LH, ITT, PFGC (this run)
+  12-29 (Tue) | score 66 | Regime B | gates long open | A grade: VRSN, REGN, LH, ITT, PFGC | new LH, ITT, PFGC | dropped LSCC, EXPD, MSCI
+  12-28 (Mon) | score 64 | Regime B | gates long open | A grade: LSCC, VRSN, EXPD, REGN, MSCI | new LSCC, VRSN, EXPD, REGN, MSCI | dropped FOXA, CART, MMM
+  12-24 (Thu) | score 60 | Regime C | no run record (score recomputed from today’s data)
+  12-23 (Wed) | score 52 | Regime C | no run record (score recomputed from today’s data)
+  12-22 (Tue) | score 54 | Regime C | gates pilot open | A grade: FOXA, CART, MMM | new FOXA, CART | dropped CSCO, PANW
+  12-21 (Mon) | score 46 | Regime D | gates pilot, short open | A grade: CSCO, PANW, MMM | new CSCO, PANW, MMM | dropped CART, AHR, CBOE, PCTY, EXPD
+  12-18 (Fri) | score 37 | Regime E | gates pilot, short open | A grade: CART, AHR, CBOE, PCTY, EXPD | new CART, AHR, CBOE, PCTY, EXPD | dropped HAE, A, SN, VLTO, SIGI
+  12-17 (Thu) | score 23 | Regime E | gates pilot, short open | A grade: HAE, A, SN, VLTO, SIGI
+  12-16 (Wed) | score 19 | Regime E | no run record (score recomputed from today’s data)
+[Simulated parameter summary (reference only, not a trading instruction)] Brief date 2026-12-30; rule limit: long 2 units; the automated pre-market refresh (gap & level recalculation) re-checks each parameter set against pre-market prices
+  Within limit | GKOS | After the open: if it holds above pivot 275.05 for the first 30 minutes, limit buy at no more than 288.80, quantity 18; after the fill, a sell stop at 258.70
+  Within limit | R | Buy | stop-limit order | trigger price 281.50 | price 282.92 | quantity 24 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 259.89; child order good till cancelled
+  Backup | REGN | Buy | stop-limit order | trigger price 1,056.11 | price 1,060.43 | quantity 7 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 992.48; child order good till cancelled
+  Backup | EXPO | Buy | stop-limit order | trigger price 95.37 | price 95.79 | quantity 106 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 90.55; child order good till cancelled
+  Backup | OMC | Buy | stop-limit order | trigger price 91.74 | price 92.18 | quantity 197 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 89.33; child order good till cancelled
+[Tonight’s timeline] Hong Kong time (ET); the US opens at Hong Kong time 22:30
+  20:30 (07:30) Automated Pre-Market Refresh (Gap & Level Recalculation)
+  22:30 (09:30) US open
+  23:00 (10:00) First 30 minutes complete (opening scenario check)
+  05:00 (next day) (16:00) US close
+Gates: long open, pilot closed, short closed, oversold no; short timing: n/a
+Pillars: Trend 42 (5-day +0), Breadth 64 (5-day +18), Risk appetite 50 (5-day -12), Volatility 88 (5-day +0), Rates and credit 67 (5-day +17)
+QQQ 674.72; 21EMA 664.20; 50-day MA 671.15; 200-day MA 689.36; prior high/low 679.33/673.30; 20-day low 626.34; 52-week high 762.86 (-11.6%); ATR 14.22; distribution days 2
+Correction low 606.23 (11-20, from the prior high -20.5%); FTD on 12-18, still valid.
+Open reference: Ref. price 678.10 (QQQ Pre-market (12-30 07:35 ET)), gap +0.50%, equal to +0.24 ATR.
+Breadth: >50-day MA 46%, >200-day MA 51%, >20-day MA 56% (5 days ago 40%); new highs 12 / new lows 1; breakout success rate 58% (19)
+Volatility and rates: VIX 15.6; VXN 21.7; VIX/VIX3M 0.84; 10-year 5.06%; Short rates (13-week T-bill), 3 months +26bp; the market is pricing in hikes.
+Since the close: Nasdaq 100 futures +0.51%; S&P 500 futures +0.13%; Russell 2000 futures +0.16%; VIX +0.52%; 10-year yield —; Dollar index +0.12%; Crude oil -2.44%; Gold -0.39%; Bitcoin +1.48%
+Sectors 1 month: XLC +8.3%, XLK +4.0%, XLE +3.0%, XLRE +2.6%, XLI +2.5%, XLU +0.5%, XLV -1.0%, XLY -1.1%, XLF -1.7%, XLP -2.7%, XLB -3.4%
+Strongest industry groups: Movies & Entertainment; Research & Consulting Services; Aerospace & Defense; Oil & Gas Storage & Transportation; Health Care REITs | weakest: Homebuilding; Regional Banks; Agricultural Products & Services; Life & Health Insurance; Consumer Finance
+Leaders: NVDA(S4,RS4), MU(S4,RS49), SPCX(S—,RS62), AMD(S3,RS58), AAPL(S3,RS68), TSLA(S2,RS37), MSFT(S3,RS41), AMZN(S2,RS87), META(S2,RS76), SNDK(S4,RS31), GOOGL(S4,RS25), AVGO(S1,RS86), INTC(S4,RS32), MRVL(S4,RS47), ORCL(S4,RS18), LLY(S3,RS80), PLTR(S2,RS93), LITE(S4,RS34), BE(S1,RS54), NBIS(S4,RS17)
+Long watch | VCP: GKOS, SIRI, BTSG, WAT, R, MEDP, BAX, META | High Tight Flag: LSCC, APP | Tight: REGN, LH, EXPO, PAYC, PCTY, BILL, DGX, LIVN | New-high breakout: PANW, HAE, FTNT, CSCO, GEN, VRSN, TRGP, PTC | Relative strength: CVLT, OKTA, GEN, CDW, VRSN, NUE, DRI, PLTR | Pullback: SN, CACI, PAYC, BTSG, LIVN, DOCU, ABNB, ROIV | Gap up: none
+Short and avoid | Pullback to resistance: FIS, STWD, WAL, HBAN, WLK, NKE, APTV, FICO | New breakdown: CDE | Fallen leaders: MU, DELL, DINO, PBF, AMD | Gap down: none
+Yesterday’s review: Indexes: Nasdaq 100 -0.6%, S&P 500 -0.3%, Dow -0.1%, Russell 2000 -0.2%, S&P 500 equal-weight -0.2%, Semiconductors -1.7%. Sectors: strongest Energy +1.3%, Materials +0.2%, Health Care +0.2%; weakest Communication -0.8%, Real Estate -0.7%, Technology -0.6%. Breadth: advancers 309, decliners 601; 52-week highs 12, lows 1; Stage 2 share 29% (5 days ago 24%, 20 days ago 32%). Leaders: biggest gain PLTR +0.8%, LLY +0.3%, SPCX +0.0%; biggest drop MU -4.5%, NBIS -2.9%, BE -2.6%.
+Earnings reactions: none
+12-30 Earnings: none
+Key data: No key data are listed for these two days.
+Calendar factors: 01-01 New Year’s Day market closed.
+Earnings risk (within 3 days): none
+Headlines: Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view / Stock Futures Rise Ahead of Fed Meeting Minutes / The Bill Still Facing Air Products' Dividend / Own Eli Lilly? Its Supply Quiet Is Good News / Home Depot Stock Needs Sales, Not A Housing Rebound / SK Hynix Stock Gains After $7 Billion ASML Equipment Deal / P&G's Rising Costs Are A Bigger Risk Than Demand / Wall Street Sees 81% Upside for Micron Despite 17% Slide
+Today’s playbook: Longs: long gate open. The rules allow only A-grade setups in leading sectors. / Calendar: 01-01 New Year’s Day market closed. / Breakout success rate 58%, below 60%: even with a gate open, breakout setups get pilot size only. / There are 5 “fallen leaders” (still up a lot over the year, but more than 25% off the high and below the 50-day MA): past strength is not a reason to list them. / Open: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.
+
+===== News (text) 2026-12-30 =====
+[Yesterday’s market review]
+  Indexes: Nasdaq 100 -0.6%, S&P 500 -0.3%, Dow -0.1%, Russell 2000 -0.2%, S&P 500 equal-weight -0.2%, Semiconductors -1.7%.
+  Sectors: strongest Energy +1.3%, Materials +0.2%, Health Care +0.2%; weakest Communication -0.8%, Real Estate -0.7%, Technology -0.6%.
+  Breadth: advancers 309, decliners 601; 52-week highs 12, lows 1; Stage 2 share 29% (5 days ago 24%, 20 days ago 32%).
+  Leaders: biggest gain PLTR +0.8%, LLY +0.3%, SPCX +0.0%; biggest drop MU -4.5%, NBIS -2.9%, BE -2.6%.
+[Calendar factors]
+  01-01 New Year’s Day market closed.
+[Earnings reactions]
+  The earnings calendar lists no companies in the universe for these days.
+[12-30 and next-session earnings]
+  The earnings calendar lists no companies in the universe for these days.
+[Key economic data (ET)]
+  No key data are listed for these two days.
+[Earnings risk for watchlist and positions (within 3 sessions)]
+  none.
+[Market Headlines (ET)]
+  12-30 07:35 [SPX] Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view
+  12-30 07:34 [SPX] Stock Futures Rise Ahead of Fed Meeting Minutes (MT Newswires)
+  12-30 07:15 [SPX] The Bill Still Facing Air Products' Dividend (Trefis)
+  12-30 07:15 [SPX] Own Eli Lilly? Its Supply Quiet Is Good News (Trefis)
+  12-30 07:10 [SPX] Home Depot Stock Needs Sales, Not A Housing Rebound (Trefis)
+  12-30 07:09 [MU] SK Hynix Stock Gains After $7 Billion ASML Equipment Deal (GuruFocus.com)
+  12-30 07:05 [SPX] P&G's Rising Costs Are A Bigger Risk Than Demand (Trefis)
+  12-30 06:57 [MU] Wall Street Sees 81% Upside for Micron Despite 17% Slide (GuruFocus.com)
+  12-30 06:37 [MU] This Week In AI Chips - Sangrix Invests Millions to Enhance AI Infrastructure Strategy (Simply Wall St.)
+  12-30 06:25 [NBIS] NBIS' Prepayments Cross 100% of CapEx: What it Means for Investors? (Zacks)
+  12-30 06:15 [IXIC] Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up (MT Newswires)
+  12-30 05:21 [NBIS] Stanley Druckenmiller and Dozens of Other Big Funds Bought Internet Stocks. Nebius Is Down 61% Since. Time to Buy? (TIKR)
+  12-30 05:20 [IXIC] World stocks, dollar steady ahead of Fed minutes (Reuters)
+  12-30 04:26 [IXIC] Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. (Motley Fool)
+  12-30 04:22 [IXIC] Berkshire Hathaway Stock Is on Pace for Its 11th Straight Winning Year. Can It Win Again in 2027? (Motley Fool)
+  12-30 04:15 [IXIC] The Nasdaq Is in Correction Territory. Here's My Top Nasdaq Stock to Buy on the Dip. (Motley Fool)
+  12-30 03:26 [MU] NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment (Stocktwits)
+  12-30 02:37 [MU] MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms — Analyst Downplays Memory Price Crash Fears (Stocktwits)
+  12-29 23:40 [QQQ] QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years (Stocktwits)
+  12-29 17:53 [QQQ] S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus (Stocktwits)
+  12-29 17:51 [NBIS] Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins? (TIKR)
+  12-29 16:39 [BE] Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027 (GuruFocus.com)
+  12-29 16:37 [BE] Mizuho Sends a Wake-Up Call to Nvidia Stock Investors (GuruFocus.com)
+  12-29 14:20 [BTSG] BrightSpring Health Services (BTSG) Stock Looks Overvalued Despite Strong Earnings Expectations (Simply Wall St.)

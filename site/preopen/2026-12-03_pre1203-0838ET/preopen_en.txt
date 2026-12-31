@@ -1,0 +1,30 @@
+Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-03 | ET 08:38 · HK 21:38 | to the open 52 min
+Full brief: 2026-12-03 08:36 ET; Regime C, score 49.4, pilot open; Model market framework (C grade): the rules’ illustrative exposure limit is long 1 unit / short 0 units. For research reference only.
+Market: Nasdaq 100 futures -0.77%; S&P 500 futures -0.93%; Russell 2000 futures -0.60%; VIX 21.00 (+2.67); QQQ Pre-market 661.07 (-0.78%,-0.24 ATR; 08:30 ET)
+Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.
+[Position & order parameter simulator (recalculated at pre-market prices)]
+  USFD | Checked after the open · Within limit | No pre-market quote: for the first 30 minutes after the open the rules require holding pivot 110.97 (from above), with a limit of no more than 116.51
+  RYAN | Checked after the open · Backup | No pre-market quote: for the first 30 minutes after the open the rules require holding pivot 48.72 (from above), with a limit of no more than 51.15
+  SIGI | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 105.06 cannot be confirmed
+  ALLE | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 194.00 cannot be confirmed
+  PCTY | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 184.05 cannot be confirmed
+[Tonight’s timeline] Hong Kong time (ET)
+  21:30 (08:30) ★★ Initial Jobless Clm * | passed
+  21:30 (08:30) ★ Jobless Clm 4Wk Avg * | passed
+  21:30 (08:30) ★ Cont Jobless Clm * | passed
+  21:47 (08:47) Automated Pre-Market Refresh (Gap & Level Recalculation) | 9 minutes later
+  22:30 (09:30) US open | 52 minutes later
+  23:00 (10:00) First 30 minutes complete (opening scenario check) | 82 minutes later
+  23:00 (10:00) ★★ ISM N-Mfg Bus Act | 82 minutes later
+  23:00 (10:00) ★★ ISM N-Mfg Price Paid Idx | 82 minutes later
+  23:00 (10:00) ★★ ISM N-Mfg New Orders Idx | 82 minutes later
+  23:00 (10:00) ★★ ISM N-Mfg Employment Idx | 82 minutes later
+  23:00 (10:00) ★★ ISM N-Mfg PMI | 82 minutes later
+  23:00 (10:00) ★★ Durables Ex-Def, R MM | 82 minutes later
+  23:00 (10:00) ★★ Durables Ex-Transpt R MM | 82 minutes later
+  23:00 (10:00) ★★ Durable Goods, R MM | 82 minutes later
+  05:00 (next day) (16:00) US close
+  05:05 (next day) (16:05) VEEV reports (after close; Large cap)
+  05:05 (next day) (16:05) PATH reports (after close; Large cap)
+  05:05 (next day) (16:05) ULTA reports (after close; Large cap)
+Pre-market quotes are delayed data and can lag. Research disclosure: this report is an automatically generated market-regime, breadth and technical screening tool. Everything in it is calculated by fixed rules and is the same for every reader; it does not take anyone’s financial situation, objectives or risk tolerance into account. Position sizes on this page are arithmetic from the figures each reader enters. The content is for research and education only; it is not investment advice, an offer or a solicitation, and it is not guaranteed to be accurate, complete or timely. Past results, including the follow-up record, do not indicate future results.

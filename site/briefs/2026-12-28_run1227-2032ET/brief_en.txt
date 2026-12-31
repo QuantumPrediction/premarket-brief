@@ -1,0 +1,125 @@
+Pre-market brief 2026-12-28 (data as of 2026-12-24 close, run 12-27 20:32 ET)
+Regime B Bullish | Long gate open | score 64 (prev 60, 5 days ago 37) | Confirmed uptrend
+[Bottom line] Model market framework (B grade): the rules’ illustrative exposure limit is long 2 units / short 0 units. For research reference only.
+[1. Model market framework] Regime B Bullish | Long gate open | Rule exposure limit: long 2 units (Regime B daily maximum of 2 units) | Illustrative risk per unit: long $562 | Open risk 0.00% / cap 4% | Long exposure 0% / cap 75%
+[2. Rule-matched setups] Universe 918 names → long candidates 44 names → A grade 5, B grade 10, watch 27, excluded 2 (Checklist too weak 12, Slots full 6, Too extended 5, No pattern 3, Possible takeover pin 2, Invalidation too far 1)
+  Long A: LSCC (HTF, checklist 8/8) | VRSN (Tightening, checklist 8/8) | EXPD (Pullback, checklist 8/8) | REGN (Tightening, checklist 7/8, fails: Sector) | MSCI (Tightening, checklist 7/8, fails: Sector)
+  Long B grade: TKO (New-high breakout; still needs: A slots full (5 names), ranked lower) | GWW (Pullback; still needs: A slots full (5 names), ranked lower) | G (Pullback; still needs: A slots full (5 names), ranked lower) | BAX (VCP+Pullback; still needs: A slots full (5 names), ranked lower) | CSCO (New-high breakout; still needs: Same sector already has 2 names (Technology)) | CVLT (New-high breakout+Relative strength; still needs: Same sector already has 2 names (Technology)) | ANET (New-high breakout; still needs: Same sector already has 2 names (Technology)) | AMT (New-high breakout; still needs: A slots full (5 names), ranked lower) | DOCU (Pullback; still needs: Same sector already has 2 names (Technology)) | LNG (Pullback; still needs: A slots full (5 names), ranked lower)
+  Diversification: A grade with positions, total 5 names, across 4 sectors: Technology 2 names (LSCC, VRSN); Industrials 1 name (EXPD); Health Care 1 name (REGN); Financials 1 name (MSCI).
+  Diversification: No pair among watchlist and positions has a correlation above 0.75.
+  Compared with the previous list (12-21): new LSCC, VRSN, EXPD, REGN, MSCI; stayed none; dropped FOXA (No longer on any long list), CART (No longer on any long list), MMM (No longer on any long list)
+  Follow-up: FOXA (12-21 listed, Long A, Trigger 72.31, invalidation 67.49) 12-22 Triggered, holding day 3, +0.4R
+  Follow-up: CART (12-21 listed, Long A, Trigger 57.08, invalidation 55.31) Not triggered, price to trigger -1.0%
+  Follow-up: PANW (12-18 listed, Long A, Trigger 481.72, invalidation 467.06) 12-21 Triggered, holding day 4, +1.3R
+  Follow-up: MMM (12-18 listed, Long A, Trigger 188.01, invalidation 174.85) Not triggered, price to trigger -0.5%
+  Follow-up: CSCO (12-18 listed, Long A, Trigger 130.50, invalidation 125.05) 12-21 Triggered, holding day 4, +0.5R
+  Follow-up: PCTY (12-17 listed, Long A, Trigger 178.28, invalidation 165.86) 12-23 Triggered, holding day 2, +0.1R
+  Follow-up: EXPD (12-17 listed, Long A, Trigger 201.36, invalidation 192.11) 12-18 Triggered, holding day 5, +0.2R
+  Follow-up: CBOE (12-17 listed, Long A, Trigger 374.20, invalidation 358.31) 12-18 Triggered, holding day 5, -0.1R
+  Follow-up: CART (12-17 listed, Long A, Trigger 57.29, invalidation 55.31) Not triggered, price to trigger -1.4%
+  Follow-up: BG (12-17 listed, Short ready, Trigger 85.47, invalidation 88.74) Not triggered, 12-18 invalidation reached first, plan void
+  Follow-up: AHR (12-17 listed, Long A, Trigger 63.31, invalidation 61.03) 12-18 Triggered, holding day 5, +1.3R
+  Follow-up: VLTO (12-16 listed, Long A, Trigger 118.25, invalidation 112.23) Not triggered, price to trigger -0.5%
+  Results (15 list days): Long top picks (A or ready) 47, triggered 32, invalidated 12, average -0.19R
+  Results (15 list days): Long B 113, triggered 78, invalidated 50, average -0.43R
+  Results (15 list days): All long candidates (for comparison) 520, triggered 285, invalidated 179, average -0.35R
+  Results (15 list days): Short top picks 20, triggered 9, invalidated 3, average -0.45R
+  Results (15 list days): All short candidates (for comparison) 296, triggered 73, invalidated 20, average -0.24R
+[3. How to trade each]
+  LSCC | Trigger 190.98 | rule chase limit 200.33 | invalidation 177.68 (7.0%, Pattern low) | 42 shares (size 8.0%) | 2R 217.59 | 3R 230.89 | earnings 02-08
+  VRSN | Trigger 343.13 | rule chase limit 359.93 | invalidation 318.40 (7.2%, 10-day low) | 22 shares (size 7.5%) | 2R 392.60 | 3R 417.33 | earnings 02-04
+  EXPD | Trigger 203.93 | rule chase limit 213.92 | invalidation 197.05 (3.4%, 3-day low) | 81 shares (size 16.5%) | 2R 217.70 | 3R 224.59 | earnings 02-16
+  REGN | Trigger 1057.28 | rule chase limit 1109.03 | invalidation 992.48 (6.1%, 10-day low) | 8 shares (size 8.5%) | 2R 1186.86 | 3R 1251.66 | earnings 01-29
+  MSCI | Trigger 654.70 | rule chase limit 686.75 | invalidation 616.44 (5.8%, 10-day low) | 14 shares (size 9.2%) | 2R 731.23 | 3R 769.49 | earnings 01-26
+[Fundamentals (from company filings; facts only)]
+  LSCC | Revenue YoY +118%, +62%, +42% | Net income YoY +301%, +565%, +334% | Flags: none (Quarter ended 2026-10-03)
+  VRSN | Revenue YoY +5.7%, +6.0%, +6.6% | Net income YoY -0.1%, +4.4%, +7.6% | Flags: Revenue growth slowed two quarters in a row (Quarter ended 2026-09-30)
+  EXPD | Revenue YoY +42%, +32%, +4.4% | Net income YoY +55%, +45%, +13% | Flags: none (Quarter ended 2026-09-30)
+  REGN | Revenue YoY +36%, +17%, +19% | Net income YoY +33%, -6.8%, -10% | Flags: none (Quarter ended 2026-09-30)
+  MSCI | Revenue YoY +12%, +12%, +14% | Net income YoY +7.9%, +13%, +41% | Flags: none (Quarter ended 2026-09-30)
+[Last 10 days] newest first; for several runs on one day, only the last is listed
+  12-28 (Mon) | score 64 | Regime B | gates long open | A grade: LSCC, VRSN, EXPD, REGN, MSCI | new LSCC, VRSN, EXPD, REGN, MSCI | dropped FOXA, CART, MMM (this run)
+  12-24 (Thu) | score 60 | Regime C | no run record (score recomputed from today’s data)
+  12-23 (Wed) | score 52 | Regime C | no run record (score recomputed from today’s data)
+  12-22 (Tue) | score 54 | Regime C | gates pilot open | A grade: FOXA, CART, MMM | new FOXA, CART | dropped CSCO, PANW
+  12-21 (Mon) | score 46 | Regime D | gates pilot, short open | A grade: CSCO, PANW, MMM | new CSCO, PANW, MMM | dropped CART, AHR, CBOE, PCTY, EXPD
+  12-18 (Fri) | score 37 | Regime E | gates pilot, short open | A grade: CART, AHR, CBOE, PCTY, EXPD | new CART, AHR, CBOE, PCTY, EXPD | dropped HAE, A, SN, VLTO, SIGI
+  12-17 (Thu) | score 23 | Regime E | gates pilot, short open | A grade: HAE, A, SN, VLTO, SIGI | new A, SN, VLTO, SIGI | dropped WMG, CART, V, LH
+  12-16 (Wed) | score 19 | Regime E | no run record (score recomputed from today’s data)
+  12-15 (Tue) | score 24 | Regime E | gates Downtrend open | Ready: WMG, CART, V, HAE, LH | new V, LH | dropped EHC, MA
+  12-14 (Mon) | score 30 | Regime E | gates Downtrend open | Ready: WMG, CART, EHC, HAE, MA | ran 2 runs
+[Simulated parameter summary (reference only, not a trading instruction)] Brief date 2026-12-28; rule limit: long 2 units; the automated pre-market refresh (gap & level recalculation) re-checks each parameter set against pre-market prices
+  Within limit | LSCC | Buy | stop-limit order | trigger price 190.99 | price 193.17 | quantity 36 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 177.67; child order good till cancelled
+  Within limit | VRSN | Buy | stop-limit order | trigger price 343.14 | price 344.58 | quantity 20 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 318.40; child order good till cancelled
+  Backup | EXPD | Buy | stop-limit order | trigger price 203.94 | price 204.73 | quantity 72 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 197.04; child order good till cancelled
+  Backup | REGN | Buy | stop-limit order | trigger price 1,057.28 | price 1,061.95 | quantity 7 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 992.48; child order good till cancelled
+  Backup | MSCI | Buy | stop-limit order | trigger price 654.71 | price 656.99 | quantity 13 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 616.44; child order good till cancelled
+[Tonight’s timeline] Hong Kong time (ET); the US opens at Hong Kong time 22:30
+  20:30 (07:30) Automated Pre-Market Refresh (Gap & Level Recalculation)
+  22:30 (09:30) US open
+  23:00 (10:00) First 30 minutes complete (opening scenario check)
+  05:00 (next day) (16:00) US close
+Gates: long open, pilot closed, short closed, oversold no; short timing: n/a
+Pillars: Trend 46 (5-day +25), Breadth 64 (5-day +45), Risk appetite 62 (5-day -12), Volatility 100 (5-day +50), Rates and credit 67 (5-day +33)
+QQQ 680.84; 21EMA 661.59; 50-day MA 672.84; 200-day MA 688.55; prior high/low 683.49/678.54; 20-day low 626.34; 52-week high 762.86 (-10.8%); ATR 14.69; distribution days 1
+Correction low 606.23 (11-20, from the prior high -20.5%); FTD on 12-18, still valid.
+Open reference: Ref. price 676.02 (estimated from the Nasdaq 100 futures move since the close), gap -0.71%, equal to -0.33 ATR.
+Breadth: >50-day MA 48%, >200-day MA 52%, >20-day MA 57% (5 days ago 31%); new highs 20 / new lows 2; breakout success rate 48% (46)
+Volatility and rates: VIX 14.8; VXN 20.1; VIX/VIX3M 0.79; 10-year 5.03%; Short rates (13-week T-bill), 3 months +26bp; the market is pricing in hikes.
+Since the close: Nasdaq 100 futures -0.71%; S&P 500 futures -0.36%; Russell 2000 futures -0.22%; VIX —; 10-year yield -0.2bp; Dollar index +0.08%; Crude oil -0.55%; Gold -0.13%; Bitcoin -1.48%
+Sectors 1 month: XLC +13.4%, XLK +6.8%, XLI +5.3%, XLRE +4.9%, XLE +3.4%, XLU +1.5%, XLY +1.3%, XLF +0.4%, XLB -0.1%, XLV -1.4%, XLP -2.1%
+Strongest industry groups: Movies & Entertainment; Health Care Facilities; Aerospace & Defense; Health Care REITs; Research & Consulting Services | weakest: Homebuilding; Regional Banks; Life & Health Insurance; Diversified Banks; Agricultural Products & Services
+Leaders: NVDA(S4,RS3), MU(S4,RS51), AAPL(S3,RS68), AMD(S3,RS62), SPCX(S—,RS73), TSLA(S2,RS49), MSFT(S3,RS40), META(S2,RS81), AMZN(S2,RS87), SNDK(S4,RS36), GOOGL(S1,RS27), AVGO(S1,RS89), INTC(S4,RS33), MRVL(S4,RS47), ORCL(S1,RS20), LLY(S3,RS78), PLTR(S2,RS92), LITE(S4,RS34), NBIS(S4,RS17), BE(S1,RS58)
+Long watch | VCP: BAX, MEDP | High Tight Flag: LSCC, APP | Tight: REGN, VRSN, BILL, PTC, MSCI, PFGC, RYAN, NBIX | New-high breakout: CSCO, CVLT, ANET, V, MA, AMT, TKO, TMO | Relative strength: CVLT, AHR, ATI, CR | Pullback: SN, ABNB, CACI, PCTY, LIVN, BTSG, DOCU, LNG | Gap up: none
+Short and avoid | Pullback to resistance: FICO, FIS, SLM, NVDA, SFM, COIN, CNM, WAL | New breakdown: FIVE | Fallen leaders: MU, PBF, DINO, AMD, MPC, ELF | Gap down: none
+Yesterday’s review: Indexes: Nasdaq 100 +0.5%, S&P 500 +0.8%, Dow +0.9%, Russell 2000 +0.5%, S&P 500 equal-weight +0.8%, Semiconductors -0.7%. Sectors: strongest Communication +1.2%, Real Estate +1.2%, Financials +1.0%; weakest Technology +0.4%, Consumer Discretionary +0.5%, Industrials +0.6%. Breadth: advancers 757, decliners 156; 52-week highs 20, lows 2; Stage 2 share 29% (5 days ago 20%, 20 days ago 29%). Leaders: biggest gain ORCL +1.9%, LLY +1.5%, MSFT +1.4%; biggest drop MRVL -2.4%, BE -2.3%, LITE -1.8%.
+Earnings reactions: none
+12-28 Earnings: none
+Key data: No key data are listed for these two days.
+Calendar factors: 01-01 New Year’s Day market closed.
+Earnings risk (within 3 days): none
+Headlines: U.S. stock futures dip as Trump lets China AI chip bill become law / Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027. / What Would Happen to Bitcoin if the U.S. Entered a Recession? / S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 / Is SoftBank Group (TSE:9984) Still Trading At A Discount Or Is Its AI Story Priced In? / Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years / The Great Rotation Into Old-Economy Stocks Is a Myth / SpaceX’s 13 GW Compute Plan Is Good News for Bloom Energy. Here’s the Number That Matters
+Today’s playbook: Longs: long gate open. The rules allow only A-grade setups in leading sectors. / Calendar: 01-01 New Year’s Day market closed. / Breakout success rate 48%, below 60%: even with a gate open, breakout setups get pilot size only. / Regime moved from C up to B (confirmed two days in a row). / There are 6 “fallen leaders” (still up a lot over the year, but more than 25% off the high and below the 50-day MA): past strength is not a reason to list them. / Open: Small gap down: the condition is holding the prior low and regaining the opening-range high.
+Extra data layer (reference only, not scored): Volatility structure: VIX 14.8, VIX3M 18.7, ratio 0.79 (contango); VIX9D 11.7, below VIX. Term structure is normal; options are not pricing panic. QQQ implied move: ATM straddle to 12-28 (4 days) costs 0.7%, breakevens 676.33 to 685.67. overnight gap -0.7% of the move options priced for today has already been used: chasing after the open 103%: after the open, chasing low has poor risk/reward; wait for a pullback or for the first 30-minute range to form. Short candidates with 5+ days to cover: SLM (5.7 days); high squeeze risk.
+
+===== News (text) 2026-12-28 =====
+[Yesterday’s market review]
+  Indexes: Nasdaq 100 +0.5%, S&P 500 +0.8%, Dow +0.9%, Russell 2000 +0.5%, S&P 500 equal-weight +0.8%, Semiconductors -0.7%.
+  Sectors: strongest Communication +1.2%, Real Estate +1.2%, Financials +1.0%; weakest Technology +0.4%, Consumer Discretionary +0.5%, Industrials +0.6%.
+  Breadth: advancers 757, decliners 156; 52-week highs 20, lows 2; Stage 2 share 29% (5 days ago 20%, 20 days ago 29%).
+  Leaders: biggest gain ORCL +1.9%, LLY +1.5%, MSFT +1.4%; biggest drop MRVL -2.4%, BE -2.3%, LITE -1.8%.
+[Calendar factors]
+  01-01 New Year’s Day market closed.
+[Earnings reactions]
+  The earnings calendar lists no companies in the universe for these days.
+[12-28 and next-session earnings]
+  The earnings calendar lists no companies in the universe for these days.
+[Key economic data (ET)]
+  No key data are listed for these two days.
+[Earnings risk for watchlist and positions (within 3 sessions)]
+  none.
+[Market Headlines (ET)]
+  12-27 19:12 [SPX] U.S. stock futures dip as Trump lets China AI chip bill become law (Investing.com)
+  12-27 18:54 [SPX] Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027. (Motley Fool)
+  12-27 18:37 [SPX] What Would Happen to Bitcoin if the U.S. Entered a Recession? (24/7 Wall St.)
+  12-27 18:00 [SPX] S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 (BeInCrypto)
+  12-27 15:07 [ORCL] Is SoftBank Group (TSE:9984) Still Trading At A Discount Or Is Its AI Story Priced In? (Simply Wall St.)
+  12-27 15:05 [REGN] Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years (Motley Fool)
+  12-27 13:50 [IXIC] The Great Rotation Into Old-Economy Stocks Is a Myth (Motley Fool)
+  12-27 12:20 [BE] SpaceX’s 13 GW Compute Plan Is Good News for Bloom Energy. Here’s the Number That Matters (TIKR)
+  12-27 12:00 [ORCL] AI debt insurance surges to record level (Financial Times)
+  12-27 11:48 [IXIC] Is IDEX Stock Outperforming the Nasdaq? (Barchart)
+  12-27 11:33 [MRVL] Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner (24/7 Wall St.)
+  12-27 10:51 [MRVL] Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival (TIKR)
+  12-27 09:00 [SPX] Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day
+  12-27 07:00 [SPX] The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally
+  12-27 06:56 [IXIC] We're Witnessing the Stock Market Do Something for Just the 6th Time Since January 1871, and History Couldn't Be Clearer About What's Next for Stocks (Motley Fool)
+  12-27 06:40 [IXIC] Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings (Motley Fool)
+  12-27 05:26 [ORCL] Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns (Stocktwits)
+  12-27 04:24 [IXIC] Democrats Officially Retake the Senate and House 1 Week From Today -- but There's Arguably a Bigger Winner From the Midterm Elections (Motley Fool)
+  12-27 04:10 [MRVL] “Another 100x” in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD? (TIKR)
+  12-27 03:24 [IXIC] Is Pinnacle West Capital Stock Outperforming the Nasdaq? (Barchart)
+  12-26 20:52 [ORCL] Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry (TIKR)
+  12-26 16:35 [QQQ] Billionaire Nelson Peltz’s Firm Slashed One Financial Stock by 83% After Helping Take a Rival Private (24/7 Wall St.)
+  12-26 14:09 [ORCL] Oracle's tempting stock price hides $5 billion question (TheStreet)
+  12-26 14:03 [QQQ] He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill (24/7 Wall St.)

@@ -1,0 +1,28 @@
+{
+ "stem": "2026-12-29_pre1229-0733ET",
+ "brief_date": "2026-12-29",
+ "run_et": "2026-12-29 07:33",
+ "head": [
+  "Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-29 | ET 07:33 · HK 20:33 | to the open 116 min",
+  "Full brief: 2026-12-29 07:32 ET; Regime B, score 65.5, long open; Model market framework (B grade): the rules’ illustrative exposure limit is long 2 units / short 0 units. For research reference only.",
+  "Market: Nasdaq 100 futures -0.43%; S&P 500 futures -0.17%; Russell 2000 futures -0.46%; VIX 16.00 (+0.54); QQQ Pre-market 676.81 (-0.27%,-0.13 ATR; 07:25 ET)",
+  "Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.",
+  "[Position & order parameter simulator (recalculated at pre-market prices)]",
+  "  VRSN | Parameters valid · Within limit | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 344.02 cannot be confirmed",
+  "    VRSN | Buy | stop-limit order | trigger price 344.02 | price 345.25 | quantity 20 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 318.40; child order good till cancelled",
+  "  REGN | Parameters valid · Within limit | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 1,056.11 cannot be confirmed",
+  "    REGN | Buy | stop-limit order | trigger price 1,056.11 | price 1,060.70 | quantity 7 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 992.48; child order good till cancelled",
+  "  LH | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 386.96 cannot be confirmed",
+  "  ITT | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 233.09 cannot be confirmed",
+  "  PFGC | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 114.72 cannot be confirmed",
+  "[B-grade alerts] BAX: pre-market 26.30 is past the trigger 26.22 (B grade: observation only)",
+  "[Tonight’s timeline] Hong Kong time (ET)"
+ ],
+ "qqq_premarket": {
+  "symbol": "QQQ",
+  "price": 676.81,
+  "bar_start_et": "2026-12-29T07:25:00-05:00",
+  "stem": "2026-12-29_pre1229-0733ET",
+  "interval_minutes": 5
+ }
+}

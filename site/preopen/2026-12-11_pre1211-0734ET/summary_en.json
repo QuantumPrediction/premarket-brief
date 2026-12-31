@@ -1,0 +1,28 @@
+{
+ "stem": "2026-12-11_pre1211-0734ET",
+ "brief_date": "2026-12-11",
+ "run_et": "2026-12-11 07:34",
+ "head": [
+  "Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-11 | ET 07:34 · HK 20:34 | to the open 115 min",
+  "Full brief: 2026-12-11 07:33 ET; Regime E, score 24.9, short open; Model market framework (E grade): the rules’ illustrative exposure limit is long 0 units / short 1 unit. For research reference only.",
+  "Market: Nasdaq 100 futures +0.43%; S&P 500 futures +0.28%; Russell 2000 futures +0.28%; VIX 25.04 (-1.30); QQQ Pre-market 635.29 (+0.43%, +0.13 ATR; 07:25 ET)",
+  "Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.",
+  "[Position & order parameter simulator (recalculated at pre-market prices)]",
+  "  MA | gates closed | Gate closed: observation only",
+  "  ADP | gates closed | Gate closed: observation only",
+  "  EW | gates closed | Gate closed: observation only",
+  "  MCK | gates closed | Gate closed: observation only",
+  "  LVS | Parameters valid · Within limit | Parameters valid (pre-market 37.07, distance to trigger 0.7 ATR)",
+  "    LVS | Sell (short) | stop-limit order | trigger price 36.26 | price 36.02 | quantity 211 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 37.79; child order good till cancelled | shorting needs a margin account; confirm shares are available to borrow",
+  "  BKNG | Parameters valid · Backup | Parameters valid (pre-market 154.00, distance to trigger 1.0 ATR)",
+  "  NFLX | Parameters valid · Backup | Parameters valid (pre-market 59.59, distance to trigger 0.4 ATR)",
+  "[Tonight’s timeline] Hong Kong time (ET)"
+ ],
+ "qqq_premarket": {
+  "symbol": "QQQ",
+  "price": 635.29,
+  "bar_start_et": "2026-12-11T07:25:00-05:00",
+  "stem": "2026-12-11_pre1211-0734ET",
+  "interval_minutes": 5
+ }
+}

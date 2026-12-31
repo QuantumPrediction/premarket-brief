@@ -1,0 +1,14 @@
+Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-21 | ET 07:31 · HK 20:31 | to the open 118 min
+Full brief: 2026-12-20 20:32 ET; Regime D, score 46.4, pilot, short open; Model market framework (D grade): the rules’ illustrative exposure limit is long 1 unit / short 0 units. For research reference only.
+Market: Nasdaq 100 futures +0.43%; S&P 500 futures +0.49%; Russell 2000 futures +0.28%; VIX 17.61 (+0.40); QQQ Pre-market 679.17 (+0.19%, +0.08 ATR; 07:25 ET)
+Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.
+[Position & order parameter simulator (recalculated at pre-market prices)]
+  CSCO | Checked after the open · Within limit | still in the buy zone (pre-market 130.69): the rules require holding above the pivot for the first 30 minutes after the open, at a limit price
+  PANW | Checked after the open · Backup | still in the buy zone (pre-market 496.28): the rules require holding above the pivot for the first 30 minutes after the open, at a limit price
+  MMM | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 188.01 cannot be confirmed
+[B-grade alerts] URI: pre-market 1,112.47, to trigger 1,113.20 only 0.0 ATR; GLPI: pre-market 36.96, to trigger 36.71 only 0.3 ATR
+[Tonight’s timeline] Hong Kong time (ET)
+  22:30 (09:30) US open | 118 minutes later
+  23:00 (10:00) First 30 minutes complete (opening scenario check) | 148 minutes later
+  05:00 (next day) (16:00) US close
+Pre-market quotes are delayed data and can lag. Research disclosure: this report is an automatically generated market-regime, breadth and technical screening tool. Everything in it is calculated by fixed rules and is the same for every reader; it does not take anyone’s financial situation, objectives or risk tolerance into account. Position sizes on this page are arithmetic from the figures each reader enters. The content is for research and education only; it is not investment advice, an offer or a solicitation, and it is not guaranteed to be accurate, complete or timely. Past results, including the follow-up record, do not indicate future results.

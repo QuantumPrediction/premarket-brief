@@ -1,0 +1,28 @@
+{
+ "stem": "2026-12-28_pre1228-0731ET",
+ "brief_date": "2026-12-28",
+ "run_et": "2026-12-28 07:31",
+ "head": [
+  "Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-28 | ET 07:31 · HK 20:31 | to the open 118 min",
+  "Full brief: 2026-12-27 20:32 ET; Regime B, score 63.8, long open; Model market framework (B grade): the rules’ illustrative exposure limit is long 2 units / short 0 units. For research reference only.",
+  "Market: Nasdaq 100 futures -1.10%; S&P 500 futures -0.60%; Russell 2000 futures -0.57%; VIX 17.26 (+2.46); QQQ Pre-market 673.03 (-1.15%,-0.53 ATR; 07:25 ET)",
+  "Open scenario: Small gap down: the condition is holding the prior low and regaining the opening-range high.",
+  "[Position & order parameter simulator (recalculated at pre-market prices)]",
+  "  LSCC | Parameters valid · Within limit | Parameters valid (pre-market 179.19, distance to trigger 1.1 ATR)",
+  "    LSCC | Buy | stop-limit order | trigger price 190.99 | price 193.17 | quantity 36 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 177.67; child order good till cancelled",
+  "  VRSN | Parameters valid · Within limit | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 343.14 cannot be confirmed",
+  "    VRSN | Buy | stop-limit order | trigger price 343.14 | price 344.58 | quantity 20 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 318.40; child order good till cancelled",
+  "  EXPD | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 203.94 cannot be confirmed",
+  "  REGN | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 1,057.28 cannot be confirmed",
+  "  MSCI | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 654.71 cannot be confirmed",
+  "[B-grade alerts] BAX: pre-market 26.49 is past the trigger 26.22 (B grade: observation only); CSCO: pre-market 132.71 is past the trigger 132.53 (B grade: observation only); ANET: pre-market 229.75, to trigger 232.62 only 0.3 ATR",
+  "[Tonight’s timeline] Hong Kong time (ET)"
+ ],
+ "qqq_premarket": {
+  "symbol": "QQQ",
+  "price": 673.0268,
+  "bar_start_et": "2026-12-28T07:25:00-05:00",
+  "stem": "2026-12-28_pre1228-0731ET",
+  "interval_minutes": 5
+ }
+}

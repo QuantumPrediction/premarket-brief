@@ -1,0 +1,632 @@
+{
+ "run_id": "2026-12-30_run1230-0736ET",
+ "brief_date": "2026-12-30",
+ "asof": "2026-12-29",
+ "run_et": "2026-12-30 07:36",
+ "run_hk": "2026-12-30 20:36",
+ "regime": "B",
+ "regime_name": "偏多",
+ "side": "多頭閘門開",
+ "verdict": "模型市況框架（B 級）：規則示範敞口上限為多頭 2 單位／空頭 0 單位，僅供研究參考。",
+ "cycle": "確認升勢",
+ "short_timing": "不適用",
+ "score": 58.2,
+ "score_prev": 65.5,
+ "score_5": 54.5,
+ "score_txt": "58",
+ "score_prev_txt": "65",
+ "score_5_txt": "54",
+ "regime_raw": "B",
+ "regime_held": false,
+ "gates": {
+  "long": true,
+  "pilot": false,
+  "short": false,
+  "oversold": false
+ },
+ "event_day": false,
+ "n_long": 2,
+ "n_short": 0,
+ "universe": 918,
+ "long_candidates": 55,
+ "pct50": 46.0,
+ "vix": 15.6,
+ "bo_follow": 58.0,
+ "anchor": "QQQ",
+ "anchor_close": 674.72,
+ "picks_live": true,
+ "long_ok": true,
+ "short_ok": false,
+ "play": [
+  "做多：多頭閘門開。規則只容許領先板塊的 A 級形態。",
+  "日曆：01-01 元旦休市。",
+  "突破成功率 58%，未達 60%：即使閘門打開，突破形態只按試單規模。",
+  "有 5 隻「墮落龍頭」（過去一年升幅仍大，但已跌離高位 25% 以上、失守 50 日線）：舊強勢不構成入選理由。",
+  "開市：大致平開：條件是首 30 分鐘企在開市區間上半和上日收市之上。"
+ ],
+ "picks": [
+  {
+   "ticker": "GKOS",
+   "name": "",
+   "side": "做多",
+   "tier": "A 級",
+   "setup": "VCP",
+   "sector": "醫療",
+   "close": 275.97,
+   "trigger": 275.32,
+   "stop": 258.7,
+   "dist": 0.2,
+   "risk": 6.0,
+   "earn": "02-16",
+   "missing": "",
+   "why": "VCP 3T 10→7→5%，量縮比 0.54，底部 18 日；RS 99，醫療板塊排第 7，U/D 量比 1.35",
+   "fund": "",
+   "live": true,
+   "rs": 99.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "板塊"
+   ],
+   "earn_td": 34
+  },
+  {
+   "ticker": "R",
+   "name": "",
+   "side": "做多",
+   "tier": "A 級",
+   "setup": "VCP＋回調",
+   "sector": "工業",
+   "close": 278.16,
+   "trigger": 281.49,
+   "stop": 259.89,
+   "dist": -1.2,
+   "risk": 7.7,
+   "earn": "02-10",
+   "missing": "",
+   "why": "VCP 2T 12→7%，量縮比 0.78，底部 17 日；回調到 50 日線，近 3 日成交低於平均；RS 85，工業板塊排第 5，U/D 量比 1.38",
+   "fund": "",
+   "live": true,
+   "rs": 85.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "板塊"
+   ],
+   "earn_td": 30
+  },
+  {
+   "ticker": "REGN",
+   "name": "",
+   "side": "做多",
+   "tier": "A 級",
+   "setup": "收窄",
+   "sector": "醫療",
+   "close": 1048.05,
+   "trigger": 1056.11,
+   "stop": 992.48,
+   "dist": -0.8,
+   "risk": 6.0,
+   "earn": "01-29",
+   "missing": "",
+   "why": "10 日波幅收到 5.5%（半年內第 2 百分位），量縮比 0.79；RS 97，醫療板塊排第 7，U/D 量比 1.80",
+   "fund": "",
+   "live": true,
+   "rs": 97.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "板塊"
+   ],
+   "earn_td": 22
+  },
+  {
+   "ticker": "EXPO",
+   "name": "",
+   "side": "做多",
+   "tier": "A 級",
+   "setup": "收窄",
+   "sector": "工業",
+   "close": 93.69,
+   "trigger": 95.37,
+   "stop": 90.55,
+   "dist": -1.8,
+   "risk": 5.1,
+   "earn": "02-04",
+   "missing": "",
+   "why": "10 日波幅收到 4.5%（半年內第 3 百分位），量縮比 0.83；RS 96，工業板塊排第 5，U/D 量比 2.73",
+   "fund": "",
+   "live": true,
+   "rs": 96.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "板塊"
+   ],
+   "earn_td": 26
+  },
+  {
+   "ticker": "OMC",
+   "name": "",
+   "side": "做多",
+   "tier": "A 級",
+   "setup": "回調",
+   "sector": "通訊",
+   "close": 91.1,
+   "trigger": 91.73,
+   "stop": 89.33,
+   "dist": -0.7,
+   "risk": 2.6,
+   "earn": "02-17",
+   "missing": "",
+   "why": "回調到 21EMA，近 3 日成交低於平均；RS 85，通訊板塊排第 1，U/D 量比 1.36",
+   "fund": "",
+   "live": true,
+   "rs": 85.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "成交"
+   ],
+   "earn_td": 35
+  }
+ ],
+ "bgrade": [
+  {
+   "ticker": "LH",
+   "name": "",
+   "side": "做多",
+   "tier": "B 級",
+   "setup": "收窄",
+   "sector": "醫療",
+   "close": 384.04,
+   "trigger": 386.96,
+   "stop": 368.15,
+   "dist": -0.8,
+   "risk": 4.9,
+   "earn": "02-23",
+   "missing": "同板塊已有 2 隻（醫療）",
+   "why": "10 日波幅收到 4.3%（半年內第 9 百分位），量縮比 0.81；RS 96，醫療板塊排第 7，U/D 量比 1.56",
+   "fund": "",
+   "live": false,
+   "rs": 96.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "板塊"
+   ],
+   "earn_td": 39
+  },
+  {
+   "ticker": "DGX",
+   "name": "",
+   "side": "做多",
+   "tier": "B 級",
+   "setup": "收窄",
+   "sector": "醫療",
+   "close": 273.31,
+   "trigger": 274.33,
+   "stop": 259.16,
+   "dist": -0.4,
+   "risk": 5.5,
+   "earn": "02-09",
+   "missing": "同板塊已有 2 隻（醫療）",
+   "why": "10 日波幅收到 5.0%（半年內第 15 百分位），量縮比 0.77；RS 94，醫療板塊排第 7，U/D 量比 1.47",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "板塊"
+   ],
+   "earn_td": 29
+  },
+  {
+   "ticker": "EW",
+   "name": "",
+   "side": "做多",
+   "tier": "B 級",
+   "setup": "收窄＋回調",
+   "sector": "醫療",
+   "close": 105.3,
+   "trigger": 107.52,
+   "stop": 103.48,
+   "dist": -2.1,
+   "risk": 3.8,
+   "earn": "02-09",
+   "missing": "同板塊已有 2 隻（醫療）",
+   "why": "10 日波幅收到 3.2%（半年內第 1 百分位），量縮比 0.82；回調到 21EMA，近 3 日成交低於平均；RS 86，醫療板塊排第 7，U/D 量比 1.25",
+   "fund": "",
+   "live": false,
+   "rs": 86.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "板塊"
+   ],
+   "earn_td": 29
+  },
+  {
+   "ticker": "BDX",
+   "name": "",
+   "side": "做多",
+   "tier": "B 級",
+   "setup": "回調",
+   "sector": "醫療",
+   "close": 214.39,
+   "trigger": 214.67,
+   "stop": 209.52,
+   "dist": -0.1,
+   "risk": 2.4,
+   "earn": "02-09",
+   "missing": "同板塊已有 2 隻（醫療）",
+   "why": "回調到 21EMA，近 3 日成交低於平均；RS 90，醫療板塊排第 7，U/D 量比 1.39",
+   "fund": "",
+   "live": false,
+   "rs": 90.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "板塊"
+   ],
+   "earn_td": 29
+  },
+  {
+   "ticker": "TYL",
+   "name": "",
+   "side": "做多",
+   "tier": "B 級",
+   "setup": "回調",
+   "sector": "科技",
+   "close": 415.19,
+   "trigger": 415.78,
+   "stop": 404.71,
+   "dist": -0.1,
+   "risk": 2.7,
+   "earn": "02-10",
+   "missing": "A名額已滿（5 隻），排序在後",
+   "why": "回調到 21EMA，近 3 日成交低於平均；RS 82，科技板塊排第 2，U/D 量比 1.35",
+   "fund": "",
+   "live": false,
+   "rs": 82.0,
+   "npass": 7,
+   "nck": 8,
+   "fails": [
+    "成交"
+   ],
+   "earn_td": 30
+  },
+  {
+   "ticker": "BTSG",
+   "name": "",
+   "side": "做多",
+   "tier": "B 級",
+   "setup": "VCP＋回調",
+   "sector": "醫療",
+   "close": 69.14,
+   "trigger": 69.88,
+   "stop": 64.43,
+   "dist": -1.1,
+   "risk": 7.8,
+   "earn": "02-26",
+   "missing": "同板塊已有 2 隻（醫療）",
+   "why": "VCP 13T 6→21→11→9→8→8→10→12→9→9→16→9→7%，量縮比 0.72，底部 108 日；回調到 21EMA，近 3 日成交低於平均；RS 94，醫療板塊排第 7，U/D 量比 0.83",
+   "fund": "",
+   "live": false,
+   "rs": 94.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板塊",
+    "資金"
+   ],
+   "earn_td": 42
+  },
+  {
+   "ticker": "WAT",
+   "name": "",
+   "side": "做多",
+   "tier": "B 級",
+   "setup": "VCP",
+   "sector": "醫療",
+   "close": 485.47,
+   "trigger": 470.85,
+   "stop": 452.36,
+   "dist": 3.1,
+   "risk": 3.9,
+   "earn": "02-10",
+   "missing": "同板塊已有 2 隻（醫療）",
+   "why": "VCP 2T 8→3%，量縮比 0.65，底部 16 日；RS 91，醫療板塊排第 7，U/D 量比 1.01",
+   "fund": "",
+   "live": false,
+   "rs": 91.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板塊",
+    "資金"
+   ],
+   "earn_td": 30
+  },
+  {
+   "ticker": "BAX",
+   "name": "",
+   "side": "做多",
+   "tier": "B 級",
+   "setup": "VCP＋回調",
+   "sector": "醫療",
+   "close": 25.89,
+   "trigger": 26.22,
+   "stop": 25.09,
+   "dist": -1.2,
+   "risk": 4.3,
+   "earn": "02-11",
+   "missing": "同板塊已有 2 隻（醫療）",
+   "why": "VCP 16T 13→6→8→6→14→5→4→9→14→9→4→6→6→9→7→4%，量縮比 0.77，底部 105 日；回調到 21EMA，近 3 日成交低於平均；RS 80，醫療板塊排第 7，U/D 量比 1.03",
+   "fund": "",
+   "live": false,
+   "rs": 80.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板塊",
+    "資金"
+   ],
+   "earn_td": 31
+  },
+  {
+   "ticker": "PAYC",
+   "name": "",
+   "side": "做多",
+   "tier": "B 級",
+   "setup": "收窄＋回調",
+   "sector": "工業",
+   "close": 250.88,
+   "trigger": 251.41,
+   "stop": 232.74,
+   "dist": -0.2,
+   "risk": 7.4,
+   "earn": "02-10",
+   "missing": "同板塊已有 2 隻（工業）",
+   "why": "10 日波幅收到 6.9%（半年內第 2 百分位），量縮比 0.79；回調到 21EMA，近 3 日成交低於平均；RS 95，工業板塊排第 5，U/D 量比 0.86",
+   "fund": "",
+   "live": false,
+   "rs": 95.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板塊",
+    "資金"
+   ],
+   "earn_td": 30
+  },
+  {
+   "ticker": "ITT",
+   "name": "",
+   "side": "做多",
+   "tier": "B 級",
+   "setup": "收窄",
+   "sector": "工業",
+   "close": 229.17,
+   "trigger": 233.08,
+   "stop": 216.14,
+   "dist": -1.7,
+   "risk": 7.3,
+   "earn": "02-04",
+   "missing": "同板塊已有 2 隻（工業）",
+   "why": "10 日波幅收到 6.8%（半年內第 14 百分位），量縮比 0.81；RS 86，工業板塊排第 5，U/D 量比 1.12",
+   "fund": "",
+   "live": false,
+   "rs": 86.0,
+   "npass": 6,
+   "nck": 8,
+   "fails": [
+    "板塊",
+    "資金"
+   ],
+   "earn_td": 26
+  }
+ ],
+ "timeline": [
+  {
+   "et": "07:30",
+   "hk": "20:30",
+   "next": false,
+   "what": "系統開市前更新（盤前價格重算）",
+   "kind": "系統",
+   "code": "me"
+  },
+  {
+   "et": "09:30",
+   "hk": "22:30",
+   "next": false,
+   "what": "美股開市",
+   "kind": "市場",
+   "code": "mkt"
+  },
+  {
+   "et": "10:00",
+   "hk": "23:00",
+   "next": false,
+   "what": "開市首 30 分鐘完結（開市情景判定）",
+   "kind": "市場",
+   "code": "mkt"
+  },
+  {
+   "et": "16:00",
+   "hk": "05:00",
+   "next": true,
+   "what": "美股收市",
+   "kind": "市場",
+   "code": "mkt"
+  }
+ ],
+ "sectors": [
+  {
+   "code": "XLC",
+   "name": "通訊",
+   "r21": 8.3,
+   "r63": 4.4,
+   "ex21": 6.9,
+   "pct50": 83.0
+  },
+  {
+   "code": "XLK",
+   "name": "科技",
+   "r21": 4.0,
+   "r63": -14.4,
+   "ex21": 2.6,
+   "pct50": 43.0
+  },
+  {
+   "code": "XLE",
+   "name": "能源",
+   "r21": 3.0,
+   "r63": 3.2,
+   "ex21": 1.6,
+   "pct50": 34.0
+  },
+  {
+   "code": "XLRE",
+   "name": "房地產",
+   "r21": 2.6,
+   "r63": 9.6,
+   "ex21": 1.2,
+   "pct50": 78.0
+  },
+  {
+   "code": "XLI",
+   "name": "工業",
+   "r21": 2.5,
+   "r63": 0.3,
+   "ex21": 1.1,
+   "pct50": 61.0
+  },
+  {
+   "code": "XLU",
+   "name": "公用",
+   "r21": 0.5,
+   "r63": 10.7,
+   "ex21": -0.9,
+   "pct50": 52.0
+  },
+  {
+   "code": "XLV",
+   "name": "醫療",
+   "r21": -1.0,
+   "r63": 6.9,
+   "ex21": -2.4,
+   "pct50": 58.0
+  },
+  {
+   "code": "XLY",
+   "name": "非必需消費",
+   "r21": -1.1,
+   "r63": 8.7,
+   "ex21": -2.5,
+   "pct50": 38.0
+  },
+  {
+   "code": "XLF",
+   "name": "金融",
+   "r21": -1.7,
+   "r63": 4.0,
+   "ex21": -3.1,
+   "pct50": 21.0
+  },
+  {
+   "code": "XLP",
+   "name": "必需消費",
+   "r21": -2.7,
+   "r63": 10.1,
+   "ex21": -4.2,
+   "pct50": 36.0
+  },
+  {
+   "code": "XLB",
+   "name": "原材料",
+   "r21": -3.4,
+   "r63": 2.6,
+   "ex21": -4.8,
+   "pct50": 29.0
+  }
+ ],
+ "open_utc": "2026-12-30T14:30:00Z",
+ "open_hk": "22:30",
+ "trig": [
+  {
+   "dir": "up",
+   "what": "收市重上 200 日線 689.36",
+   "dist": 1.7,
+   "mean": "長線分界；重上之前，反彈先當阻力看"
+  },
+  {
+   "dir": "down",
+   "what": "收市跌穿 50 日線 671.15",
+   "dist": -1.0,
+   "mean": "多頭閘門關閉"
+  },
+  {
+   "dir": "down",
+   "what": "收市跌穿 21EMA 664.20",
+   "dist": -2.1,
+   "mean": "短線轉弱，新倉減注"
+  }
+ ],
+ "short_watch_only": true,
+ "avoid": [],
+ "evidence_src": "Edge Lab 回測（2005–2016 年，約 3,600 隻美股，每邊扣 0.25% 成本）",
+ "ledger": {
+  "top": {
+   "n": 68,
+   "pending": 6,
+   "triggered": 37,
+   "open": 22,
+   "trigger_rate": 0.5967741935483871,
+   "hit2r_rate": 0.2,
+   "avg_r": -0.7849333333333333,
+   "closed": 15
+  },
+  "top_gate_open": {
+   "n": 41,
+   "pending": 6,
+   "triggered": 25,
+   "open": 15,
+   "trigger_rate": 0.7142857142857143,
+   "hit2r_rate": 0.2,
+   "avg_r": -0.5434,
+   "closed": 10
+  },
+  "top_gate_closed": {
+   "n": 27,
+   "pending": 0,
+   "triggered": 12,
+   "open": 7,
+   "trigger_rate": 0.4444444444444444,
+   "hit2r_rate": 0.2,
+   "avg_r": -1.268,
+   "closed": 5
+  },
+  "other": {
+   "n": 661,
+   "pending": 32,
+   "triggered": 223,
+   "open": 95,
+   "trigger_rate": 0.35453100158982515,
+   "hit2r_rate": 0.1484375,
+   "avg_r": -1.00446875,
+   "closed": 128
+  },
+  "min_sample": 10
+ },
+ "last_session": {
+  "date": "2026-12-29",
+  "triggered": [],
+  "target": [
+   "PANW"
+  ],
+  "invalidated": [],
+  "expired": []
+ }
+}

@@ -1,0 +1,118 @@
+盤前簡報 2026-12-30（數據截至 2026-12-29 收市，執行 12-30 07:36 ET）
+Regime B 偏多｜多頭閘門開｜分數 58（昨 65，5 日前 54）｜確認升勢
+【結論】模型市況框架（B 級）：規則示範敞口上限為多頭 2 單位／空頭 0 單位，僅供研究參考。
+【一、模型市況框架】Regime B 偏多｜多頭閘門開｜規則示範新倉上限：多頭 2 單位（Regime B 每日最多 2 單位）｜示範每單位風險 多頭 $562｜未平倉風險 0.00%／上限 4%｜多倉市值 0%／上限 75%
+【二、符合規則的技術形態】股票池 918 隻 → 做多候選 55 隻 → A 級 5、B 級 10、觀察 38、剔除 2（名額已滿 13、清單太弱 8、距離太遠 6、未有形態 6、失效位太遠 5、疑似收購鎖價 2）
+  做多 A 級：GKOS（VCP，清單 7/8，不通過：板塊）｜R（VCP＋回調，清單 7/8，不通過：板塊）｜REGN（收窄，清單 7/8，不通過：板塊）｜EXPO（收窄，清單 7/8，不通過：板塊）｜OMC（回調，清單 7/8，不通過：成交）
+  做多 B 級：LH（收窄；尚欠：同板塊已有 2 隻（醫療））｜DGX（收窄；尚欠：同板塊已有 2 隻（醫療））｜EW（收窄＋回調；尚欠：同板塊已有 2 隻（醫療））｜BDX（回調；尚欠：同板塊已有 2 隻（醫療））｜TYL（回調；尚欠：A名額已滿（5 隻），排序在後）｜BTSG（VCP＋回調；尚欠：同板塊已有 2 隻（醫療））｜WAT（VCP；尚欠：同板塊已有 2 隻（醫療））｜BAX（VCP＋回調；尚欠：同板塊已有 2 隻（醫療））｜PAYC（收窄＋回調；尚欠：同板塊已有 2 隻（工業））｜ITT（收窄；尚欠：同板塊已有 2 隻（工業））
+  分散：A 級和持倉合共 5 隻，分佈在 3 個板塊：醫療 2 隻（GKOS、REGN）；工業 2 隻（R、EXPO）；通訊 1 隻（OMC）。
+  分散：名單和持倉之間沒有相關係數高於 0.75 的組合。
+  與上一份名單（12-28）比較：新入選 GKOS、R、EXPO、OMC；留在名單 REGN；跌出 LH（現在是B：同板塊已有 2 隻（醫療））、VRSN（現在是觀察：A名額已滿（5 隻），排序在後；B 級名額已滿）、ITT（現在是B：同板塊已有 2 隻（工業））、PFGC（現在是觀察：A名額已滿（5 隻），排序在後；B 級名額已滿）
+  跟進：PFGC（12-28 列出，做多 A 級，觸發位 114.71，失效位 108.85）未觸發，現價距觸發價 -2.2%
+  跟進：LH（12-28 列出，做多 A 級，觸發位 386.96，失效位 368.15）未觸發，現價距觸發價 -0.8%
+  跟進：ITT（12-28 列出，做多 A 級，觸發位 233.08，失效位 216.14）未觸發，現價距觸發價 -1.7%
+  跟進：VRSN（12-24 列出，做多 A 級，觸發位 343.13，失效位 318.40）12-28 觸發，持有第 2 日，+0.2R
+  跟進：REGN（12-24 列出，做多 A 級，觸發位 1057.28，失效位 992.48）未觸發，現價距觸發價 -0.9%
+  跟進：MSCI（12-24 列出，做多 A 級，觸發位 654.70，失效位 616.44）12-28 觸發，持有第 2 日，+0.0R
+  跟進：LSCC（12-24 列出，做多 A 級，觸發位 190.98，失效位 177.68）未觸發，12-28 先穿形態失效位，計劃作廢
+  跟進：EXPD（12-24 列出，做多 A 級，觸發位 203.93，失效位 197.05）12-28 觸發，持有第 2 日，+0.1R
+  跟進：FOXA（12-21 列出，做多 A 級，觸發位 72.31，失效位 67.49）12-22 觸發，持有第 5 日，+0.4R
+  跟進：CART（12-21 列出，做多 A 級，觸發位 57.08，失效位 55.31）未觸發，現價距觸發價 -1.5%
+  跟進：PANW（12-18 列出，做多 A 級，觸發位 481.72，失效位 467.06）12-21 觸發，持有第 6 日，+1.8R
+  跟進：MMM（12-18 列出，做多 A 級，觸發位 188.01，失效位 174.85）12-28 觸發，持有第 2 日，+0.2R
+  成績（17 個名單日）：做多首選（A 級或預備） 55 個，已觸發 37 個，其中失效 12 個，平均 -0.12R
+  成績（17 個名單日）：做多 B 級 129 個，已觸發 87 個，其中失效 51 個，平均 -0.35R
+  成績（17 個名單日）：做多全部候選（對照） 584 個，已觸發 319 個，其中失效 181 個，平均 -0.30R
+  成績（17 個名單日）：做空首選 20 個，已觸發 9 個，其中失效 3 個，平均 -0.25R
+  成績（17 個名單日）：做空全部候選（對照） 296 個，已觸發 76 個，其中失效 20 個，平均 -0.15R
+【三、每隻怎樣做】
+  GKOS｜已升穿，觸發位 275.32｜規則追價上限 288.80｜失效位 258.70（6.3%，形態低位）｜32 股（倉位 8.8%）｜2R 310.51｜3R 327.78｜財報 02-16
+  R｜觸發位 281.49｜規則追價上限 295.27｜失效位 259.89（7.7%，形態低位）｜26 股（倉位 7.3%）｜2R 324.69｜3R 346.28｜財報 02-10
+  REGN｜觸發位 1056.11｜規則追價上限 1107.80｜失效位 992.48（6.0%，10 日低位）｜8 股（倉位 8.4%）｜2R 1183.35｜3R 1246.97｜財報 01-29
+  EXPO｜觸發位 95.37｜規則追價上限 100.03｜失效位 90.55（5.0%，10 日低位）｜116 股（倉位 11.1%）｜2R 104.99｜3R 109.80｜財報 02-04
+  OMC｜觸發位 91.73｜規則追價上限 96.22｜失效位 89.33（2.6%，3 日低位）｜234 股（倉位 21.5%）｜2R 96.53｜3R 98.93｜財報 02-17
+【近 10 日回顧】新到舊；同一日跑了幾次只列最後一次
+  12-30（三）｜分數 58｜Regime B｜閘門 多頭開｜A 級：GKOS、R、REGN、EXPO、OMC｜新入選 GKOS、R、EXPO、OMC｜跌出 VRSN、LH、ITT、PFGC（今次）
+  12-29（二）｜分數 66｜Regime B｜閘門 多頭開｜A 級：VRSN、REGN、LH、ITT、PFGC｜新入選 LH、ITT、PFGC｜跌出 LSCC、EXPD、MSCI
+  12-28（一）｜分數 64｜Regime B｜閘門 多頭開｜A 級：LSCC、VRSN、EXPD、REGN、MSCI｜新入選 LSCC、VRSN、EXPD、REGN、MSCI｜跌出 FOXA、CART、MMM
+  12-24（四）｜分數 60｜Regime C｜沒有執行紀錄（分數按今日數據回算）
+  12-23（三）｜分數 52｜Regime C｜沒有執行紀錄（分數按今日數據回算）
+  12-22（二）｜分數 54｜Regime C｜閘門 試單開｜A 級：FOXA、CART、MMM｜新入選 FOXA、CART｜跌出 CSCO、PANW
+  12-21（一）｜分數 46｜Regime D｜閘門 試單、空頭開｜A 級：CSCO、PANW、MMM｜新入選 CSCO、PANW、MMM｜跌出 CART、AHR、CBOE、PCTY、EXPD
+  12-18（五）｜分數 37｜Regime E｜閘門 試單、空頭開｜A 級：CART、AHR、CBOE、PCTY、EXPD｜新入選 CART、AHR、CBOE、PCTY、EXPD｜跌出 HAE、A、SN、VLTO、SIGI
+  12-17（四）｜分數 23｜Regime E｜閘門 試單、空頭開｜A 級：HAE、A、SN、VLTO、SIGI
+  12-16（三）｜分數 19｜Regime E｜沒有執行紀錄（分數按今日數據回算）
+【模擬參數摘要（僅供參考，非交易指令）】簡報日 2026-12-30；規則示範上限：多頭 2 單位；系統開市前更新（盤前價格重算）會按盤前價重新判斷每組參數
+  上限內｜GKOS｜開市後判定：首 30 分鐘企在 pivot 275.05 之上，限價買入，價格不高於 288.80，數量 18；成交後設賣出止損單，止損價 258.70
+  上限內｜R｜買入｜止損限價單｜觸發價 281.50｜價格 282.92｜數量 24｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 259.89，子單期限 撤單前有效
+  後備　｜REGN｜買入｜止損限價單｜觸發價 1,056.11｜價格 1,060.43｜數量 7｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 992.48，子單期限 撤單前有效
+  後備　｜EXPO｜買入｜止損限價單｜觸發價 95.37｜價格 95.79｜數量 106｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 90.55，子單期限 撤單前有效
+  後備　｜OMC｜買入｜止損限價單｜觸發價 91.74｜價格 92.18｜數量 197｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 89.33，子單期限 撤單前有效
+【今晚時間表】香港時間（美東）；美股開市是香港時間 22:30
+  20:30（07:30）系統開市前更新（盤前價格重算）
+  22:30（09:30）美股開市
+  23:00（10:00）開市首 30 分鐘完結（開市情景判定）
+  05:00（翌日）（16:00）美股收市
+閘門：多頭 開，試單 關，空頭 關，超賣 否；空頭時機：不適用
+支柱：趨勢 42（5 日 +0），寬度 64（5 日 +18），風險偏好 50（5 日 -12），波動率 88（5 日 +0），利率與信貸 67（5 日 +17）
+QQQ 674.72；21EMA 664.20；50 日線 671.15；200 日線 689.36；上日高低 679.33/673.30；20 日低 626.34；52 週高 762.86（-11.6%）；ATR 14.22；派發日 2
+調整低位 606.23（11-20，距之前高位 -20.5%）；FTD 出現於 12-18，仍然有效。
+開市參考：參考價 678.10（QQQ 盤前價（12-30 07:35 ET）），缺口 +0.50%，相當於 +0.24 ATR。
+寬度：>50 日線 46%，>200 日線 51%，>20 日線 56%（5 日前 40%）；新高 12 / 新低 1；突破成功率 58%（19 個）
+波動與利率：VIX 15.6；VXN 21.7；VIX/VIX3M 0.84；10 年期 5.06%；短端利率（13 週國庫券）三個月 +26bp，市場正在消化加息。
+自收市以來：Nasdaq 100 期貨 +0.51%；S&P 500 期貨 +0.13%；Russell 2000 期貨 +0.16%；VIX +0.52%；10 年期孳息 —；美元指數 +0.12%；原油 -2.44%；黃金 -0.39%；Bitcoin +1.48%
+板塊 1 個月：XLC +8.3%，XLK +4.0%，XLE +3.0%，XLRE +2.6%，XLI +2.5%，XLU +0.5%，XLV -1.0%，XLY -1.1%，XLF -1.7%，XLP -2.7%，XLB -3.4%
+最強行業組別：Movies & Entertainment；Research & Consulting Services；Aerospace & Defense；Oil & Gas Storage & Transportation；Health Care REITs｜最弱：Homebuilding；Regional Banks；Agricultural Products & Services；Life & Health Insurance；Consumer Finance
+龍頭：NVDA(S4,RS4)，MU(S4,RS49)，SPCX(S—,RS62)，AMD(S3,RS58)，AAPL(S3,RS68)，TSLA(S2,RS37)，MSFT(S3,RS41)，AMZN(S2,RS87)，META(S2,RS76)，SNDK(S4,RS31)，GOOGL(S4,RS25)，AVGO(S1,RS86)，INTC(S4,RS32)，MRVL(S4,RS47)，ORCL(S4,RS18)，LLY(S3,RS80)，PLTR(S2,RS93)，LITE(S4,RS34)，BE(S1,RS54)，NBIS(S4,RS17)
+做多觀察｜VCP: GKOS, SIRI, BTSG, WAT, R, MEDP, BAX, META｜High Tight Flag: LSCC, APP｜收窄: REGN, LH, EXPO, PAYC, PCTY, BILL, DGX, LIVN｜新高突破: PANW, HAE, FTNT, CSCO, GEN, VRSN, TRGP, PTC｜抗跌強勢: CVLT, OKTA, GEN, CDW, VRSN, NUE, DRI, PLTR｜回調: SN, CACI, PAYC, BTSG, LIVN, DOCU, ABNB, ROIV｜向上缺口: 無
+做空與迴避｜回抽阻力: FIS, STWD, WAL, HBAN, WLK, NKE, APTV, FICO｜新跌破: CDE｜墮落龍頭: MU, DELL, DINO, PBF, AMD｜向下缺口: 無
+昨日回顧：指數：Nasdaq 100 -0.6%，S&P 500 -0.3%，道指 -0.1%，Russell 2000 -0.2%，S&P 500 等權 -0.2%，半導體 -1.7%。 板塊：最強 能源 +1.3%、原材料 +0.2%、醫療 +0.2%；最弱 通訊 -0.8%、房地產 -0.7%、科技 -0.6%。 寬度：上升 309 隻，下跌 601 隻；52 週新高 12，新低 1；Stage 2 股票佔 29%（5 日前 24%，20 日前 32%）。 龍頭：升幅最大 PLTR +0.8%、LLY +0.3%、SPCX +0.0%；跌幅最大 MU -4.5%、NBIS -2.9%、BE -2.6%。
+財報反應：無
+12-30 財報：無
+重點數據：這兩日沒有列出重點數據。
+日曆因素：01-01 元旦休市。
+財報風險（3 日內）：無
+標題：Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view / Stock Futures Rise Ahead of Fed Meeting Minutes / The Bill Still Facing Air Products' Dividend / Own Eli Lilly? Its Supply Quiet Is Good News / Home Depot Stock Needs Sales, Not A Housing Rebound / SK Hynix Stock Gains After $7 Billion ASML Equipment Deal / P&G's Rising Costs Are A Bigger Risk Than Demand / Wall Street Sees 81% Upside for Micron Despite 17% Slide
+今日劇本：做多：多頭閘門開。規則只容許領先板塊的 A 級形態。 / 日曆：01-01 元旦休市。 / 突破成功率 58%，未達 60%：即使閘門打開，突破形態只按試單規模。 / 有 5 隻「墮落龍頭」（過去一年升幅仍大，但已跌離高位 25% 以上、失守 50 日線）：舊強勢不構成入選理由。 / 開市：大致平開：條件是首 30 分鐘企在開市區間上半和上日收市之上。
+
+===== 消息面（文字版）2026-12-30 =====
+【昨日市場回顧】
+  指數：Nasdaq 100 -0.6%，S&P 500 -0.3%，道指 -0.1%，Russell 2000 -0.2%，S&P 500 等權 -0.2%，半導體 -1.7%。
+  板塊：最強 能源 +1.3%、原材料 +0.2%、醫療 +0.2%；最弱 通訊 -0.8%、房地產 -0.7%、科技 -0.6%。
+  寬度：上升 309 隻，下跌 601 隻；52 週新高 12，新低 1；Stage 2 股票佔 29%（5 日前 24%，20 日前 32%）。
+  龍頭：升幅最大 PLTR +0.8%、LLY +0.3%、SPCX +0.0%；跌幅最大 MU -4.5%、NBIS -2.9%、BE -2.6%。
+【日曆因素】
+  01-01 元旦休市。
+【財報反應】
+  財報日曆在這幾日沒有列出股票池內的公司。
+【12-30 及下一個交易日的財報】
+  財報日曆在這幾日沒有列出股票池內的公司。
+【重點經濟數據（美東時間）】
+  這兩日沒有列出重點數據。
+【名單與持倉的財報風險（3 個交易日內）】
+  沒有。
+【市場要聞（美東時間）】
+  12-30 07:35 [SPX] Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view
+  12-30 07:34 [SPX] Stock Futures Rise Ahead of Fed Meeting Minutes（MT Newswires）
+  12-30 07:15 [SPX] The Bill Still Facing Air Products' Dividend（Trefis）
+  12-30 07:15 [SPX] Own Eli Lilly? Its Supply Quiet Is Good News（Trefis）
+  12-30 07:10 [SPX] Home Depot Stock Needs Sales, Not A Housing Rebound（Trefis）
+  12-30 07:09 [MU] SK Hynix Stock Gains After $7 Billion ASML Equipment Deal（GuruFocus.com）
+  12-30 07:05 [SPX] P&G's Rising Costs Are A Bigger Risk Than Demand（Trefis）
+  12-30 06:57 [MU] Wall Street Sees 81% Upside for Micron Despite 17% Slide（GuruFocus.com）
+  12-30 06:37 [MU] This Week In AI Chips - Sangrix Invests Millions to Enhance AI Infrastructure Strategy（Simply Wall St.）
+  12-30 06:25 [NBIS] NBIS' Prepayments Cross 100% of CapEx: What it Means for Investors?（Zacks）
+  12-30 06:15 [IXIC] Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up（MT Newswires）
+  12-30 05:21 [NBIS] Stanley Druckenmiller and Dozens of Other Big Funds Bought Internet Stocks. Nebius Is Down 61% Since. Time to Buy?（TIKR）
+  12-30 05:20 [IXIC] World stocks, dollar steady ahead of Fed minutes（Reuters）
+  12-30 04:26 [IXIC] Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.（Motley Fool）
+  12-30 04:22 [IXIC] Berkshire Hathaway Stock Is on Pace for Its 11th Straight Winning Year. Can It Win Again in 2027?（Motley Fool）
+  12-30 04:15 [IXIC] The Nasdaq Is in Correction Territory. Here's My Top Nasdaq Stock to Buy on the Dip.（Motley Fool）
+  12-30 03:26 [MU] NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment（Stocktwits）
+  12-30 02:37 [MU] MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms — Analyst Downplays Memory Price Crash Fears（Stocktwits）
+  12-29 23:40 [QQQ] QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years（Stocktwits）
+  12-29 17:53 [QQQ] S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus（Stocktwits）
+  12-29 17:51 [NBIS] Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?（TIKR）
+  12-29 16:39 [BE] Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027（GuruFocus.com）
+  12-29 16:37 [BE] Mizuho Sends a Wake-Up Call to Nvidia Stock Investors（GuruFocus.com）
+  12-29 14:20 [BTSG] BrightSpring Health Services (BTSG) Stock Looks Overvalued Despite Strong Earnings Expectations（Simply Wall St.）

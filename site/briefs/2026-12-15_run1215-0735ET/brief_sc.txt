@@ -1,0 +1,136 @@
+盘前简报 2026-12-15（数据截至 2026-12-14 收盘，执行 12-15 07:35 ET）
+Regime E 空头｜空头闸门开，中间位置｜分数 24（昨 30，5 日前 35）｜调整中，反弹尝试第 15 日
+【结论】模型市况框架（E 级）：规则示范敞口上限为零，所有形态只列作观察，仅供研究参考。
+【一、模型市况框架】Regime E 空头｜空头闸门开，中间位置｜规则示范新仓上限：多头 0 单位（多头与试仓闸门都未开）、空头 0 单位（做空形态只列作观察（回测每笔平均蚀钱））｜示范每单位风险 多头 $188、空头 $375｜未平仓风险 0.00%／上限 1%｜多仓市值 0%／上限 10%
+【二、符合规则的技术形态】股票池 918 只 → 做多候选 76 只 → 预备 5、B 级 10、观察 59、剔除 2（未有形态 27、距离太远 24、财报在即或未确认 6、疑似收购锁价 2、清单太弱 2）
+  做多预备：WMG（VCP＋回调＋抗跌强势，清单 8/8）｜CART（收窄＋回调，清单 8/8）｜V（收窄＋抗跌强势，清单 7/8，不通过：板块）｜HAE（VCP＋抗跌强势，清单 6/8，不通过：板块、资金）｜LH（回调＋抗跌强势，清单 6/8，不通过：板块、成交）
+  做多 B 级：EW（回调＋抗跌强势；尚欠：同板块已有 2 只（医疗））｜VRSN（回调＋抗跌强势；尚欠：预备名额已满（5 只），排序在后）｜MCK（回调；尚欠：同板块已有 2 只（医疗））｜DIS（抗跌强势；尚欠：只在抗跌强势名单，未有收缩或突破形态）｜USFD（抗跌强势；尚欠：只在抗跌强势名单，未有收缩或突破形态）｜PFGC（抗跌强势；尚欠：只在抗跌强势名单，未有收缩或突破形态）｜MA（收窄＋回调＋抗跌强势；尚欠：距触发价还有 3.7%）｜CBOE（回调；尚欠：距触发价还有 4.1%）｜EXLS（回调；尚欠：距触发价还有 3.1%）｜EXPO（抗跌强势；尚欠：只在抗跌强势名单，未有收缩或突破形态）
+  做空观察：GLPI（清单 6/7，不通过：板块）｜F（清单 6/7，不通过：板块）｜B 级：NLY（尚欠：现价高于触发价 3.9%，未到位）｜LVS（尚欠：现价高于触发价 3.5%，未到位）｜ORA（尚欠：现价高于触发价 7.6%，未到位；3 日高位距触发价 9.7%，超过 8%）
+  分散：预备和持仓合共 5 只，分布在 4 个板块：医疗 2 只（HAE、LH）；通讯 1 只（WMG）；必需消费 1 只（CART）；金融 1 只（V）。
+  分散：名单和持仓之间没有相关系数高于 0.75 的组合。
+  与上一份名单（12-11）比较：新入选 V、LH；留在名单 WMG、CART、HAE；跌出 MA（现在是B：距触发价还有 3.7%）、EHC（已不在任何做多名单）
+  跟进：WMG（12-11 列出，做多预备，触发位 33.38，失效位 31.61）12-14 触发，持有第 1 日，+0.0R
+  跟进：KTOS（12-11 列出，做空预备，触发位 31.50，失效位 33.54）未触发，12-14 先穿形态失效位，计划作废
+  跟进：HAE（12-11 列出，做多预备，触发位 129.49，失效位 121.76）未触发，现价距触发价 -1.9%
+  跟进：GLPI（12-11 列出，做空预备，触发位 36.11，失效位 37.76）未触发，12-14 先穿形态失效位，计划作废
+  跟进：EHC（12-11 列出，做多预备，触发位 136.19，失效位 130.89）未触发，12-14 先穿形态失效位，计划作废
+  跟进：CART（12-11 列出，做多预备，触发位 57.75，失效位 55.33）未触发，现价距触发价 -2.3%
+  跟进：AA（12-11 列出，做空预备，触发位 34.87，失效位 36.98）12-14 触发，持有第 1 日，+0.1R
+  跟进：NFLX（12-10 列出，做空 A 级，触发位 58.73，失效位 61.57）未触发，12-11 先穿形态失效位，计划作废
+  跟进：MCK（12-10 列出，做多预备，触发位 1096.17，失效位 1059.01）未触发，12-14 先穿形态失效位，计划作废
+  跟进：MA（12-10 列出，做多预备，触发位 682.84，失效位 653.87）未触发，现价距触发价 -3.8%
+  跟进：EW（12-10 列出，做多预备，触发位 108.37，失效位 104.36）未触发，现价距触发价 -2.6%
+  跟进：BKNG（12-10 列出，做空 A 级，触发位 148.70，失效位 157.50）未触发，12-11 先穿形态失效位，计划作废
+  成绩（10 个名单日）：做多首选（A 级或预备） 31 个，已触发 20 个，其中失效 8 个，平均 -0.57R
+  成绩（10 个名单日）：做多 B 级 82 个，已触发 55 个，其中失效 34 个，平均 -0.65R
+  成绩（10 个名单日）：做多全部候选（对照） 418 个，已触发 218 个，其中失效 133 个，平均 -0.62R
+  成绩（10 个名单日）：做空首选 18 个，已触发 8 个，其中失效 0 个，平均 +0.51R
+  成绩（10 个名单日）：做空全部候选（对照） 193 个，已触发 59 个，其中失效 7 个，平均 +0.36R
+【三、每只怎样做】
+  WMG｜触发位 33.38｜规则追价上限 35.02｜失效位 31.61（5.3%，形态低位）｜105 股（仓位 3.5%）｜2R 36.93｜3R 38.70｜财报 02-04
+  CART｜触发位 57.75｜规则追价上限 60.57｜失效位 55.33（4.2%，10 日低位）｜77 股（仓位 4.4%）｜2R 62.58｜3R 64.99｜财报 02-04
+  V｜触发位 441.93｜规则追价上限 463.56｜失效位 421.25（4.7%，10 日低位）｜9 股（仓位 4.0%）｜2R 483.29｜3R 503.97｜财报 01-26
+  HAE｜触发位 129.49｜规则追价上限 135.83｜失效位 121.76（6.0%，形态低位）｜24 股（仓位 3.1%）｜2R 144.95｜3R 152.68｜财报 02-04
+  LH｜触发位 385.04｜规则追价上限 403.89｜失效位 372.65（3.2%，3 日低位）｜15 股（仓位 5.8%）｜2R 409.84｜3R 422.24｜财报 02-23
+  做空 GLPI｜跌穿 36.42｜规则追空下限 35.33｜失效位 37.96（4.2%）｜244 股｜2R 33.35｜3R 31.82｜财报 02-18
+  做空 F｜跌穿 11.30｜规则追空下限 10.96｜失效位 11.98（6.0%）｜550 股｜2R 9.94｜3R 9.26｜财报 02-10
+【近 10 日回顾】新到旧；同一日跑了几次只列最后一次
+  12-15（二）｜分数 24｜Regime E｜闸门 空头开｜预备：WMG、CART、V、HAE、LH｜新入选 V、LH｜跌出 EHC、MA（今次）
+  12-14（一）｜分数 30｜Regime E｜闸门 空头开｜预备：WMG、CART、EHC、HAE、MA｜新入选 WMG、CART、EHC、HAE｜跌出 ADP、EW、MCK｜当日跑了 2 次
+  12-11（五）｜分数 25｜Regime E｜闸门 空头开｜预备：MA、ADP、EW、MCK｜新入选 MA、ADP、EW、MCK｜跌出 WMG、CART、PFGC、EXPO、MANH
+  12-10（四）｜分数 38｜Regime D｜闸门 空头开｜预备：WMG、CART、PFGC、EXPO、MANH｜新入选 PFGC、MANH｜跌出 ROP、SIGI
+  12-09（三）｜分数 34｜Regime D｜闸门 空头开｜预备：EXPO、WMG、CART、ROP、SIGI｜新入选 EXPO、CART｜跌出 ALLE、EHC
+  12-08（二）｜分数 35｜Regime D｜闸门 空头开｜预备：ALLE、WMG、ROP、EHC、SIGI｜新入选 WMG、ROP、SIGI｜跌出 EXPO、FDS、DOCU
+  12-07（一）｜分数 40｜Regime D｜闸门 空头开｜预备：ALLE、EXPO、EHC、FDS、DOCU｜新入选 EXPO、EHC、FDS、DOCU｜跌出 USFD、PCTY、EXEL、HLT
+  12-04（五）｜分数 48｜Regime C｜闸门 试仓开｜A 级：USFD、ALLE、PCTY、EXEL、HLT｜新入选 EXEL、HLT｜跌出 RYAN、SIGI
+  12-03（四）｜分数 49｜Regime C｜闸门 试仓开｜A 级：USFD、RYAN、SIGI、ALLE、PCTY
+  12-02（三）｜分数 47｜Regime C｜没有执行纪录（分数按今日数据回算）
+【模拟参数摘要（仅供参考，非交易指令）】简报日 2026-12-15；规则示范上限：多头 0 单位；系统开盘前更新（盘前价格重算）会按盘前价重新判断每组参数
+  多头闸门未开：以下多头参数只作试算，规则上不适用
+  后备　｜WMG｜买入｜止损限价单｜触发价 33.39｜价格 33.56｜数量 95｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 31.61，子单期限 撤单前有效
+  后备　｜CART｜买入｜止损限价单｜触发价 57.75｜价格 57.90｜数量 72｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 55.33，子单期限 撤单前有效
+  后备　｜V｜买入｜止损限价单｜触发价 441.94｜价格 443.50｜数量 8｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 421.25，子单期限 撤单前有效
+  后备　｜HAE｜买入｜止损限价单｜触发价 129.49｜价格 130.13｜数量 22｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 121.75，子单期限 撤单前有效
+  后备　｜LH｜买入｜止损限价单｜触发价 385.05｜价格 386.50｜数量 13｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 372.64，子单期限 撤单前有效
+  后备　｜GLPI｜卖出（做空）｜止损限价单｜触发价 36.42｜价格 36.26｜数量 220｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 37.96，子单期限 撤单前有效｜做空要融资账户，并确认有券可借
+  后备　｜F｜卖出（做空）｜止损限价单｜触发价 11.29｜价格 11.21｜数量 486｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 11.98，子单期限 撤单前有效｜做空要融资账户，并确认有券可借
+【今晚时间表】香港时间（美东）；美股开盘是香港时间 22:30
+  20:30（07:30）系统开盘前更新（盘前价格重算）
+  21:30（08:30）★★ NY Fed Manufacturing*
+  21:30（08:30）★★ PPI exFood/Energy YY
+  21:30（08:30）★★ PPI exFood/Energy MM
+  21:30（08:30）★★ PPI Final Demand MM
+  21:30（08:30）★★ PPI ex Food/Energy/Tr YY
+  21:30（08:30）★★ PPI ex Food/Energy/Tr MM
+  21:30（08:30）★★ PPI Final Demand YY
+  22:30（09:30）美股开盘
+  23:00（10:00）开盘首 30 分钟完结（开盘情景判定）
+  05:00（翌日）（16:00）美股收盘
+  05:05（翌日）（16:05）NDSN 公布业绩（收盘后；大型股）
+闸门：多头 关，试仓 关，空头 开，超卖 否；空头时机：中间位置：规则要求反弹到阻力才有新空头形态
+支柱：趋势 17（5 日 -4），宽度 9（5 日 -55），风险偏好 38（5 日 +0），波动率 38（5 日 +12），利率与信贷 33（5 日 +17）
+QQQ 631.80；21EMA 654.57；50 日线 686.34；200 日线 686.23；前一日高低 650.16/631.74；20 日低 606.23；52 周高 762.86（-17.2%）；ATR 16.04；派发日 6
+调整低位 606.23（11-20，距之前高位 -20.5%）；数据日是反弹第 15 日，未有 FTD。
+开盘参考：参考价 638.38（QQQ 盘前价（12-15 07:35 ET）），缺口 +1.04%，相当于 +0.41 ATR。
+宽度：>50 日线 35%，>200 日线 43%，>20 日线 25%（5 日前 49%）；新高 5 / 新低 42；突破成功率 33%（72 个）
+波动与利率：VIX 24.6；VXN 31.7；VIX/VIX3M 0.98；10 年期 4.86%；短端利率（13 周国库券）三个月 +30bp，市场正在消化加息。
+自收盘以来：Nasdaq 100 期货 +0.81%；S&P 500 期货 +0.69%；Russell 2000 期货 +0.57%；VIX -3.72%；10 年期收益率 —；美元指数 +0.15%；原油 -0.49%；黄金 +1.12%；Bitcoin -1.56%
+板块 1 个月：XLC +1.2%，XLRE -1.8%，XLP -2.2%，XLU -3.8%，XLY -4.2%，XLI -4.3%，XLV -5.0%，XLB -6.2%，XLF -7.8%，XLE -9.4%，XLK -11.8%
+最强行业组别：Data Processing & Outsourced Services；Movies & Entertainment；Research & Consulting Services；Restaurants；Health Care REITs｜最弱：Semiconductor Materials & Equipment；Agricultural Products & Services；Diversified Banks；Regional Banks；Oil & Gas Refining & Marketing
+龙头：NVDA(S4,RS2)，MU(S3,RS41)，AMD(S3,RS34)，AAPL(S3,RS70)，SPCX(S—,RS59)，TSLA(S3,RS34)，MSFT(S3,RS31)，META(S2,RS68)，SNDK(S4,RS14)，AMZN(S3,RS64)，GOOGL(S4,RS9)，AVGO(S1,RS48)，INTC(S4,RS20)，MRVL(S4,RS30)，ORCL(S4,RS2)，PLTR(S3,RS77)，LLY(S2,RS92)，LITE(S4,RS22)，NBIS(S4,RS3)，CRWV(S4,RS1)
+做多观察｜VCP: HAE, WMG｜High Tight Flag: APP｜收窄: PTC, V, CART, MA, ZBH, TYL, PAG｜新高突破: 无｜抗跌强势: GKOS, BIIB, ANF, FCN, REGN, EXPO, LIVN, HAE, DIS, AHR, MSI, LH｜回调: MRNA, LH, CBOE, DOCU, CVLT, PCTY, EXLS, EW｜向上缺口: 无
+做空与回避｜回抽阻力: LVS, ORA, NLY, GLPI, SMTC, F｜新跌破: NVDA, SLM, BA, LEA, KBH, HLNE, CMC, BAC｜堕落龙头: DELL, HPE, MU, PBF, AMD, DINO, ILMN, NTAP, MPC, VLO｜向下缺口: 无
+昨日回顾：指数：Nasdaq 100 -1.4%，S&P 500 -1.1%，道指 -1.0%，Russell 2000 -0.9%，S&P 500 等权 -0.8%，半导体 -2.8%。 板块：最强 公用 +0.8%、非必需消费 +0.1%、房地产 -0.1%；最弱 通讯 -1.9%、科技 -1.8%、原材料 -1.5%。 宽度：上升 261 只，下跌 653 只；52 周新高 5，新低 42；Stage 2 股票占 22%（5 日前 34%，20 日前 35%）。 龙头：升幅最大 TSLA +3.8%、SPCX +1.5%、ORCL +1.5%；跌幅最大 INTC -5.1%、META -4.1%、NVDA -3.1%。
+财报反应：ORCL +4.1%（胜预期，升）
+12-15 财报：NDSN（收盘后）
+重点数据：★★08:30 NY Fed Manufacturing*；★★08:30 PPI exFood/Energy YY；★★08:30 PPI exFood/Energy MM；★★08:30 PPI Final Demand MM；★★08:30 PPI ex Food/Energy/Tr YY；★★08:30 PPI ex Food/Energy/Tr MM；★★08:30 PPI Final Demand YY
+日历因素：无
+财报风险（3 日内）：无
+标题：Microsoft Walked Away From an Oracle GPU Cluster. Oracle Resold It for 12% More Within Hours / Tesla Says ‘Software Is Ready To Go’ After Securing Much-Awaited EU Backing For Assisted Driving Rollout / Oracle Results Bolster Confidence in Ability to Meet Contracted Demand as Funding Concerns Ease, Truist Says / Premarket movers: Oracle rises; Kodak, Cloudflare and Dave & Buster’s jump / 8 Stocks' Growth Is About To Boom For The Next Five Years / Tesla Hikes Model Y L Price While Rivals Cut Theirs. Is Its Pricing Power Back? / What Did You Miss Before Target Stock's Run? / Billionaire Philippe Laffont Made Taiwan Semiconductor His #1 Holding and I’m Following
+今日剧本：做多：多头与试仓闸门均关闭，做多形态只列作观察；“抗跌强势”名单通常是下一轮的领先股。 / 做空：中间位置：规则要求反弹到阻力才有新空头形态。做空形态只列作观察：Edge Lab 回测（2005–2016 年，约 3,600 只美股，每边扣 0.25% 成本），做空形态每笔平均 −0.17R 至 −0.54R，空头闸门开时也没有改善。 / 反弹尝试：下一个交易日是第 16 日，FTD 窗口已开，留意升幅 ≥ 1.25% 且成交放大的日子。 / 突破成功率只有 33%：突破正在失败，规则暂停突破形态。 / 近 25 日有 6 个派发日，机构仍在卖。 / 有 10 只“堕落龙头”（过去一年升幅仍大，但已跌离高位 25% 以上、失守 50 日线）：旧强势不构成入选理由。 / 开盘：小幅高开：规则不追开盘第一口价；条件是首 30 分钟站在开盘区间上半，而且没有跌回前一日收盘之下。
+
+===== 消息面（文字版）2026-12-15 =====
+【昨日市场回顾】
+  指数：Nasdaq 100 -1.4%，S&P 500 -1.1%，道指 -1.0%，Russell 2000 -0.9%，S&P 500 等权 -0.8%，半导体 -2.8%。
+  板块：最强 公用 +0.8%、非必需消费 +0.1%、房地产 -0.1%；最弱 通讯 -1.9%、科技 -1.8%、原材料 -1.5%。
+  宽度：上升 261 只，下跌 653 只；52 周新高 5，新低 42；Stage 2 股票占 22%（5 日前 34%，20 日前 35%）。
+  龙头：升幅最大 TSLA +3.8%、SPCX +1.5%、ORCL +1.5%；跌幅最大 INTC -5.1%、META -4.1%、NVDA -3.1%。
+【财报反应】
+  ORCL  12-14 收盘后｜盈利惊喜 +8.0%｜股价 +4.1%（盘后／盘前）｜胜预期，升
+【12-15 及下一个交易日的财报】
+  NDSN  12-15 收盘后｜Nordson Corporation
+【重点经济数据（美东时间）】
+  ★★  12-15 08:30　NY Fed Manufacturing*｜前值 7.8
+  ★★  12-15 08:30　PPI exFood/Energy YY｜前值 5.0
+  ★★  12-15 08:30　PPI exFood/Energy MM｜前值 0.3
+  ★★  12-15 08:30　PPI Final Demand MM｜前值 0.3
+  ★★  12-15 08:30　PPI ex Food/Energy/Tr YY｜前值 4.9
+  ★★  12-15 08:30　PPI ex Food/Energy/Tr MM｜前值 0.5
+  ★★  12-15 08:30　PPI Final Demand YY｜前值 6.5
+【名单与持仓的财报风险（3 个交易日内）】
+  没有。
+【市场要闻（美东时间）】
+  12-15 07:32 [META] Microsoft Walked Away From an Oracle GPU Cluster. Oracle Resold It for 12% More Within Hours（24/7 Wall St.）
+  12-15 07:30 [TSLA] Tesla Says ‘Software Is Ready To Go’ After Securing Much-Awaited EU Backing For Assisted Driving Rollout（Stocktwits）
+  12-15 07:29 [ORCL] Oracle Results Bolster Confidence in Ability to Meet Contracted Demand as Funding Concerns Ease, Truist Says（MT Newswires）
+  12-15 07:27 [META] Premarket movers: Oracle rises; Kodak, Cloudflare and Dave & Buster’s jump（Investing.com）
+  12-15 07:24 [SPX] 8 Stocks' Growth Is About To Boom For The Next Five Years（Investor's Business Daily）
+  12-15 07:21 [TSLA] Tesla Hikes Model Y L Price While Rivals Cut Theirs. Is Its Pricing Power Back?（TIKR）
+  12-15 07:15 [SPX] What Did You Miss Before Target Stock's Run?（Trefis）
+  12-15 07:15 [INTC] Billionaire Philippe Laffont Made Taiwan Semiconductor His #1 Holding and I’m Following（24/7 Wall St.）
+  12-15 07:15 [TSLA] Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet（24/7 Wall St.）
+  12-15 07:15 [TSLA] Tesla's assisted driving system wins EU-wide approval（Reuters）
+  12-15 07:13 [QQQ] The Nasdaq-100 Is About to Flash a Death Cross（24/7 Wall St.）
+  12-15 07:12 [IXIC] Wall Street Futures Rise Pre-Bell Tuesday as Investors Await Key Inflation Data（MT Newswires）
+  12-15 07:09 [SPX] What Would Falling Sales Actually Cost Trade Desk Stock?（Trefis）
+  12-15 07:07 [META] Stock Futures Rise After the S&P 500 Slides Back Into a Correction（24/7 Wall St.）
+  12-15 07:06 [META] Meta Hit With €275M French Antitrust Fine Over Ad Verification Rules — Watchdog Finds Discriminatory Treatment Of Adloox（Stocktwits）
+  12-15 06:52 [SPX] JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout
+  12-15 06:50 [META] OpenAI Sells ChatGPT Ads Through Chinese Agencies Ahead of Its IPO. What It Means for Microsoft.（24/7 Wall St.）
+  12-15 06:37 [TSLA] Latest News In Energy Transition - Southeast Asia's Solar Surge Offers Opportunities for Europe（Simply Wall St.）
+  12-15 06:35 [INTC] Broadcom and Micron Lead Wall Street's AI Chip Picks as 2027 Risks Build（GuruFocus.com）
+  12-15 06:13 [QQQ] You Own an S&P 500 Fund and a Nasdaq Fund. You Didn’t Diversify. You Doubled Down.（24/7 Wall St.）
+  12-15 06:02 [TSLA] Tesla Gains EU Member State Backing for Wider Rollout of Assisted Driving Technology（InvestorsHub）
+  12-15 05:58 [ORCL] Oracle's AI boom comes with a $24.4 billion cash flow nightmare
+  12-15 05:48 [IXIC] Stock Futures Rise Ahead Of PPI Data — NVDA, ORCL, AZN, ZEC In Focus（Stocktwits）
+  12-15 05:20 [INTC] Apple vs. Intel: As AI Stocks Face Growing Scrutiny, Which Tech Giant Offers Better Value for 2027?（Motley Fool）

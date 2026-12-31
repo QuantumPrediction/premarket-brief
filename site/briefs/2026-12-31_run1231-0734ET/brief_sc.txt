@@ -1,0 +1,118 @@
+盘前简报 2026-12-31（数据截至 2026-12-30 收盘，执行 12-31 07:34 ET）
+Regime C 震荡｜只有试仓闸门开｜分数 53（昨 58，5 日前 52）｜调整后已出现 FTD（12-18），试仓阶段
+【结论】模型市况框架（C 级）：规则示范敞口上限为多头 1 单位／空头 0 单位，仅供研究参考。
+【一、模型市况框架】Regime C 震荡｜只有试仓闸门开｜规则示范新仓上限：多头 1 单位（Regime C 每日最多 1 单位）｜示范每单位风险 多头 $188｜未平仓风险 0.00%／上限 2%｜多仓市值 0%／上限 30%
+【二、符合规则的技术形态】股票池 918 只 → 做多候选 65 只 → A 级 5、B 级 10、观察 48、剔除 2（名额已满 15、距离太远 9、未有形态 9、失效位太远 5、清单太弱 5、财报在即或未确认 4、疑似收购锁价 2、未在 Stage 2 1）
+  做多 A 级：MSI（VCP，清单 8/8）｜WMG（收窄，清单 8/8）｜GKOS（VCP，清单 7/8，不通过：板块）｜REGN（收窄，清单 7/8，不通过：板块）｜EXPO（收窄，清单 7/8，不通过：板块）
+  做多 B 级：LH（收窄；尚欠：同板块已有 2 只（医疗））｜DGX（收窄；尚欠：同板块已有 2 只（医疗））｜PFGC（收窄＋回调；尚欠：A名额已满（5 只），排序在后）｜DBX（收窄＋回调；尚欠：A名额已满（5 只），排序在后）｜QLYS（新高突破＋抗跌强势；尚欠：A名额已满（5 只），排序在后）｜OKTA（新高突破；尚欠：A名额已满（5 只），排序在后）｜LNG（回调；尚欠：A名额已满（5 只），排序在后）｜MRSH（回调；尚欠：A名额已满（5 只），排序在后）｜EAT（VCP；尚欠：A名额已满（5 只），排序在后）｜BTSG（VCP＋回调；尚欠：同板块已有 2 只（医疗））
+  分散：A 级和持仓合共 5 只，分布在 4 个板块：医疗 2 只（GKOS、REGN）；科技 1 只（MSI）；通讯 1 只（WMG）；工业 1 只（EXPO）。
+  分散：名单和持仓之间没有相关系数高于 0.75 的组合。
+  与上一份名单（12-29）比较：新入选 MSI、WMG；留在名单 GKOS、REGN、EXPO；跌出 R（已不在任何做多名单）、OMC（已不在任何做多名单）
+  跟进：R（12-29 列出，做多 A 级，触发位 281.49，失效位 259.89）未触发，现价距触发价 -2.3%
+  跟进：OMC（12-29 列出，做多 A 级，触发位 91.73，失效位 89.33）未触发，现价距触发价 -0.2%
+  跟进：GKOS（12-29 列出，做多 A 级，触发位 275.32，失效位 258.70）12-30 触发，持有第 1 日，-0.1R
+  跟进：EXPO（12-29 列出，做多 A 级，触发位 95.37，失效位 90.56）未触发，现价距触发价 -3.0%
+  跟进：PFGC（12-28 列出，做多 A 级，触发位 114.71，失效位 108.85）未触发，现价距触发价 -2.9%
+  跟进：LH（12-28 列出，做多 A 级，触发位 386.96，失效位 368.15）未触发，现价距触发价 -1.3%
+  跟进：ITT（12-28 列出，做多 A 级，触发位 233.08，失效位 216.14）未触发，现价距触发价 -3.1%
+  跟进：VRSN（12-24 列出，做多 A 级，触发位 343.13，失效位 318.40）12-28 触发，持有第 3 日，+0.3R
+  跟进：REGN（12-24 列出，做多 A 级，触发位 1057.28，失效位 992.48）未触发，现价距触发价 -1.8%
+  跟进：MSCI（12-24 列出，做多 A 级，触发位 654.70，失效位 616.44）12-28 触发，持有第 3 日，-0.1R
+  跟进：LSCC（12-24 列出，做多 A 级，触发位 190.98，失效位 177.68）未触发，12-28 先穿形态失效位，计划作废
+  跟进：EXPD（12-24 列出，做多 A 级，触发位 203.93，失效位 197.05）12-28 触发，持有第 3 日，+0.0R
+  成绩（18 个名单日）：做多首选（A 级或预备） 59 个，已触发 38 个，其中失效 12 个，平均 -0.14R
+  成绩（18 个名单日）：做多 B 级 135 个，已触发 91 个，其中失效 52 个，平均 -0.32R
+  成绩（18 个名单日）：做多全部候选（对照） 617 个，已触发 339 个，其中失效 183 个，平均 -0.28R
+  成绩（18 个名单日）：做空首选 20 个，已触发 9 个，其中失效 3 个，平均 +0.01R
+  成绩（18 个名单日）：做空全部候选（对照） 296 个，已触发 77 个，其中失效 20 个，平均 +0.08R
+【三、每只怎样做】
+  MSI｜已升穿，触发位 558.84｜规则追价上限 586.19｜失效位 530.35（7.5%，形态低位）｜4 股（仓位 2.3%）｜2R 660.24｜3R 703.54｜财报 02-09
+  WMG｜触发位 34.66｜规则追价上限 36.36｜失效位 32.18（7.2%，10 日低位）｜75 股（仓位 2.6%）｜2R 39.62｜3R 42.10｜财报 02-04
+  GKOS｜触发位 275.32｜规则追价上限 288.80｜失效位 258.70（6.0%，形态低位）｜11 股（仓位 3.0%）｜2R 308.57｜3R 325.19｜财报 02-16
+  REGN｜触发位 1056.11｜规则追价上限 1107.80｜失效位 992.48（6.0%，10 日低位）｜2 股（仓位 2.1%）｜2R 1183.35｜3R 1246.97｜财报 01-29
+  EXPO｜触发位 95.37｜规则追价上限 100.03｜失效位 90.55（5.0%，10 日低位）｜38 股（仓位 3.6%）｜2R 104.99｜3R 109.80｜财报 02-04
+【近 10 日回顾】新到旧；同一日跑了几次只列最后一次
+  12-31（四）｜分数 53｜Regime C｜闸门 试仓开｜A 级：MSI、WMG、GKOS、REGN、EXPO｜新入选 MSI、WMG｜跌出 R、OMC（今次）
+  12-30（三）｜分数 58｜Regime B｜闸门 多头开｜A 级：GKOS、R、REGN、EXPO、OMC｜新入选 GKOS、R、EXPO、OMC｜跌出 VRSN、LH、ITT、PFGC
+  12-29（二）｜分数 66｜Regime B｜闸门 多头开｜A 级：VRSN、REGN、LH、ITT、PFGC｜新入选 LH、ITT、PFGC｜跌出 LSCC、EXPD、MSCI
+  12-28（一）｜分数 64｜Regime B｜闸门 多头开｜A 级：LSCC、VRSN、EXPD、REGN、MSCI｜新入选 LSCC、VRSN、EXPD、REGN、MSCI｜跌出 FOXA、CART、MMM
+  12-24（四）｜分数 60｜Regime C｜没有执行纪录（分数按今日数据回算）
+  12-23（三）｜分数 52｜Regime C｜没有执行纪录（分数按今日数据回算）
+  12-22（二）｜分数 54｜Regime C｜闸门 试仓开｜A 级：FOXA、CART、MMM｜新入选 FOXA、CART｜跌出 CSCO、PANW
+  12-21（一）｜分数 46｜Regime D｜闸门 试仓、空头开｜A 级：CSCO、PANW、MMM｜新入选 CSCO、PANW、MMM｜跌出 CART、AHR、CBOE、PCTY、EXPD
+  12-18（五）｜分数 37｜Regime E｜闸门 试仓、空头开｜A 级：CART、AHR、CBOE、PCTY、EXPD｜新入选 CART、AHR、CBOE、PCTY、EXPD｜跌出 HAE、A、SN、VLTO、SIGI
+  12-17（四）｜分数 23｜Regime E｜闸门 试仓、空头开｜A 级：HAE、A、SN、VLTO、SIGI
+【模拟参数摘要（仅供参考，非交易指令）】简报日 2026-12-31；规则示范上限：多头 1 单位；系统开盘前更新（盘前价格重算）会按盘前价重新判断每组参数
+  上限内｜MSI｜开盘后判定：首 30 分钟站在 pivot 558.28 之上，限价买入，价格不高于 586.19，数量 3；成交后设卖出止损单，止损价 530.35
+  后备　｜WMG｜买入｜止损限价单｜触发价 34.66｜价格 34.80｜数量 70｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 32.17，子单期限 撤单前有效
+  后备　｜GKOS｜买入｜止损限价单｜触发价 275.33｜价格 277.14｜数量 9｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 258.70，子单期限 撤单前有效
+  后备　｜REGN｜买入｜止损限价单｜触发价 1,056.11｜价格 1,060.34｜数量 1｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 992.48，子单期限 撤单前有效
+  后备　｜EXPO｜买入｜止损限价单｜触发价 95.37｜价格 95.79｜数量 34｜期限 当日有效｜只在常规时段触发（不选盘前盘后）｜附加订单：止损单，止损价 90.55，子单期限 撤单前有效
+【今晚时间表】香港时间（美东）；美股开盘是香港时间 22:30
+  20:30（07:30）系统开盘前更新（盘前价格重算）
+  22:30（09:30）美股开盘
+  23:00（10:00）开盘首 30 分钟完结（开盘情景判定）
+  05:00（翌日）（16:00）美股收盘
+闸门：多头 关，试仓 开，空头 关，超卖 否；空头时机：不适用
+支柱：趋势 33（5 日 +0），宽度 45（5 日 +0），风险偏好 62（5 日 +0），波动率 75（5 日 +0），利率与信贷 83（5 日 +17）
+QQQ 669.63；21EMA 664.69；50 日线 670.18；200 日线 689.71；前一日高低 677.92/665.42；20 日低 626.34；52 周高 762.86（-12.2%）；ATR 14.11；派发日 3
+调整低位 606.23（11-20，距之前高位 -20.5%）；FTD 出现于 12-18，仍然有效。
+开盘参考：参考价 666.59（QQQ 盘前价（12-31 07:30 ET）），缺口 -0.45%，相当于 -0.22 ATR。
+宽度：>50 日线 39%，>200 日线 48%，>20 日线 42%（5 日前 40%）；新高 18 / 新低 17；突破成功率 63%（19 个）
+波动与利率：VIX 16.8；VXN 23.0；VIX/VIX3M 0.88；10 年期 5.06%；短端利率（13 周国库券）三个月 +27bp，市场正在消化加息。
+自收盘以来：VIX +6.99%；10 年期收益率 —；美元指数 +0.06%；Bitcoin +5.48%
+板块 1 个月：XLC +5.1%，XLRE +2.4%，XLK +2.3%，XLE +1.4%，XLI +0.9%，XLU -0.5%，XLV -1.0%，XLY -1.9%，XLF -2.2%，XLP -2.4%，XLB -4.4%
+最强行业组别：Movies & Entertainment；Diversified Support Services；Research & Consulting Services；Oil & Gas Storage & Transportation；Health Care Distributors｜最弱：Homebuilding；Regional Banks；Semiconductor Materials & Equipment；Life & Health Insurance；Diversified Banks
+龙头：NVDA(S4,RS4)，MU(S4,RS42)，SPCX(S—,RS63)，AAPL(S3,RS67)，AMD(S3,RS59)，TSLA(S2,RS36)，MSFT(S3,RS43)，META(S2,RS70)，AMZN(S2,RS84)，SNDK(S4,RS23)，GOOGL(S4,RS16)，AVGO(S1,RS86)，INTC(S4,RS26)，MRVL(S4,RS46)，ORCL(S4,RS18)，LLY(S3,RS80)，PLTR(S2,RS94)，LITE(S4,RS34)，PANW(S2,RS99)，BE(S1,RS52)
+做多观察｜VCP: GKOS, MSI, SIRI, EAT, BTSG, WAT, PSX, ITT｜High Tight Flag: APP, LSCC｜收窄: REGN, PAYC, EXPO, LH, DGX, BILL, PTC, CHYM｜新高突破: QLYS, OKTA｜抗跌强势: QLYS, GEN, CDW, CVLT, VRSN, EXLS, TRGP, PLTR, DRI, CR｜回调: SN, PAYC, DOCU, SAIC, CHYM, DLTR, BTSG, BDX｜向上缺口: 无
+做空与回避｜回抽阻力: NOW, ADM, PEGA, MUR, BG, ROST, LULU, LSTR｜新跌破: RH, LEN, BBWI, NVR, HL, FFIN, FND, IPGP｜堕落龙头: MU, DELL, PBF, DINO, AMD｜向下缺口: 无
+昨日回顾：指数：Nasdaq 100 -0.8%，S&P 500 -0.9%，道指 -1.0%，Russell 2000 -1.5%，S&P 500 等权 -0.9%，半导体 -1.6%。 板块：最强 医疗 -0.6%、非必需消费 -0.6%、科技 -0.6%；最弱 原材料 -1.7%、公用 -1.4%、通讯 -1.3%。 宽度：上升 125 只，下跌 792 只；52 周新高 18，新低 17；Stage 2 股票占 26%（5 日前 24%，20 日前 33%）。 龙头：升幅最大 PANW +3.0%、PLTR +2.1%、BE +0.9%；跌幅最大 NVDA -2.5%、META -2.3%、SPCX -2.3%。
+财报反应：无
+12-31 财报：无
+重点数据：这两日没有列出重点数据。
+日历因素：01-01 元旦休市。
+财报风险（3 日内）：无
+标题：Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session / Why Has Target Stock Gone Up So Much? / Is AMD Worth 12 Times Hewlett Packard Enterprise? / Which Magnificent Seven Stock Should You Own In 2027? / 3 Funds With Software Exposure After Wyoming's Cyberattack Emergency / Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here / Detroit's Dinosaurs Are Learning New Tricks -- About Time! / Should You Trim Or Add To Your Applied Digital Position?
+今日剧本：做多：只有试仓闸门开，规则示范仓位为标准风险的 25%。 / 日历：01-01 元旦休市。 / Regime 由 B 降至 C：规则先减最弱的持仓。 / 有 5 只“堕落龙头”（过去一年升幅仍大，但已跌离高位 25% 以上、失守 50 日线）：旧强势不构成入选理由。 / 开盘：大致平开：条件是首 30 分钟站在开盘区间上半和前一日收盘之上。
+
+===== 消息面（文字版）2026-12-31 =====
+【昨日市场回顾】
+  指数：Nasdaq 100 -0.8%，S&P 500 -0.9%，道指 -1.0%，Russell 2000 -1.5%，S&P 500 等权 -0.9%，半导体 -1.6%。
+  板块：最强 医疗 -0.6%、非必需消费 -0.6%、科技 -0.6%；最弱 原材料 -1.7%、公用 -1.4%、通讯 -1.3%。
+  宽度：上升 125 只，下跌 792 只；52 周新高 18，新低 17；Stage 2 股票占 26%（5 日前 24%，20 日前 33%）。
+  龙头：升幅最大 PANW +3.0%、PLTR +2.1%、BE +0.9%；跌幅最大 NVDA -2.5%、META -2.3%、SPCX -2.3%。
+【日历因素】
+  01-01 元旦休市。
+【财报反应】
+  财报日历在这几日没有列出股票池内的公司。
+【12-31 及下一个交易日的财报】
+  财报日历在这几日没有列出股票池内的公司。
+【重点经济数据（美东时间）】
+  这两日没有列出重点数据。
+【名单与持仓的财报风险（3 个交易日内）】
+  没有。
+【市场要闻（美东时间）】
+  12-31 07:30 [SPX] Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session（Investing.com）
+  12-31 07:20 [SPX] Why Has Target Stock Gone Up So Much?（Trefis）
+  12-31 07:15 [META] Is AMD Worth 12 Times Hewlett Packard Enterprise?（Trefis）
+  12-31 07:10 [NVDA] Which Magnificent Seven Stock Should You Own In 2027?（Trefis）
+  12-31 07:09 [PANW] 3 Funds With Software Exposure After Wyoming's Cyberattack Emergency（Simply Wall St.）
+  12-31 07:07 [NVDA] Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here（24/7 Wall St.）
+  12-31 07:05 [NVDA] Detroit's Dinosaurs Are Learning New Tricks -- About Time!（Motley Fool）
+  12-31 07:00 [SPX] Should You Trim Or Add To Your Applied Digital Position?（Trefis）
+  12-31 07:00 [MSI] Should I Buy Axon Stock Now?（Trefis）
+  12-31 06:55 [SPX] How Much More Could You Lose In Coinbase Stock?（Trefis）
+  12-31 06:55 [SPX] You Didn't Miss Clear Signs Before AppLovin's Run（Trefis）
+  12-31 06:15 [IXIC] Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat（MT Newswires）
+  12-31 06:11 [META] Big Tech’s Capex Consensus Climbed $800 Billion This Year to “About $1.9 Trillion,” per Goldman. So Who Collects the Most?（TIKR）
+  12-31 06:07 [IXIC] 4 Value Stocks to Buy as Santa Claus Rally Fades & Rate Hike Fears Rise（Zacks）
+  12-31 06:07 [QQQ] Evercore Sees S&P 500 Surging 18% to 8,800 in 2027 -- Nvidia Could Lead the Rally（GuruFocus.com）
+  12-31 06:04 [META] Google, Meta and TikTok Lose Major Legal Fight in California（GuruFocus.com）
+  12-31 06:00 [SPX] 6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more
+  12-31 06:00 [NVDA] Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day
+  12-31 05:43 [PANW] ‘The Oxygen Though Is Getting Thin,’ Michael Burry Wrote After Shorting Palo Alto Networks. The Stock Just Closed at a Record, Up 32% Since He Said He’d Short It（24/7 Wall St.）
+  12-31 05:07 [PANW] Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm（Investing.com）
+  12-31 04:22 [IXIC] Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer.（Motley Fool）
+  12-31 03:02 [PANW] Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades（Stocktwits）
+  12-31 02:20 [IXIC] Stock Market News for Dec 31, 2026（Zacks）
+  12-31 00:10 [IXIC] EigenQ Holdings (EIGQ) Joins The Nasdaq Composite, Is The Valuation Gap Too Wide?（Simply Wall St.）

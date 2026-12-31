@@ -1,0 +1,118 @@
+盤前簡報 2026-12-29（數據截至 2026-12-28 收市，執行 12-29 07:32 ET）
+Regime B 偏多｜多頭閘門開｜分數 65（昨 64，5 日前 46）｜確認升勢
+【結論】模型市況框架（B 級）：規則示範敞口上限為多頭 2 單位／空頭 0 單位，僅供研究參考。
+【一、模型市況框架】Regime B 偏多｜多頭閘門開｜規則示範新倉上限：多頭 2 單位（Regime B 每日最多 2 單位）｜示範每單位風險 多頭 $562｜未平倉風險 0.00%／上限 4%｜多倉市值 0%／上限 75%
+【二、符合規則的技術形態】股票池 918 隻 → 做多候選 41 隻 → A 級 5、B 級 10、觀察 24、剔除 2（距離太遠 6、名額已滿 6、失效位太遠 4、清單太弱 4、未有形態 4、疑似收購鎖價 2）
+  做多 A 級：VRSN（收窄，清單 8/8）｜REGN（收窄，清單 7/8，不通過：板塊）｜LH（收窄，清單 7/8，不通過：板塊）｜ITT（收窄，清單 7/8，不通過：資金）｜PFGC（收窄，清單 7/8，不通過：板塊）
+  做多 B 級：DGX（收窄；尚欠：同板塊已有 2 隻（醫療））｜VLTO（回調；尚欠：A名額已滿（5 隻），排序在後）｜OMC（回調；尚欠：A名額已滿（5 隻），排序在後）｜R（回調；尚欠：A名額已滿（5 隻），排序在後）｜GWW（回調；尚欠：A名額已滿（5 隻），排序在後）｜TYL（回調；尚欠：A名額已滿（5 隻），排序在後）｜G（回調；尚欠：A名額已滿（5 隻），排序在後）｜WAT（VCP；尚欠：同板塊已有 2 隻（醫療））｜BAX（VCP；尚欠：同板塊已有 2 隻（醫療））｜PCTY（回調；尚欠：A名額已滿（5 隻），排序在後）
+  分散：A 級和持倉合共 5 隻，分佈在 4 個板塊：醫療 2 隻（REGN、LH）；科技 1 隻（VRSN）；工業 1 隻（ITT）；必需消費 1 隻（PFGC）。
+  分散：名單和持倉之間沒有相關係數高於 0.75 的組合。
+  與上一份名單（12-24）比較：新入選 LH、ITT、PFGC；留在名單 VRSN、REGN；跌出 LSCC（現在是觀察：距觸發價還有 5.6%；形態低位距入場價超過 8%：等形態再收窄；B 級名額已滿）、MSCI（已不在任何做多名單）、EXPD（已不在任何做多名單）
+  跟進：VRSN（12-24 列出，做多 A 級，觸發位 343.13，失效位 318.40）12-28 觸發，持有第 1 日，+0.0R
+  跟進：REGN（12-24 列出，做多 A 級，觸發位 1057.28，失效位 992.48）未觸發，現價距觸發價 -1.6%
+  跟進：MSCI（12-24 列出，做多 A 級，觸發位 654.70，失效位 616.44）12-28 觸發，持有第 1 日，-0.1R
+  跟進：LSCC（12-24 列出，做多 A 級，觸發位 190.98，失效位 177.68）未觸發，12-28 先穿形態失效位，計劃作廢
+  跟進：EXPD（12-24 列出，做多 A 級，觸發位 203.93，失效位 197.05）12-28 觸發，持有第 1 日，+0.0R
+  跟進：FOXA（12-21 列出，做多 A 級，觸發位 72.31，失效位 67.49）12-22 觸發，持有第 4 日，+0.3R
+  跟進：CART（12-21 列出，做多 A 級，觸發位 57.08，失效位 55.31）未觸發，現價距觸發價 -1.3%
+  跟進：PANW（12-18 列出，做多 A 級，觸發位 481.72，失效位 467.06）12-21 觸發，持有第 5 日，+1.3R
+  跟進：MMM（12-18 列出，做多 A 級，觸發位 188.01，失效位 174.85）12-28 觸發，持有第 1 日，+0.1R
+  跟進：CSCO（12-18 列出，做多 A 級，觸發位 130.50，失效位 125.05）12-21 觸發，持有第 5 日，+0.3R
+  跟進：PCTY（12-17 列出，做多 A 級，觸發位 178.28，失效位 165.86）12-23 觸發，持有第 3 日，+0.2R
+  跟進：EXPD（12-17 列出，做多 A 級，觸發位 201.36，失效位 192.11）12-18 觸發，持有第 6 日，+0.3R
+  成績（16 個名單日）：做多首選（A 級或預備） 52 個，已觸發 37 個，其中失效 12 個，平均 -0.18R
+  成績（16 個名單日）：做多 B 級 122 個，已觸發 84 個，其中失效 50 個，平均 -0.38R
+  成績（16 個名單日）：做多全部候選（對照） 562 個，已觸發 309 個，其中失效 179 個，平均 -0.33R
+  成績（16 個名單日）：做空首選 20 個，已觸發 9 個，其中失效 3 個，平均 -0.31R
+  成績（16 個名單日）：做空全部候選（對照） 296 個，已觸發 73 個，其中失效 20 個，平均 -0.24R
+【三、每隻怎樣做】
+  VRSN｜觸發位 344.01｜規則追價上限 360.85｜失效位 318.40（7.4%，10 日低位）｜21 股（倉位 7.2%）｜2R 395.24｜3R 420.85｜財報 02-04
+  REGN｜觸發位 1056.11｜規則追價上限 1107.80｜失效位 992.48（6.0%，10 日低位）｜8 股（倉位 8.4%）｜2R 1183.35｜3R 1246.97｜財報 01-29
+  LH｜觸發位 386.96｜規則追價上限 405.90｜失效位 368.15（4.9%，10 日低位）｜29 股（倉位 11.2%）｜2R 424.57｜3R 443.38｜財報 02-23
+  ITT｜觸發位 233.08｜規則追價上限 244.49｜失效位 216.14（7.3%，10 日低位）｜33 股（倉位 7.7%）｜2R 266.96｜3R 283.90｜財報 02-04
+  PFGC｜觸發位 114.71｜規則追價上限 120.33｜失效位 108.85（5.1%，10 日低位）｜95 股（倉位 10.9%）｜2R 126.44｜3R 132.30｜財報 02-03
+【近 10 日回顧】新到舊；同一日跑了幾次只列最後一次
+  12-29（二）｜分數 65｜Regime B｜閘門 多頭開｜A 級：VRSN、REGN、LH、ITT、PFGC｜新入選 LH、ITT、PFGC｜跌出 LSCC、EXPD、MSCI（今次）
+  12-28（一）｜分數 64｜Regime B｜閘門 多頭開｜A 級：LSCC、VRSN、EXPD、REGN、MSCI｜新入選 LSCC、VRSN、EXPD、REGN、MSCI｜跌出 FOXA、CART、MMM
+  12-24（四）｜分數 60｜Regime C｜沒有執行紀錄（分數按今日數據回算）
+  12-23（三）｜分數 52｜Regime C｜沒有執行紀錄（分數按今日數據回算）
+  12-22（二）｜分數 54｜Regime C｜閘門 試單開｜A 級：FOXA、CART、MMM｜新入選 FOXA、CART｜跌出 CSCO、PANW
+  12-21（一）｜分數 46｜Regime D｜閘門 試單、空頭開｜A 級：CSCO、PANW、MMM｜新入選 CSCO、PANW、MMM｜跌出 CART、AHR、CBOE、PCTY、EXPD
+  12-18（五）｜分數 37｜Regime E｜閘門 試單、空頭開｜A 級：CART、AHR、CBOE、PCTY、EXPD｜新入選 CART、AHR、CBOE、PCTY、EXPD｜跌出 HAE、A、SN、VLTO、SIGI
+  12-17（四）｜分數 23｜Regime E｜閘門 試單、空頭開｜A 級：HAE、A、SN、VLTO、SIGI｜新入選 A、SN、VLTO、SIGI｜跌出 WMG、CART、V、LH
+  12-16（三）｜分數 19｜Regime E｜沒有執行紀錄（分數按今日數據回算）
+  12-15（二）｜分數 24｜Regime E｜閘門 空頭開｜預備：WMG、CART、V、HAE、LH
+【模擬參數摘要（僅供參考，非交易指令）】簡報日 2026-12-29；規則示範上限：多頭 2 單位；系統開市前更新（盤前價格重算）會按盤前價重新判斷每組參數
+  上限內｜VRSN｜買入｜止損限價單｜觸發價 344.02｜價格 345.25｜數量 20｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 318.40，子單期限 撤單前有效
+  上限內｜REGN｜買入｜止損限價單｜觸發價 1,056.11｜價格 1,060.70｜數量 7｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 992.48，子單期限 撤單前有效
+  後備　｜LH｜買入｜止損限價單｜觸發價 386.96｜價格 388.20｜數量 27｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 368.15，子單期限 撤單前有效
+  後備　｜ITT｜買入｜止損限價單｜觸發價 233.09｜價格 234.13｜數量 31｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 216.14，子單期限 撤單前有效
+  後備　｜PFGC｜買入｜止損限價單｜觸發價 114.72｜價格 115.15｜數量 88｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 108.85，子單期限 撤單前有效
+【今晚時間表】香港時間（美東）；美股開市是香港時間 22:30
+  20:30（07:30）系統開市前更新（盤前價格重算）
+  22:30（09:30）美股開市
+  23:00（10:00）開市首 30 分鐘完結（開市情景判定）
+  05:00（翌日）（16:00）美股收市
+閘門：多頭 開，試單 關，空頭 關，超賣 否；空頭時機：不適用
+支柱：趨勢 46（5 日 +25），寬度 64（5 日 +18），風險偏好 62（5 日 +0），波動率 100（5 日 +25），利率與信貸 83（5 日 +33）
+QQQ 678.67；21EMA 663.15；50 日線 671.86；200 日線 688.96；上日高低 679.38/672.19；20 日低 626.34；52 週高 762.86（-11.0%）；ATR 14.37；派發日 2
+調整低位 606.23（11-20，距之前高位 -20.5%）；FTD 出現於 12-18，仍然有效。
+開市參考：參考價 676.95（QQQ 盤前價（12-29 07:30 ET）），缺口 -0.25%，相當於 -0.12 ATR。
+寬度：>50 日線 48%，>200 日線 52%，>20 日線 59%（5 日前 39%）；新高 13 / 新低 3；突破成功率 47%（32 個）
+波動與利率：VIX 15.4；VXN 21.0；VIX/VIX3M 0.85；10 年期 5.04%；短端利率（13 週國庫券）三個月 +25bp，市場正在消化加息。
+自收市以來：Nasdaq 100 期貨 -0.37%；S&P 500 期貨 -0.15%；Russell 2000 期貨 -0.42%；VIX +3.43%；10 年期孳息 —；美元指數 -0.03%；原油 -0.27%；黃金 -0.09%；Bitcoin -0.55%
+板塊 1 個月：XLC +11.4%，XLK +7.6%，XLI +4.5%，XLRE +4.0%，XLE +3.0%，XLY +1.1%，XLU +0.9%，XLF -0.6%，XLV -0.9%，XLB -1.8%，XLP -2.3%
+最強行業組別：Movies & Entertainment；Aerospace & Defense；Research & Consulting Services；Health Care REITs；Health Care Distributors｜最弱：Homebuilding；Regional Banks；Life & Health Insurance；Agricultural Products & Services；Apparel Retail
+龍頭：NVDA(S4,RS4)，MU(S4,RS51)，AAPL(S3,RS67)，SPCX(S—,RS70)，AMD(S2,RS62)，TSLA(S2,RS45)，MSFT(S3,RS42)，META(S2,RS82)，AMZN(S2,RS89)，SNDK(S4,RS36)，GOOGL(S4,RS26)，AVGO(S1,RS92)，INTC(S4,RS37)，MRVL(S4,RS48)，ORCL(S1,RS20)，LLY(S3,RS78)，PLTR(S2,RS92)，LITE(S4,RS33)，NBIS(S4,RS19)，BE(S1,RS57)
+做多觀察｜VCP: GKOS, WAT, BAX, MEDP｜High Tight Flag: LSCC, APP｜收窄: REGN, LH, VRSN, CHYM, BILL, BTSG, LIVN, PTC｜新高突破: COKE｜抗跌強勢: CDW, ANF, CVLT, NUE｜回調: MRNA, ROIV, PCTY, ABNB, LIVN, CACI, BTSG, LNG｜向上缺口: 無
+做空與迴避｜回抽阻力: FICO, FIS, SLM, BROS, SFM, WLK, NVDA, STWD｜新跌破: RH, DKS｜墮落龍頭: MU, DELL, PBF, DINO, MPC｜向下缺口: 無
+昨日回顧：指數：Nasdaq 100 -0.3%，S&P 500 -0.2%，道指 -0.1%，Russell 2000 -0.3%，S&P 500 等權 -0.1%，半導體 +0.7%。 板塊：最強 能源 +0.4%、必需消費 +0.3%、原材料 +0.3%；最弱 通訊 -0.9%、非必需消費 -0.4%、金融 -0.2%。 寬度：上升 471 隻，下跌 436 隻；52 週新高 13，新低 3；Stage 2 股票佔 29%（5 日前 24%，20 日前 32%）。 龍頭：升幅最大 INTC +2.4%、AVGO +1.4%、BE +0.8%；跌幅最大 TSLA -2.0%、ORCL -1.9%、MU -1.8%。
+財報反應：無
+12-29 財報：無
+重點數據：這兩日沒有列出重點數據。
+日曆因素：01-01 元旦休市。
+財報風險（3 日內）：無
+標題：US dramatically expands Tesla door handle investigation to include all five models / Where Will VDC Be in 20 Years? Here's What History Suggests. / Wall Street Futures Lean Lower Amid Higher Bond Yields / Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles / Oracle (ORCL), Why Is The Stock Getting Attention Now? / Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex / Wall Street Sees a Fifth Straight Up Year for the S&P 500. The Last Fifth Year Was 2007 / The “Magnificent Seven” Could See Slower Earnings Growth Than the Rest of the Market in 2027. Here's the ETF to Buy.
+今日劇本：做多：多頭閘門開。規則只容許領先板塊的 A 級形態。 / 日曆：01-01 元旦休市。 / 突破成功率 47%，未達 60%：即使閘門打開，突破形態只按試單規模。 / 有 5 隻「墮落龍頭」（過去一年升幅仍大，但已跌離高位 25% 以上、失守 50 日線）：舊強勢不構成入選理由。 / 開市：大致平開：條件是首 30 分鐘企在開市區間上半和上日收市之上。
+
+===== 消息面（文字版）2026-12-29 =====
+【昨日市場回顧】
+  指數：Nasdaq 100 -0.3%，S&P 500 -0.2%，道指 -0.1%，Russell 2000 -0.3%，S&P 500 等權 -0.1%，半導體 +0.7%。
+  板塊：最強 能源 +0.4%、必需消費 +0.3%、原材料 +0.3%；最弱 通訊 -0.9%、非必需消費 -0.4%、金融 -0.2%。
+  寬度：上升 471 隻，下跌 436 隻；52 週新高 13，新低 3；Stage 2 股票佔 29%（5 日前 24%，20 日前 32%）。
+  龍頭：升幅最大 INTC +2.4%、AVGO +1.4%、BE +0.8%；跌幅最大 TSLA -2.0%、ORCL -1.9%、MU -1.8%。
+【日曆因素】
+  01-01 元旦休市。
+【財報反應】
+  財報日曆在這幾日沒有列出股票池內的公司。
+【12-29 及下一個交易日的財報】
+  財報日曆在這幾日沒有列出股票池內的公司。
+【重點經濟數據（美東時間）】
+  這兩日沒有列出重點數據。
+【名單與持倉的財報風險（3 個交易日內）】
+  沒有。
+【市場要聞（美東時間）】
+  12-29 07:30 [TSLA] US dramatically expands Tesla door handle investigation to include all five models
+  12-29 07:20 [SPX] Where Will VDC Be in 20 Years? Here's What History Suggests.（Motley Fool）
+  12-29 07:16 [SPX] Wall Street Futures Lean Lower Amid Higher Bond Yields（MT Newswires）
+  12-29 07:09 [TSLA] Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles（MT Newswires）
+  12-29 07:07 [ORCL] Oracle (ORCL), Why Is The Stock Getting Attention Now?（Simply Wall St.）
+  12-29 07:07 [ORCL] Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex（TIKR）
+  12-29 07:02 [SPX] Wall Street Sees a Fifth Straight Up Year for the S&P 500. The Last Fifth Year Was 2007（24/7 Wall St.）
+  12-29 07:02 [SPX] The “Magnificent Seven” Could See Slower Earnings Growth Than the Rest of the Market in 2027. Here's the ETF to Buy.（Motley Fool）
+  12-29 07:00 [SPX] Equal-Weight Fund RSP Made $7.9 Billion In Gains In A Year. Its Owners Owed No Tax On Them（Trefis）
+  12-29 07:00 [QQQ] $100,000 In Nasdaq Fund QQQ: $50,000 Of It Copies Your S&P 500 Fund（Trefis）
+  12-29 06:55 [TSLA] Tesla Stock On Its 47 Delivery-Report Days: $10,000 Became $10,400（Trefis）
+  12-29 06:45 [ORCL] Why Salesforce Stock's Worst May Not Be Over（Trefis）
+  12-29 05:43 [ORCL] Michael Burry Warned Oracle ‘Could Fail’ if OpenAI Did. Sam Altman’s OpenAI Reportedly Just Missed Its Own Targets. Here’s What It Means for a Retiree With 1,000 Shares（24/7 Wall St.）
+  12-29 05:26 [TSLA] Lucid Is About to Learn a Lesson Rivian Already Knows（Motley Fool）
+  12-29 05:21 [IXIC] The Stock Market's Most Pessimistic Strategist Sees the S&P 500 Plunging by 33% in 2027 (and History Says He May Be Right!)（Motley Fool）
+  12-29 05:15 [TSLA] Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions（MT Newswires）
+  12-29 04:28 [IXIC] Stock Market News for Dec 29, 2026（Zacks）
+  12-29 04:26 [IXIC] Move Over, Donald Trump! There's a New Stock Market Sheriff in 2027.（Motley Fool）
+  12-29 03:10 [INTC] A $37 Billion Fund Bought These 3 Stocks Last Quarter（TIKR）
+  12-28 23:34 [INTC] The Trump Effect: 5 Things The President Said In 2026 That Moved Markets（Stocktwits）
+  12-28 22:52 [INTC] TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders（Stocktwits）
+  12-28 19:30 [ORCL] CubeSmart Just Hiked Its Dividend by Under 2%. If You Buy CUBE Stock, Prepare for a Slow Climb Higher.（Barchart）
+  12-28 19:19 [QQQ] S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus（Stocktwits）
+  12-28 19:07 [QQQ] The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money（24/7 Wall St.）

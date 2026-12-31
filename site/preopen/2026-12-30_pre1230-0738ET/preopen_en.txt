@@ -1,0 +1,16 @@
+Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-30 | ET 07:38 · HK 20:38 | to the open 112 min
+Full brief: 2026-12-30 07:36 ET; Regime B, score 58.2, long open; Model market framework (B grade): the rules’ illustrative exposure limit is long 2 units / short 0 units. For research reference only.
+Market: Nasdaq 100 futures +0.53%; S&P 500 futures +0.15%; Russell 2000 futures +0.11%; VIX 15.59 (+0.09); QQQ Pre-market 678.27 (+0.53%, +0.25 ATR; 07:30 ET)
+Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.
+[Position & order parameter simulator (recalculated at pre-market prices)]
+  GKOS | Checked after the open · Within limit | No pre-market quote: for the first 30 minutes after the open the rules require holding pivot 275.05 (from above), with a limit of no more than 288.80
+  R | Parameters valid · Within limit | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 281.50 cannot be confirmed
+    R | Buy | stop-limit order | trigger price 281.50 | price 282.92 | quantity 24 | time in force: day | trigger in regular hours only (not pre/post-market) | attached order: stop, stop price 259.89; child order good till cancelled
+  REGN | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 1,056.11 cannot be confirmed
+  EXPO | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 95.37 cannot be confirmed
+  OMC | Parameters valid · Backup | No pre-market quote (no pre-market trades, or a delayed quote): parameters use the prior close; whether the price is already past the trigger 91.74 cannot be confirmed
+[Tonight’s timeline] Hong Kong time (ET)
+  22:30 (09:30) US open | 112 minutes later
+  23:00 (10:00) First 30 minutes complete (opening scenario check) | 142 minutes later
+  05:00 (next day) (16:00) US close
+Pre-market quotes are delayed data and can lag. Research disclosure: this report is an automatically generated market-regime, breadth and technical screening tool. Everything in it is calculated by fixed rules and is the same for every reader; it does not take anyone’s financial situation, objectives or risk tolerance into account. Position sizes on this page are arithmetic from the figures each reader enters. The content is for research and education only; it is not investment advice, an offer or a solicitation, and it is not guaranteed to be accurate, complete or timely. Past results, including the follow-up record, do not indicate future results.

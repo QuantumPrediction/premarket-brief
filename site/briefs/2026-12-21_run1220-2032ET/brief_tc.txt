@@ -1,0 +1,124 @@
+盤前簡報 2026-12-21（數據截至 2026-12-18 收市，執行 12-20 20:32 ET）
+Regime D 防守｜只有試單閘門開｜分數 46（昨 37，5 日前 30）｜調整後已出現 FTD（12-18），試單階段
+【結論】模型市況框架（D 級）：規則示範敞口上限為多頭 1 單位／空頭 0 單位，僅供研究參考。
+【一、模型市況框架】Regime D 防守｜只有試單閘門開｜規則示範新倉上限：多頭 1 單位（Regime D 每日最多 1 單位）、空頭 0 單位（做空形態只列作觀察（回測每筆平均蝕錢））｜示範每單位風險 多頭 $188、空頭 $375｜未平倉風險 0.00%／上限 1%｜多倉市值 0%／上限 10%
+【二、符合規則的技術形態】股票池 918 隻 → 做多候選 15 隻 → A 級 3、B 級 10、觀察 0、剔除 2（疑似收購鎖價 2）
+  做多 A 級：CSCO（新高突破，清單 7/8，不通過：收縮）｜PANW（新高突破，清單 6/8，不通過：收縮、資金）｜MMM（回調，清單 6/8，不通過：收縮、成交）
+  做多 B 級：CDW（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態）｜AXTA（回調；尚欠：清單有 3 項不通過（板塊、收縮、成交））｜ANF（收窄；尚欠：距觸發價還有 3.7%；10 日低位距入場價超過 8%：等形態再收窄）｜CBOE（收窄；尚欠：距觸發價還有 5.3%；10 日低位距入場價超過 8%：等形態再收窄）｜BAX（收窄；尚欠：距觸發價還有 4.7%；清單有 3 項不通過（板塊、資金、距離））｜FOXA（收窄；尚欠：距觸發價還有 5.3%；清單有 3 項不通過（RS、資金、距離））｜CRL（回調；尚欠：3 日低位距入場價超過 8%：等形態再收窄；清單有 3 項不通過（板塊、成交、資金））｜URI（回調；尚欠：3 日低位距入場價超過 8%：等形態再收窄；清單有 3 項不通過（收縮、成交、資金））｜CPAY（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態；清單有 3 項不通過（板塊、收縮、成交））｜DRI（抗跌強勢；尚欠：只在抗跌強勢名單，未有收縮或突破形態；清單有 3 項不通過（板塊、收縮、成交））
+  做空觀察：沒有｜B 級：NEU（尚欠：財報日未能確認）｜WMS（尚欠：財報日未能確認）｜GLPI（尚欠：財報日未能確認）｜GGG（尚欠：財報日未能確認）｜PCAR（尚欠：財報日未能確認）
+  分散：A 級和持倉合共 3 隻，分佈在 2 個板塊：科技 2 隻（CSCO、PANW）；工業 1 隻（MMM）。
+  分散：名單和持倉之間沒有相關係數高於 0.75 的組合。
+  與上一份名單（12-17）比較：新入選 CSCO、PANW、MMM；留在名單 沒有；跌出 CART（現在是剔除：波幅異常地小（ATR 1.4%，10 日波幅 2.7%），疑似收購後鎖價，不是收窄形態）、AHR（已不在任何做多名單）、CBOE（現在是B：距觸發價還有 5.3%；10 日低位距入場價超過 8%：等形態再收窄）、PCTY（已不在任何做多名單）、EXPD（已不在任何做多名單）
+  跟進：PCTY（12-17 列出，做多 A 級，觸發位 178.28，失效位 165.86）未觸發，現價距觸發價 -1.8%
+  跟進：EXPD（12-17 列出，做多 A 級，觸發位 201.36，失效位 192.11）12-18 觸發，持有第 1 日，-0.2R
+  跟進：CBOE（12-17 列出，做多 A 級，觸發位 374.20，失效位 358.31）12-18 觸發，持有第 1 日，-0.2R
+  跟進：CART（12-17 列出，做多 A 級，觸發位 57.29，失效位 55.31）未觸發，現價距觸發價 -1.7%
+  跟進：BG（12-17 列出，做空預備，觸發位 85.47，失效位 88.74）未觸發，12-18 先穿形態失效位，計劃作廢
+  跟進：AHR（12-17 列出，做多 A 級，觸發位 63.31，失效位 61.03）12-18 觸發，持有第 1 日，+0.0R
+  跟進：VLTO（12-16 列出，做多 A 級，觸發位 118.25，失效位 112.23）未觸發，現價距觸發價 -2.4%
+  跟進：SN（12-16 列出，做多 A 級，觸發位 248.80，失效位 236.08）12-17 觸發，持有第 2 日，+0.3R
+  跟進：SIGI（12-16 列出，做多 A 級，觸發位 101.85，失效位 97.22）未觸發，現價距觸發價 -1.5%
+  跟進：A（12-16 列出，做多 A 級，觸發位 186.52，失效位 172.68）12-17 觸發，持有第 2 日，-0.1R
+  跟進：V（12-14 列出，做多預備，觸發位 441.93，失效位 421.25）未觸發，12-15 先穿形態失效位，計劃作廢
+  跟進：LH（12-14 列出，做多預備，觸發位 385.04，失效位 372.65）未觸發，12-16 先穿形態失效位，計劃作廢
+  成績（13 個名單日）：做多首選（A 級或預備） 42 個，已觸發 27 個，其中失效 11 個，平均 -0.47R
+  成績（13 個名單日）：做多 B 級 101 個，已觸發 69 個，其中失效 50 個，平均 -0.63R
+  成績（13 個名單日）：做多全部候選（對照） 501 個，已觸發 260 個，其中失效 178 個，平均 -0.55R
+  成績（13 個名單日）：做空首選 20 個，已觸發 9 個，其中失效 0 個，平均 -0.08R
+  成績（13 個名單日）：做空全部候選（對照） 251 個，已觸發 69 個，其中失效 13 個，平均 +0.11R
+【三、每隻怎樣做】
+  CSCO｜已升穿，觸發位 130.50｜規則追價上限 136.89｜失效位 125.05（4.5%，突破日低位）｜31 股（倉位 4.1%）｜2R 142.81｜3R 148.73｜財報 02-10
+  PANW｜已升穿，觸發位 481.72｜規則追價上限 505.30｜失效位 467.06（4.2%，突破日低位太貼近，放寬到 4.2%）｜9 股（倉位 4.4%）｜2R 528.24｜3R 548.63｜財報 02-16
+  MMM｜觸發位 188.01｜規則追價上限 197.21｜失效位 174.85（7.0%，3 日低位）｜14 股（倉位 2.6%）｜2R 214.32｜3R 227.48｜財報 01-19
+【基本面（公司報表數據，只列事實）】
+  CSCO｜營收按年 +24%、+18%、+12%｜淨利按年 +59%、+51%、+35%｜留意：沒有（季度截至 2026-10-24）
+  PANW｜營收按年 +39%、+34%、+31%｜淨利按年 +44%、轉虧、轉虧｜留意：毛利率按年下跌；股數按年 +18%（季度截至 2026-10-31）
+  MMM｜營收按年 +1.0%、+2.5%、+1.3%｜淨利按年 +65%、+29%、-41%｜留意：沒有（季度截至 2026-09-30）
+【近 10 日回顧】新到舊；同一日跑了幾次只列最後一次
+  12-21（一）｜分數 46｜Regime D｜閘門 試單、空頭開｜A 級：CSCO、PANW、MMM｜新入選 CSCO、PANW、MMM｜跌出 CART、AHR、CBOE、PCTY、EXPD（今次）
+  12-18（五）｜分數 37｜Regime E｜閘門 試單、空頭開｜A 級：CART、AHR、CBOE、PCTY、EXPD｜新入選 CART、AHR、CBOE、PCTY、EXPD｜跌出 HAE、A、SN、VLTO、SIGI
+  12-17（四）｜分數 23｜Regime E｜閘門 試單、空頭開｜A 級：HAE、A、SN、VLTO、SIGI｜新入選 A、SN、VLTO、SIGI｜跌出 WMG、CART、V、LH
+  12-16（三）｜分數 19｜Regime E｜沒有執行紀錄（分數按今日數據回算）
+  12-15（二）｜分數 24｜Regime E｜閘門 空頭開｜預備：WMG、CART、V、HAE、LH｜新入選 V、LH｜跌出 EHC、MA
+  12-14（一）｜分數 30｜Regime E｜閘門 空頭開｜預備：WMG、CART、EHC、HAE、MA｜新入選 WMG、CART、EHC、HAE｜跌出 ADP、EW、MCK｜當日跑了 2 次
+  12-11（五）｜分數 25｜Regime E｜閘門 空頭開｜預備：MA、ADP、EW、MCK｜新入選 MA、ADP、EW、MCK｜跌出 WMG、CART、PFGC、EXPO、MANH
+  12-10（四）｜分數 38｜Regime D｜閘門 空頭開｜預備：WMG、CART、PFGC、EXPO、MANH｜新入選 PFGC、MANH｜跌出 ROP、SIGI
+  12-09（三）｜分數 34｜Regime D｜閘門 空頭開｜預備：EXPO、WMG、CART、ROP、SIGI｜新入選 EXPO、CART｜跌出 ALLE、EHC
+  12-08（二）｜分數 35｜Regime D｜閘門 空頭開｜預備：ALLE、WMG、ROP、EHC、SIGI
+【模擬參數摘要（僅供參考，非交易指令）】簡報日 2026-12-21；規則示範上限：多頭 1 單位；系統開市前更新（盤前價格重算）會按盤前價重新判斷每組參數
+  上限內｜CSCO｜開市後判定：首 30 分鐘企在 pivot 130.37 之上，限價買入，價格不高於 136.88，數量 15；成交後設賣出止損單，止損價 125.05
+  後備　｜PANW｜開市後判定：首 30 分鐘企在 pivot 481.24 之上，限價買入，價格不高於 505.30，數量 4；成交後設賣出止損單，止損價 467.05
+  後備　｜MMM｜買入｜止損限價單｜觸發價 188.01｜價格 188.88｜數量 13｜期限 當日有效｜只在常規時段觸發（不選盤前盤後）｜附加訂單：止損單，止損價 174.85，子單期限 撤單前有效
+【今晚時間表】香港時間（美東）；美股開市是香港時間 22:30
+  20:30（07:30）系統開市前更新（盤前價格重算）
+  22:30（09:30）美股開市
+  23:00（10:00）開市首 30 分鐘完結（開市情景判定）
+  05:00（翌日）（16:00）美股收市
+閘門：多頭 關，試單 開，空頭 開，超賣 否；空頭時機：阻力區：QQQ 已反彈到下降中的 21EMA 附近，規則容許空反彈失敗的形態
+支柱：趨勢 21（5 日 +4），寬度 45（5 日 +18），風險偏好 62（5 日 +25），波動率 75（5 日 +25），利率與信貸 50（5 日 +17）
+QQQ 677.90；21EMA 654.66；50 日線 678.13；200 日線 687.14；上日高低 678.00/663.33；20 日低 606.23；52 週高 762.86（-11.1%）；ATR 15.56；派發日 4
+調整低位 606.23（11-20，距之前高位 -20.5%）；FTD 出現於 12-18，仍然有效。
+開市參考：參考價 675.74（按 Nasdaq 100 期貨自收市以來的變動推算），缺口 -0.32%，相當於 -0.14 ATR。
+寬度：>50 日線 39%，>200 日線 45%，>20 日線 39%（5 日前 29%）；新高 12 / 新低 7；突破成功率 41%（59 個）
+波動與利率：VIX 17.4；VXN 23.5；VIX/VIX3M 0.86；10 年期 4.98%；短端利率（13 週國庫券）三個月 +31bp，市場正在消化加息。
+自收市以來：Nasdaq 100 期貨 -0.32%；S&P 500 期貨 -0.19%；Russell 2000 期貨 -0.15%；VIX —；10 年期孳息 —；美元指數 -0.20%；原油 +0.14%；黃金 +0.64%；Bitcoin +0.56%
+板塊 1 個月：XLC +8.0%，XLK +2.7%，XLRE +1.6%，XLI +0.8%，XLY -1.3%，XLU -1.3%，XLV -1.7%，XLE -2.0%，XLP -2.2%，XLF -2.7%，XLB -3.0%
+最強行業組別：Data Processing & Outsourced Services；Movies & Entertainment；Research & Consulting Services；Health Care REITs；Restaurants｜最弱：Regional Banks；Homebuilding；Agricultural Products & Services；Life & Health Insurance；Diversified Banks
+龍頭：NVDA(S4,RS4)，MU(S1,RS53)，AAPL(S3,RS67)，AMD(S2,RS50)，SPCX(S—,RS68)，TSLA(S2,RS55)，MSFT(S3,RS37)，META(S2,RS76)，AMZN(S2,RS72)，SNDK(S4,RS20)，GOOGL(S4,RS19)，AVGO(S1,RS82)，INTC(S4,RS40)，MRVL(S4,RS50)，ORCL(S1,RS15)，PLTR(S2,RS95)，LLY(S3,RS81)，LITE(S1,RS41)，CRWV(S1,RS14)，NBIS(S4,RS19)
+做多觀察｜VCP: 無｜High Tight Flag: APP, LSCC｜收窄: ANF, CBOE, BAX, CART, FOXA, PAG｜新高突破: PANW, CSCO｜抗跌強勢: CDW, CPAY, DRI｜回調: CRL, CART, MMM, AXTA, URI｜向上缺口: 無
+做空與迴避｜回抽阻力: ALB, DY, AMKR, APTV, NVDA, LOPE, MP, FSLR｜新跌破: NKE, GIS, CBT, WPC｜墮落龍頭: MRVL, DELL, PBF, HPE, DINO, MPC｜向下缺口: 無
+昨日回顧：指數：Nasdaq 100 +1.6%，S&P 500 +1.1%，道指 +1.0%，Russell 2000 +0.7%，S&P 500 等權 +1.2%，半導體 +0.5%。 板塊：最強 通訊 +2.6%、能源 +2.3%、非必需消費 +2.0%；最弱 醫療 +0.1%、房地產 +0.2%、公用 +0.6%。 寬度：上升 689 隻，下跌 226 隻；52 週新高 12，新低 7；Stage 2 股票佔 24%（5 日前 26%，20 日前 24%）。 龍頭：升幅最大 CRWV +7.6%、PLTR +4.9%、TSLA +4.6%；跌幅最大 MU -6.2%（成交 2.0 倍）、SNDK -4.4%、LITE -1.2%。
+財報反應：MU -6.2%（勝預期但跌：弱）；NKE -6.6%（符合預期，大跌）；CCL +6.5%（勝預期，升）；DRI +6.0%（符合預期，大升）
+12-21 財報：無
+重點數據：這兩日沒有列出重點數據。
+日曆因素：12-24 聖誕前夕，13:00 提早收市。 12-25 聖誕節休市。
+財報風險（3 日內）：無
+標題：3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules / Wall St futures steady as investors weigh AI concerns, Fed outlook / Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash / The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 / Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now / If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like / Carnival (CCL) Q4 2026 Earnings Call Transcript / $1,000 in Citigroup From Five Years Ago Is Worth More Than $2,100, but the Stock Is Still More Than 65% Below Its 2006 High
+今日劇本：做多：只有試單閘門開，規則示範注碼為標準風險的 25%。 / 做空：阻力區：QQQ 已反彈到下降中的 21EMA 附近，規則容許空反彈失敗的形態。做空形態只列作觀察：Edge Lab 回測（2005–2016 年，約 3,600 隻美股，每邊扣 0.25% 成本），做空形態每筆平均 −0.17R 至 −0.54R，空頭閘門開時也沒有改善。 / 日曆：12-24 聖誕前夕，13:00 提早收市。 12-25 聖誕節休市。 / 財報反應：MU 勝預期但跌（-6.2%），弱勢訊號。 / 突破成功率 41%，未達 60%：即使閘門打開，突破形態只按試單規模。 / Regime 由 E 升至 D（已連續兩日確認）。 / 有 6 隻「墮落龍頭」（過去一年升幅仍大，但已跌離高位 25% 以上、失守 50 日線）：舊強勢不構成入選理由。 / 開市：大致平開：條件是首 30 分鐘企在開市區間上半和上日收市之上。
+補充數據層（只供參考，不計入分數）：波動結構：VIX 17.4，VIX3M 20.3，比率 0.86（正價差）；VIX9D 14.3，低於 VIX。期限結構正常，期權市場沒有為恐慌定價。 QQQ 引伸波幅：到 12-21（3 日）的平價跨式成本 0.9%，打和位 671.88 至 684.12。 做空候選中回補日數 5 日以上的：TPL（7.5 日）、LOPE（6.2 日）、MP（5.5 日）、ALB（5.4 日），軋空風險高。
+
+===== 消息面（文字版）2026-12-21 =====
+【昨日市場回顧】
+  指數：Nasdaq 100 +1.6%，S&P 500 +1.1%，道指 +1.0%，Russell 2000 +0.7%，S&P 500 等權 +1.2%，半導體 +0.5%。
+  板塊：最強 通訊 +2.6%、能源 +2.3%、非必需消費 +2.0%；最弱 醫療 +0.1%、房地產 +0.2%、公用 +0.6%。
+  寬度：上升 689 隻，下跌 226 隻；52 週新高 12，新低 7；Stage 2 股票佔 24%（5 日前 26%，20 日前 24%）。
+  龍頭：升幅最大 CRWV +7.6%、PLTR +4.9%、TSLA +4.6%；跌幅最大 MU -6.2%（成交 2.0 倍）、SNDK -4.4%、LITE -1.2%。
+【日曆因素】
+  12-24 聖誕前夕，13:00 提早收市。
+  12-25 聖誕節休市。
+【財報反應】
+  MU    12-17 收市後｜盈利驚喜 +3.9%｜股價 -6.2%（數據日全日）｜勝預期但跌：弱
+  NKE   12-17 收市後｜盈利驚喜 -0.8%｜股價 -6.6%（數據日全日）｜符合預期，大跌
+  CCL   12-18 開市前｜盈利驚喜 +8.2%｜股價 +6.5%（數據日全日）｜勝預期，升
+  DRI   12-18 開市前｜盈利驚喜 -2.0%｜股價 +6.0%（數據日全日）｜符合預期，大升
+【12-21 及下一個交易日的財報】
+  沒有列出。
+【重點經濟數據（美東時間）】
+  這兩日沒有列出重點數據。
+【名單與持倉的財報風險（3 個交易日內）】
+  沒有。
+【市場要聞（美東時間）】
+  12-20 20:08 [CRWV] 3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules（Simply Wall St.）
+  12-20 19:58 [SPX] Wall St futures steady as investors weigh AI concerns, Fed outlook（Investing.com）
+  12-20 18:44 [SPX] Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash（24/7 Wall St.）
+  12-20 18:29 [IXIC] The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027（Motley Fool）
+  12-20 18:12 [CBOE] Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now（Simply Wall St.）
+  12-20 18:03 [SPX] If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like（Motley Fool）
+  12-20 17:43 [CCL] Carnival (CCL) Q4 2026 Earnings Call Transcript（Motley Fool）
+  12-20 16:51 [SPX] $1,000 in Citigroup From Five Years Ago Is Worth More Than $2,100, but the Stock Is Still More Than 65% Below Its 2006 High（24/7 Wall St.）
+  12-20 16:40 [MU] Micron CEO drops a bombshell after Micron’s huge earnings beat（TheStreet）
+  12-20 16:30 [NKE] Nike CEO Elliott Hill Sees ‘Achievable Plan’ But Faces Pressure After Earnings Miss — Stephanie Link Asks When They'll ‘Pull the Plug’（Benzinga）
+  12-20 16:08 [IXIC] Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus（Simply Wall St.）
+  12-20 14:21 [CRWV] “Close to a Trillion Dollars” of AI Debt Is Coming. Oracle and CoreWeave Will Pay Up to Get Theirs（TIKR）
+  12-20 14:21 [MU] AI Has “Just Elongated the Cycle” for Memory, per Bloomberg Intelligence. Micron Hasn’t Escaped the Boom and Bust（TIKR）
+  12-20 13:45 [NKE] Nike Stock Is at Its Lowest Price Since 2013. Is It Finally a Buy?（Motley Fool）
+  12-20 13:30 [MU] Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.（Barchart）
+  12-20 13:29 [SPX] 'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness
+  12-20 13:00 [IXIC] Santa Rally, AI Bounce and Other Key Things to Watch this Week（Barchart）
+  12-20 12:20 [IXIC] If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On（Motley Fool）
+  12-20 12:20 [NKE] Nike or CVS: Only One Gets My Dividend Dollars for the Next 20 Years（TIKR）
+  12-20 12:19 [NKE] Nike’s CFO Tells Staff It Will “Drain $4 Billion” Over 12 Months. Its Dividend Already Tops Its Earnings Guide（TIKR）
+  12-20 12:03 [PLTR] Palantir CEO has a blunt message for AI copycats（TheStreet）
+  12-20 11:27 [QQQ] GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts（24/7 Wall St.）
+  12-20 11:20 [CRWV] Insiders Are Pouring Millions Into These 3 Tech Stocks After Major Sell-Offs（MarketBeat）
+  12-20 10:08 [NKE] Why Nike Stock Is Down 6.6% And What's Next After Weak Earnings（Simply Wall St.）

@@ -1,0 +1,19 @@
+Automated Pre-Market Refresh (Gap & Level Recalculation) | Brief date 2026-12-14 | ET 07:30 · HK 20:30 | to the open 119 min
+Full brief: 2026-12-14 04:32 ET; Regime E, score 30.2, short open; Model market framework (E grade): the rules’ illustrative exposure limit is zero, and every setup is listed for observation only. For research reference only.
+Market: Nasdaq 100 futures +0.14%; S&P 500 futures +1.06%; Russell 2000 futures +1.15%; VIX 23.63 (+0.07); QQQ Pre-market 641.35 (+0.12%, +0.04 ATR; 07:25 ET)
+Open scenario: Flat open: the condition is holding the upper half of the opening range and the prior close for the first 30 minutes.
+[Position & order parameter simulator (recalculated at pre-market prices)]
+  WMG | gates closed | Gate closed: observation only
+  CART | gates closed | Gate closed: observation only
+  EHC | gates closed | Gate closed: observation only
+  HAE | gates closed | Gate closed: observation only
+  MA | gates closed | Gate closed: observation only
+  AA | gates closed | Gate closed: observation only
+  KTOS | gates closed | Gate closed: observation only
+  GLPI | gates closed | Gate closed: observation only
+[Tonight’s timeline] Hong Kong time (ET)
+  22:30 (09:30) US open | 119 minutes later
+  23:00 (10:00) First 30 minutes complete (opening scenario check) | 149 minutes later
+  05:00 (next day) (16:00) US close
+  05:05 (next day) (16:05) ORCL reports (after close; Large cap)
+Pre-market quotes are delayed data and can lag. Research disclosure: this report is an automatically generated market-regime, breadth and technical screening tool. Everything in it is calculated by fixed rules and is the same for every reader; it does not take anyone’s financial situation, objectives or risk tolerance into account. Position sizes on this page are arithmetic from the figures each reader enters. The content is for research and education only; it is not investment advice, an offer or a solicitation, and it is not guaranteed to be accurate, complete or timely. Past results, including the follow-up record, do not indicate future results.
